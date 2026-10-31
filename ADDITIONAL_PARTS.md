@@ -28,7 +28,7 @@
 - Joy-Con: [Switchbrew Joy-Con](https://switchbrew.org/wiki/Joy-Con) и [iFixit Switch teardown](https://www.ifixit.com/Teardown/Nintendo+Switch+Teardown/78263).
 - Pro Controller: [Switchbrew Pro Controller](https://switchbrew.org/wiki/Pro_Controller).
 - Switch Lite: [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware) и [iFixit Lite teardown](https://www.ifixit.com/Teardown/Nintendo+Switch+Lite+Teardown/126223).
-- Док-станция: [Switchbrew Dock](https://switchbrew.org/wiki/Dock).
+- Док-станция: [Switchbrew Dock](https://switchbrew.org/wiki/Dock), [TechInsights](https://www.techinsights.com/blog/nintendo-switch-teardown) (ранний док) и [ChargerLAB](https://www.chargerlab.com/teardown-of-original-nintendo-switch-oled-charging-dock/) (док OLED).
 
 Ревизии Joy-Con в этих источниках не разделяются, поэтому привязка деталей к конкретной ревизии контроллера не подтверждена. Все добавленные PDF проверены: это валидные PDF без отметок `Confidential`/NDA.
 
@@ -46,6 +46,18 @@
 
 - **RP602Z330C — buck-boost DC/DC 3.3 V Switch Lite.** [Сохранённый datasheet Nisshinbo (ex-Ricoh)](datasheets/power/Nisshinbo_RP602Z330C_Buck-Boost_Lite_Datasheet.pdf), No. EA-353-251006, Oct. 2025, 34 страницы. Документ общий для RP602x; вариант `RP602Z330C` (маркировка EN) указан в таблице part marking. Маркировку для HDH-CPU-02 даёт iFixit. [Официальный PDF](https://www.nisshinbo-microdevices.co.jp/en/pdf/datasheet/rp602-ea.pdf).
 
+### PDF для док-станции
+
+Маркировки на корпусах сверены с таблицами Package Option / Part Marking в самих datasheet.
+
+- **TLV62130A — step-down DC/DC 3 A, ранний док и док OLED.** [Сохранённый datasheet TI](datasheets/power/TI_TLV62130A_Dock_Buck_Converter_Datasheet.pdf), SLVSB74H, Rev. H, Jun. 2018, 41 страница. TechInsights и ChargerLAB указывают маркировку `VUNI`; в таблице TI она принадлежит `TLV62130ARGT`. [Страница TI](https://www.ti.com/product/TLV62130A); [официальный PDF](https://www.ti.com/lit/ds/symlink/tlv62130a.pdf).
+
+- **TLV62150A — step-down DC/DC 1 A, док OLED.** [Сохранённый datasheet TI](datasheets/power/TI_TLV62150A_OLED_Dock_Buck_Converter_Datasheet.pdf), SLVSB71E, Rev. E, Sep. 2016, 41 страница. ChargerLAB называет чип `TPS62150`, но его маркировка `VUOI` в таблицах TI принадлежит `TLV62150ARGT`; у TPS62150 маркировки другие (`QUA`, `PA8I`). [Страница TI](https://www.ti.com/product/TLV62150A); [официальный PDF](https://www.ti.com/lit/ds/symlink/tlv62150.pdf).
+
+- **TLV62568P — step-down DC/DC 1 A с Power Good, док OLED.** [Сохранённый datasheet TI](datasheets/power/TI_TLV62568P_OLED_Dock_Buck_Converter_Datasheet.pdf), SLVSD89B, Rev. B, Nov. 2017, 31 страница. ChargerLAB указывает `TLV62568` с маркировкой `18N`; по таблице TI `18N` — это вариант `TLV62568PDRL` (у обычного TLV62568 маркировка `18L`). [Страница TI](https://www.ti.com/product/TLV62568); [официальный PDF](https://www.ti.com/lit/ds/symlink/tlv62568.pdf).
+
+- **BD2242G — high-side power switch USB-A, док OLED (две штуки).** [Сохранённый datasheet ROHM](datasheets/power/ROHM_BD2242G_OLED_Dock_USB_Power_Switch_Datasheet.pdf), Rev. 006, Nov. 2020, 31 страница; документ общий для BD2222G/BD2242G/BD2243G. Маркировка `AY` по ChargerLAB совпадает с таблицей ROHM для BD2242G. [Страница ROHM](https://www.rohm.com/products/power-management/power-management-switch-ics/1-channel-high-side-switch-ics/bd2242g-product); [официальный PDF](https://fscdn.rohm.com/en/products/databook/datasheet/ic/power/power_switch/bd2242g-e.pdf).
+
 ### Публичные документы без локальной копии
 
 Серверы ST, Infineon и ABLIC отклоняли автоматическую загрузку, поэтому копий этих документов в репозитории нет. Их можно скачать вручную с официальных страниц и добавить после проверки.
@@ -61,6 +73,8 @@
 - **ABLIC S-1318 — LDO-регулятор Pro Controller (маркировка `D1878`).** Сопоставление маркировки дано по Switchbrew. [Datasheet ABLIC](https://www.ablic.com/en/doc/datasheet/voltage_regulator/S1318_E.pdf).
 
 - **STM32F038C6 — MCU Switch Lite (HDH-CPU-02).** Открытый datasheet ST для линейки `STM32F038x6` (DM00110868). [Страница ST](https://www.st.com/en/microcontrollers-microprocessors/stm32f038c6.html).
+
+- **LD39020D — LDO в Joy-Con и раннем доке.** Маркировку даёт TechInsights. Открытый datasheet ST доступен на [странице продукта](https://www.st.com/en/power-management/ld39020.html).
 
 - **STM32F070RBT6 — MCU док-станции HEG-CDH-MAIN-02.** Открытый datasheet ST DS10697 (Rev. 4, Apr. 2024) общий для STM32F070CB/RB/C6/F6. [Страница ST](https://www.st.com/en/microcontrollers-microprocessors/stm32f070rb.html); [официальный PDF](https://www.st.com/resource/en/datasheet/stm32f070rb.pdf); [reference manual RM0360](https://www.st.com/resource/en/reference_manual/dm00091010-stm32f030x4x6x8xc-and-stm32f070x6xb-advanced-armbased-32bit-mcus-stmicroelectronics.pdf).
 
