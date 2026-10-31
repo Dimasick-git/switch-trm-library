@@ -1,10 +1,10 @@
 # Каталог компонентов и источников
 
-Объём этого списка — 14 основных узлов/микросхем, для которых опубликованы маркировки на справочной странице аппаратной части Switch. Это не полный BOM каждой платы: пассивные элементы, все ревизии плат, разъёмы, Joy-Con и отдельные сенсоры сюда не входят. Совпадение маркировок и вариантов сверялось по [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware); спецификации Nintendo для обычной HAC-001 подтверждают, что консоль использует LCD 6,2″ 1280×720 и процессор NVIDIA Tegra ([Nintendo technical specs](https://www.nintendo.com/us/gaming-systems/switch/tech-specs/)).
+Каталог охватывает основные узлы и маркировки, опубликованные в аппаратном справочнике Switch. Он не является полным BOM: пассивные элементы, все разъёмы, Joy-Con, док-станции и часть вспомогательных сенсоров требуют отдельной идентификации. Для ревизий HAC-001, Mariko, Lite и OLED состав компонентов различается, поэтому каждый документ привязан к конкретному part number или помечен как семейный/кандидатный. Сверка выполнена по [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware), а общие характеристики моделей — по [Nintendo technical specifications](https://www.nintendo.com/us/gaming-systems/switch/tech-specs/).
 
 ## Узлы с добавленными PDF
 
-1. **SoC NVIDIA Tegra X1 — ODNX02-A2 / ODNX10-A1.** В репозитории уже лежат два пользовательских TRM Tegra X1. Дополнительно сохранён [семейный datasheet NVIDIA](datasheets/tegra/NVIDIA_Tegra_X1_Family_Datasheet.pdf). В нём указаны другие коммерческие обозначения Tegra X1, а не Nintendo ODNX02-A2/ODNX10-A1; используйте его как общий reference, не как точную спецификацию Switch silicon. [Оригинал PDF](https://cdck-file-uploads-global.s3.dualstack.us-west-2.amazonaws.com/nvidia/original/2X/1/1eecf66463f700c4515bfe091b2a0f6527d13571.pdf).
+1. **SoC NVIDIA Tegra X1 — ODNX02-A2 / ODNX10-A1.** В репозитории уже лежат две локальные копии публичных TRM Tegra X1. Дополнительно сохранён [семейный datasheet NVIDIA](datasheets/tegra/NVIDIA_Tegra_X1_Family_Datasheet.pdf). В нём указаны другие коммерческие обозначения Tegra X1, а не Nintendo ODNX02-A2/ODNX10-A1; используйте его как общий reference, не как точную спецификацию Switch silicon. [Оригинал PDF](https://cdck-file-uploads-global.s3.dualstack.us-west-2.amazonaws.com/nvidia/original/2X/1/1eecf66463f700c4515bfe091b2a0f6527d13571.pdf).
 
 2. **Wi-Fi/Bluetooth Broadcom BCM4356XKUBG.** Добавлен [datasheet CYW4356](datasheets/wireless/Broadcom_BCM4356XKUBG_CYW4356_Datasheet.pdf). В таблице Broadcom/Cypress для этого варианта указана маркировка BCM4356XKUBG; документ Rev. D помечен ADVANCE. [PDF-копия DigiKey](https://media.digikey.com/pdf/Data%20Sheets/Cypress%20PDFs/CYW4356_RevD_Nov14%2C2016.pdf).
 
@@ -38,4 +38,4 @@
 
 16. **Game-card interface ASIC B1633 / B1834.** Найдено упоминание предварительного Lotus3 Bridge ASIC PDF в сообществе, но точная связь номера документа с маркировками B1633/B1834 не подтверждена, а ссылка на сам файл была недоступна при скачивании. Поэтому он не добавлен.
 
-Для новых моделей/ревизий Switch список нужно расширять отдельно, сверяя маркировки на соответствующей плате. Наличие похожего part-family документа не означает, что он полностью описывает точную модификацию чипа в консоли.
+Для Lite и OLED основные маркировки дополнительно перечислены в аппаратном справочнике, но отдельные точные datasheet для дисплеев, памяти, аудиокодека и game-card ASIC публично не подтверждены. Список следует расширять только после проверки конкретной платы и источника производителя. Наличие похожего part-family документа не означает, что он полностью описывает точную модификацию чипа в консоли.

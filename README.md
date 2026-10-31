@@ -1,22 +1,46 @@
-# Nintendo Switch / Tegra X1 TRM library
+# Nintendo Switch hardware documentation library
 
-Частная коллекция TRM и технических документов по основным компонентам Nintendo Switch. В репозитории хранятся оригиналы двух переданных PDF и публичные datasheet/справочные документы, найденные для главных узлов платы.
+Коллекция технической документации для исследования аппаратной части Nintendo Switch. В ней собраны локальные копии публично доступных TRM, datasheet и справочных материалов, сопоставленные с конкретными микросхемами и ревизиями консолей.
 
-## Исходные Tegra X1 TRM
+## Что входит в библиотеку
 
-- [Tegra_X1_TRM_DP07225001_v1.pdf](trm/tegra-x1/Tegra_X1_TRM_DP07225001_v1.pdf) — переданный TRM, версия 1.
-- [Tegra_X1_TRM_DP07225001_vB2_sec_Hovi.pdf](trm/tegra-x1/Tegra_X1_TRM_DP07225001_vB2_sec_Hovi.pdf) — переданный TRM, версия B2/Hovi; оригинал ограничивает копирование/изменение.
-- В папке [trm/tegra-x1/](trm/tegra-x1/) лежит локальный индекс этих двух исходных файлов.
+- **Tegra X1 TRM** — два варианта Technical Reference Manual с идентификатором NVIDIA `DP07225001`, включая большой публичный reference manual для Tegra X1/Erista.
+- **Datasheet компонентов** — документы для SoC, беспроводного модуля, eMMC, PMIC, зарядного контроллера, fuel gauge, USB/DisplayPort switch и датчиков.
+- **Справочные материалы** — фотографии платы из FCC и ссылки на аппаратные разборы, по которым проверяются маркировки и назначение компонентов.
+- **Каталог источников** — для каждого узла указано, является ли документ точным совпадением, семейным datasheet, вероятным кандидатом или неподтверждённым.
 
-## Добавленные документы
+## Охват моделей
 
-- `datasheets/tegra/` — семейный datasheet NVIDIA Tegra X1.
-- `datasheets/storage/` — найденный datasheet SK hynix eMMC.
-- `datasheets/wireless/` — datasheet Broadcom/Cypress Wi‑Fi/Bluetooth.
-- `datasheets/interfaces/` — USB 3.0/DisplayPort matrix switch.
-- `datasheets/power/` — PMIC, зарядный контроллер и gauge батареи.
-- `datasheets/sensors/` — датчики; кандидат IMU помечен отдельно из-за неустановленного соответствия top-mark.
-- `reference/` — вспомогательное FCC-приложение.
-- Ещё полный перечень найденных и не найденных документов см. в [SOURCES.md](SOURCES.md) и [ADDITIONAL_PARTS.md](ADDITIONAL_PARTS.md).
+Каталог ориентирован на основные аппаратные варианты Nintendo Switch:
 
-Репозиторий приватный. Перед публичным распространением проверяй права и ограничения источника.
+- оригинальные платы HAC-CPU-01, HAC-CPU-10 и HAC-CPU-20;
+- обновлённую версию Switch Mariko на плате HAD-CPU-10;
+- Switch Lite на плате HDH-CPU-02;
+- Switch OLED на плате HEG-CPU-01.
+
+Состав компонентов зависит от ревизии платы. Поэтому datasheet семейства или документ для близкого part number не считается точной спецификацией конкретной консоли без подтверждения маркировки.
+
+## Структура
+
+- [`trm/tegra-x1/`](trm/tegra-x1/) — локально сохранённые Tegra X1 TRM и их описание.
+- [`datasheets/tegra/`](datasheets/tegra/) — общий datasheet семейства NVIDIA Tegra X1.
+- [`datasheets/wireless/`](datasheets/wireless/) — Broadcom/Cypress BCM4356/CYW4356.
+- [`datasheets/storage/`](datasheets/storage/) — eMMC и e-NAND документы.
+- [`datasheets/power/`](datasheets/power/) — PMIC, зарядка и контроль заряда батареи.
+- [`datasheets/interfaces/`](datasheets/interfaces/) — USB 3.0/DisplayPort matrix switch.
+- [`datasheets/sensors/`](datasheets/sensors/) — температурный, световой и IMU-документы.
+- [`reference/`](reference/) — вспомогательные материалы для идентификации платы.
+- [`SOURCES.md`](SOURCES.md) — основной каталог компонентов, статусы подтверждения и внешние ссылки.
+- [`ADDITIONAL_PARTS.md`](ADDITIONAL_PARTS.md) — дополнительные узлы дисплейной сборки и платы.
+
+## Важные ограничения
+
+Публичного официального полного Nintendo Switch TRM или полного BOM для всех ревизий нет. Закрытые Nintendo-документы, сервисные схемы, boardview, NDA-материалы и документы без проверяемого источника сюда не добавляются. Если точный datasheet не найден, это явно отмечается в каталоге вместо подмены близким документом.
+
+Локальные PDF следует использовать с учётом лицензии и условий правообладателя. Перед распространением копий проверьте права на каждый файл; ссылки на официальные страницы производителей приведены в каталогах.
+
+## Основные внешние ориентиры
+
+- [Nintendo Switch technical specifications](https://www.nintendo.com/us/gaming-systems/switch/tech-specs/) — официальные характеристики моделей.
+- [Nintendo Switch Brew: Hardware](https://switchbrew.org/wiki/Hardware) — открытая сверка ревизий плат и маркировок компонентов.
+- [NVIDIA Developer Forums: Tegra X1 TRM](https://forums.developer.nvidia.com/t/tegra-x1-trm-dp07225001-v1-0-pdf/40610) — публичное обсуждение TRM `DP07225001`.
