@@ -1,5 +1,7 @@
 # Каталог компонентов и источников
 
+Расширенный результат поиска по всем основным категориям вынесен в [DOCUMENT_DISCOVERY.md](DOCUMENT_DISCOVERY.md). Там отдельно разобраны Tegra/TRM, LPDDR, eMMC, питание, USB-C, wireless/NFC, аудио, дисплей, сенсоры и game-card.
+
 Каталог охватывает основные узлы и маркировки, опубликованные в аппаратном справочнике Switch. Он не является полным BOM: пассивные элементы, все разъёмы, Joy-Con, док-станции и часть вспомогательных сенсоров требуют отдельной идентификации. Для ревизий HAC-001, Mariko, Lite и OLED состав компонентов различается, поэтому каждый документ привязан к конкретному part number или помечен как семейный/кандидатный. Сверка выполнена по [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware), а общие характеристики моделей — по [Nintendo technical specifications](https://www.nintendo.com/us/gaming-systems/switch/tech-specs/).
 
 ## Узлы с добавленными PDF

@@ -1,0 +1,93 @@
+# Расширенный поиск TRM и datasheet Nintendo Switch
+
+Дата проверки: 31 октября 2026 года.
+
+Этот файл фиксирует результаты расширенного поиска публичной технической документации. Под «подтверждено» здесь понимается точная маркировка детали, найденная в открытом teardown, hardware inventory или документе производителя. Слово «кандидат» означает семейный datasheet, вторичную идентификацию или документ для близкой детали. Закрытые Nintendo-файлы, FCC exhibits с одной только записью metadata и неподтверждённые утечки не выдаются за открытый официальный TRM.
+
+## 1. Tegra X1 и TRM
+
+Для раннего Switch TechInsights и iFixit указывают Nintendo-маркировку SoC `ODNX02-A2`, которую связывают с Tegra X1/T210. В репозитории уже сохранены две большие копии TRM `DP07225001`, а NVIDIA публично перечисляет редакцию 1.3 Tegra X1 TRM. Эти документы полезны как reference по Tegra X1, но не являются отдельным открытым Nintendo TRM для конкретного кристалла Switch.
+
+Для Mariko, Lite и OLED встречается связь с 16-нм Tegra X1/T214, однако открытого первичного документа NVIDIA или Nintendo с однозначной таблицей `board code → SoC marking` не найдено. Для OLED Nintendo официально пишет только «customised Tegra processor», а FCC публикует внутренние фото HEG001 без открытой расшифровки маркировки.
+
+Источники: [NVIDIA downloads](https://developer.nvidia.com/embedded/downloads), [NVIDIA TRM discussion](https://forums.developer.nvidia.com/t/tegra-x1-trm-dp07225001-v1-0-pdf/40610), [TechInsights teardown](https://www.techinsights.com/blog/nintendo-switch-teardown), [iFixit teardown](https://www.ifixit.com/Teardown/Nintendo+Switch+Teardown/78263), [FCC HDH001](https://fccid.io/BKEHDH001), [FCC HEG001](https://fccid.io/BKEHEG001).
+
+## 2. LPDDR4 и LPDDR4X
+
+Для ранней платформы подтверждена Samsung `K4F6E304HB-MGCH`, 16 Gb LPDDR4, две микросхемы по 2 GB. Для Switch Lite iFixit прямо указывает Samsung `K4U6E3S4AM-MGCJ`, 16 Gb LPDDR4X, две микросхемы.
+
+Для обычного Switch в hardware inventory также перечислены SK hynix `H9HCNNNBPUMLHR-NLE` и Micron `MT53B512M32D2NP-062-WTC`, но открытой привязки каждого варианта к HAC-CPU-10 или HAC-CPU-20 не найдено. Для OLED есть конфликт: Switchbrew указывает Samsung `K4U6E3S4AA-MGCL`, а iFixit сообщает о Micron LPDDR4 без точного part number. Поэтому для OLED обе точные маркировки остаются кандидатами.
+
+Источники: [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware), [iFixit Switch](https://www.ifixit.com/Teardown/Nintendo+Switch+Teardown/78263), [iFixit Lite](https://www.ifixit.com/Teardown/Nintendo+Switch+Lite+Teardown/126223), [Samsung LPDDR4](https://semiconductor.samsung.com/dram/lpddr/lpddr4/), [Samsung LPDDR4X](https://semiconductor.samsung.com/dram/lpddr/lpddr4x/), [Micron LPDDR4](https://www.micron.com/products/memory/lpddr-components/lpddr4).
+
+## 3. eMMC/e-NAND
+
+Для раннего Switch iFixit идентифицирует Toshiba `THGBMHG8C2LBAIL`, 32 GB eMMC. Switchbrew также перечисляет Samsung `KLMBG2JENB-B041`, 32 GB, как другой вариант ранней платформы. Это не позволяет назначить один part number каждой из HAC-CPU-01/10/20.
+
+Для Mariko hardware inventory указывает SK hynix `H26M62002JPR`, 32 GB. Для Lite iFixit указывает Samsung `KLMBG2JETD-B041`, 32 GB. Для OLED Switchbrew и CircuitScope указывают Samsung `KLMCG4JETD-B041`, 64 GB. Для этих вариантов существуют семейные eMMC документы, но часть открытых копий помечена как confidential или размещена на зеркалах.
+
+Источники: [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware), [iFixit Switch](https://www.ifixit.com/Teardown/Nintendo+Switch+Teardown/78263), [iFixit Lite PDF](https://documents.cdn.ifixit.com/pdf/ifixit/guide_126223_en.pdf), [H26M62002JPR](https://suntsu.com/product/integrated-circuits/memory/emmc-memory/h26m62002jpr/), [OLED board inventory](https://circuitscope.co.uk/board/nintendo-switch-oled), [Samsung JETD family PDF](https://www.uugear.com/doc/datasheet/KLMAG1JETD-B041.pdf).
+
+## 4. PMIC и питание
+
+Для ранней HAC-платформы repair inventory указывает основной PMIC `MAX77620AEWJ+T` и дополнительный регулятор `MAX77621AEWI+T`. Для более поздних плат и семейств Mariko/Lite/OLED ремонтные источники связывают силовую часть с `MAX77812`, но открытой Nintendo BOM для каждой платы не найдено.
+
+Для `MAX77812` есть полноценный официальный datasheet Analog Devices: 20 A quad-phase buck, вход 2.5–5.5 V, программируемые фазы и последовательности запуска. Для ранних и поздних плат есть также repair evidence по `BQ24193`, однако Nintendo-specific reference design не опубликован.
+
+Источники: [Repair Wiki](https://repair.wiki/w/Nintendo_Switch), [MAX77812](https://www.analog.com/en/products/max77812.html), [MAX77812 PDF](https://www.analog.com/media/en/technical-documentation/data-sheets/max77812.pdf), [BQ24193](https://www.ti.com/product/BQ24193), [Switch repair discussion](https://gbatemp.net/threads/nintendo-switch-repair.550083/).
+
+## 5. USB-C, зарядка и M92T36
+
+Маркировка `M92T36` подтверждена repair evidence для ранней HAC-CPU-01, Switch Lite HDH-CPU-02 и OLED HEG-CPU-01. В ремонтных материалах она описывается как USB-C/PD control IC. Публичный datasheet производителя именно для M92T36 не найден, поэтому нельзя надёжно приписывать эту маркировку конкретному vendor silicon или заявлять полную совместимость замен.
+
+`BQ24193` — документированная TI микросхема зарядки одной Li-ion ячейки с NVDC power path, BATFET и USB OTG. Её функция подтверждена официальным datasheet, но точная установка на каждой ревизии Switch требует board-specific evidence. В Switch Lite также отмечается отсутствие P13USB, поэтому USB/display topology нельзя автоматически переносить с HAC на Lite.
+
+Источники: [Mendmyi charging guide](https://mendmyi.com/blog/nintendo-switch-not-charging), [M92T36 HAC repair](https://www.tronicsfixforum.com/t/switch-wont-charge-or-turn-on-strange-issue-happened/1938), [M92T36 Lite repair](https://www.tronicsfixforum.com/t/m92t36-keeps-getting-shorted/6085), [OLED boardview discussion](https://www.badcaps.net/forum/document-software-archive/schematics-and-boardviews/3802690-nintendo-switch-oled-heg-cpu-01-boardwiew-and-photos), [BQ24193 datasheet](https://www.ti.com/lit/ds/symlink/bq24193.pdf).
+
+## 6. Wi-Fi, Bluetooth и NFC
+
+Для раннего Switch, Mariko, Lite и OLED hardware inventory указывает Broadcom `BCM4356XKUBG`. Публичный datasheet Cypress/Broadcom описывает BCM4356 как 5 GHz 802.11ac 2x2 с Bluetooth 4.1. Отдельного Nintendo TRM по radio subsystem не найдено.
+
+NFC нельзя смешивать с BCM4356. В раннем правом Joy-Con iFixit идентифицирует `ST21NFCB`; для Lite hardware inventory указывает `NFCDDR A92089 19`. Точная NFC-маркировка для Mariko и OLED в открытых источниках не подтверждена. FCC-фото подтверждают наличие внутренней радиоаппаратуры, но закрытые parts lists и схемы не раскрыты.
+
+Источники: [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware), [BCM4356 datasheet copy](https://www.alldatasheet.com/datasheet-pdf/pdf/1018098/CYPRESS/BCM4356XKUBG.html), [iFixit Switch](https://www.ifixit.com/Teardown/Nintendo+Switch+Teardown/78263), [FCC HEG001](https://fccid.io/BKEHEG001), [Nintendo OLED specs](https://www.nintendo.com/en-gb/Hardware/Nintendo-Switch-Family/Nintendo-Switch-OLED-Model/Nintendo-Switch-OLED-Model-2000984.html).
+
+## 7. Аудио
+
+Ранний Switch и Lite имеют прямое teardown-подтверждение Realtek `ALC5639`. Switchbrew также перечисляет ALC5639 для Mariko и OLED. При этом полноценный открытый официальный Realtek datasheet/TRM для ALC5639 не найден: каталоги часто подменяют его близким ALC5640 или карточками продавцов. Поэтому ALC5640 не добавляется как будто это точный Switch-документ.
+
+Открытая Nintendo schematic аудиотракта с net names, питанием, тактированием и номиналами обвязки не найдена. OLED teardown подтверждает изменение динамиков, но не раскрывает новый codec marking.
+
+Источники: [iFixit Switch](https://www.ifixit.com/Teardown/Nintendo+Switch+Teardown/78263), [iFixit Lite](https://www.ifixit.com/Teardown/Nintendo+Switch+Lite+Teardown/126223), [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware), [NVIDIA forum discussion](https://forums.developer.nvidia.com/t/jetson-alc5639-audio-codec-specs/33132).
+
+## 8. Дисплей, OLED и touchscreen
+
+Для ранней Switch TechInsights идентифицирует на отдельной display board сенсорный контроллер `FT9CJ`, вероятно относящийся к STM FingerTip. Открытого официального datasheet именно FT9CJ нет. Для OLED iFixit подтверждает Samsung-made OLED display и отдельный display power IC `S2DOS04`, но точный номер панели не опубликован.
+
+Официальные характеристики Nintendo подтверждают классы экранов: 6.2-inch LCD 1280×720 для обычной Switch, 5.5-inch LCD 1280×720 для Lite и 7-inch OLED 1280×720 для OLED Model. Точные module numbers, touch-controller revisions и display-board schematics для большинства плат не найдены.
+
+Источники: [TechInsights Switch teardown](https://www.techinsights.com/blog/nintendo-switch-teardown), [iFixit LCD guide](https://www.ifixit.com/Guide/Nintendo+Switch+LCD+Replacement/117395), [iFixit OLED teardown](https://www.ifixit.com/News/53272/nintendo-switch-oled-teardown), [Nintendo specs](https://www.nintendo.com/us/gaming-systems/switch/tech-specs/), [FCC HEG001](https://fccid.io/BKEHEG001).
+
+## 9. IMU, temperature и light sensors
+
+Для раннего Switch iFixit указывает `TMP451` и `BH1603FVC`, а также вероятный `LSM6DS3H`. TechInsights отдельно сообщает top-mark `SH641`; полное orderable-сопоставление SH641 ↔ LSM6DS3H не считается окончательно доказанным.
+
+Для раннего Joy-Con Andrews-Cooper идентифицирует IMU `IM-20600`; официальная страница TDK описывает близкий `ICM-20600` как 6-axis IMU. Для OLED iFixit подтверждает TDK-InvenSense IMU без точного part number. Для Lite точные IMU markings не найдены. Отдельный proximity IC в консоли не подтверждён; distance sensing относится к IR Motion Camera правого Joy-Con.
+
+Источники: [iFixit Switch](https://www.ifixit.com/Teardown/Nintendo+Switch+Teardown/78263), [TechInsights](https://www.techinsights.com/blog/nintendo-switch-teardown), [TMP451](https://www.ti.com/product/TMP451), [BH1603FVC](https://www.rohm.com/products/sensors-mems/ambient-light-sensor-ics/analog-current-output/bh1603fvc-product), [Andrews-Cooper Joy-Con teardown](https://www.andrews-cooper.com/tech-talks/ac-teardowns-inside-the-nintendo-switch-joy-con), [TDK ICM-20600](https://product.tdk.com/en/search/sensor/mortion-inertial/imu/info?part_no=ICM-20600).
+
+## 10. Game-card ASIC, MCU и картриджный интерфейс
+
+Публичная hardware inventory указывает разные board markings для game-card ASIC: `B1633` для раннего Switch, `B1834` для Mariko, `B1921` для Lite и `B2049` для OLED. Это board/package markings, а не раскрытые коммерческие part numbers MegaChips или Macronix.
+
+Switchbrew описывает Lotus3 как bridge ASIC между Tegra и game card. Физический интерфейс карты имеет 17 контактов, 25 MHz CLK, RCLK, CS#, 8-bit DAT7..0, VCC 3.1 V, 1.8 V I/O и proprietary SPI-like protocol. Для Lite также указана `STM32F038C6`, но не доказано, что этот MCU является game-card controller.
+
+Официальной открытой datasheet/TRM B1633/B1834/B1921/B2049 или Lotus3 не найдено. Материалы, описывающие Lotus3 и архив `datasheet.7z`, относятся к leaked/reverse-engineering sources и требуют отдельной правовой проверки.
+
+Источники: [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware), [Switchbrew Lotus3](https://switchbrew.org/wiki/Lotus3), [Switchbrew Gamecard](https://switchbrew.org/wiki/Gamecard), [RetroReversing](https://www.retroreversing.com/switch-game-card-data-sheets), [Macronix custom ROM](https://www.macronix.com/CachePages/en-us-Product-ROM-default.aspx).
+
+## Итог поиска
+
+Публичная библиотека уже покрывает основные открытые документы для SoC, wireless, storage, power, charging, sensors и interfaces. Дополнительный поиск нашёл точные board-level идентификации для Lite/OLED и новые источники по M92T36, OLED storage, game-card markings и FCC exhibits.
+
+При этом не найдено единого публичного полного Nintendo Switch TRM, production BOM, service schematic или boardview для всех ревизий. Самые большие пробелы остаются для Nintendo-specific Tegra T214 documentation, M92T36 datasheet, ALC5639 datasheet, FT9CJ datasheet, точных OLED/Lite display modules, revision-specific LPDDR mappings и официальных B1633/B1834/B1921/B2049 datasheets. Эти пробелы сохранены явно, чтобы каталог не создавал ложного впечатления полноты.
