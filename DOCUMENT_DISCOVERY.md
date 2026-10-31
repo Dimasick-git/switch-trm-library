@@ -6,7 +6,7 @@
 
 ## 1. Tegra X1 и TRM
 
-Для раннего Switch TechInsights и iFixit указывают Nintendo-маркировку SoC `ODNX02-A2`, которую связывают с Tegra X1/T210. В репозитории уже сохранены две большие копии TRM `DP07225001`, а NVIDIA публично перечисляет редакцию 1.3 Tegra X1 TRM. Эти документы полезны как reference по Tegra X1, но не являются отдельным открытым Nintendo TRM для конкретного кристалла Switch.
+Для раннего Switch TechInsights и iFixit указывают Nintendo-маркировку SoC `ODNX02-A2`, которую связывают с Tegra X1/T210. В репозитории уже сохранены две большие копии TRM `DP07225001`, а NVIDIA публично перечисляет редакцию 1.3 Tegra X1 TRM. Эти документы полезны как reference по Tegra X1, но не являются отдельным открытым Nintendo TRM для конкретного кристалла Switch. Дополнительно сохранены открытые (Non-Confidential) TRM Arm на Cortex-A57 r1p3 и GIC-400, errata Cortex-A57 и официальный whitepaper Tegra X1; см. [`trm/arm/`](trm/arm/) и [`datasheets/tegra/`](datasheets/tegra/).
 
 Для Mariko, Lite и OLED встречается связь с 16-нм Tegra X1/T214, однако открытого первичного документа NVIDIA или Nintendo с однозначной таблицей `board code → SoC marking` не найдено. Для OLED Nintendo официально пишет только «customised Tegra processor», а FCC публикует внутренние фото HEG001 без открытой расшифровки маркировки.
 
@@ -38,7 +38,7 @@
 
 ## 5. USB-C, зарядка и M92T36
 
-Маркировка `M92T36` подтверждена repair evidence для ранней HAC-CPU-01, Switch Lite HDH-CPU-02 и OLED HEG-CPU-01. В ремонтных материалах она описывается как USB-C/PD control IC. Публичный datasheet производителя именно для M92T36 не найден, поэтому нельзя надёжно приписывать эту маркировку конкретному vendor silicon или заявлять полную совместимость замен.
+Маркировка `M92T36` подтверждена repair evidence для ранней HAC-CPU-01, Switch Lite HDH-CPU-02 и OLED HEG-CPU-01. [iFixit](https://www.ifixit.com/Teardown/Nintendo+Switch+Teardown/78263) идентифицирует USB-C controller ранней платы как ROHM `BM92T36`, но на официальном CDN ROHM datasheet для BM92T36 нет. Для Switch Lite [iFixit](https://www.ifixit.com/Teardown/Nintendo+Switch+Lite+Teardown/126223) указывает ROHM `BM92T10MWV-Z`; его открытый datasheet добавлен в `datasheets/interfaces/` (см. [ADDITIONAL_PARTS.md](ADDITIONAL_PARTS.md)). В ремонтных материалах она описывается как USB-C/PD control IC. Публичный datasheet производителя именно для M92T36 не найден, поэтому нельзя надёжно приписывать эту маркировку конкретному vendor silicon или заявлять полную совместимость замен.
 
 `BQ24193` — документированная TI микросхема зарядки одной Li-ion ячейки с NVDC power path, BATFET и USB OTG. Её функция подтверждена официальным datasheet, но точная установка на каждой ревизии Switch требует board-specific evidence. В Switch Lite также отмечается отсутствие P13USB, поэтому USB/display topology нельзя автоматически переносить с HAC на Lite.
 
