@@ -14,8 +14,9 @@
 - `datasheets/wireless/Broadcom_BCM4356XKUBG_CYW4356_Datasheet.pdf` — datasheet Cypress/Broadcom CYW4356; таблица маркировок сопоставляет BCM4356XKUBG.
 - `datasheets/power/Analog_MAX77812_Datasheet.pdf` — официальный datasheet Analog Devices/Maxim MAX77812; включает вариант MAX77812EWB.
 - `reference/Nintendo_Switch_HAC-001_FCC_Internal_Photos_2016.pdf` — приложение с внутренними фото HAC-001 из публичной FCC-записи. В самом PDF есть отметка «Nintendo Confidential»; он сохранён отдельно от datasheet.
+- Ещё шесть PDF по USB/DisplayPort, зарядке, контролю батареи и сенсорам перечислены в [ADDITIONAL_PARTS.md](ADDITIONAL_PARTS.md); для IMU там явно отмечено, что это только кандидат по маркировке.
 
-## Каталог покрытия и источники
+## Каталог покрытия и источников
 
 Статусы для остальных основных компонентов, включая LCD-панель, варианты памяти и PMIC, указаны в [SOURCES.md](SOURCES.md). Там отмечено, где найден только семейный документ, где точный публичный PDF не подтверждён, а где документ не добавлен из-за несовпадения модели или отметки о конфиденциальности.
 
