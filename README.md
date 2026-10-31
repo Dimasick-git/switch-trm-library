@@ -31,6 +31,7 @@
 - [`datasheets/power/`](datasheets/power/) — PMIC, DC/DC, зарядка и контроль заряда батареи.
 - [`datasheets/interfaces/`](datasheets/interfaces/) — USB 3.0/DisplayPort matrix switch и USB-PD controller Switch Lite.
 - [`datasheets/audio/`](datasheets/audio/) — усилитель динамика Joy-Con.
+- [`datasheets/display/`](datasheets/display/) — кандидаты на драйвер подсветки и питание LCD-панели.
 - [`datasheets/sensors/`](datasheets/sensors/) — температурный, световой и IMU-документы.
 - [`reference/`](reference/) — вспомогательные материалы для идентификации платы.
 - [`SOURCES.md`](SOURCES.md) — основной каталог компонентов, статусы подтверждения и внешние ссылки.

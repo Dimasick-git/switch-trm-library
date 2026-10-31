@@ -107,3 +107,11 @@
 - **BM92T30MWV — USB-PD controller (I2C 0:0x18), все платформы.** Это имя устройства в системном ПО; разборки называют на этой позиции `BM92T36` (ранняя плата) и `BM92T10MWV-Z` (Lite). На официальном CDN ROHM datasheet BM92T30MWV нет (ответ 404).
 
 - **FTM3BD56 — контроллер сенсорного экрана (I2C 2:0x49), Icosa/Hoag/Iowa/Aula.** Это контроллер семейства ST FingerTip; открытый datasheet точной модели не найден.
+
+## Дисплей: подсветка и питание панели
+
+Точные маркировки этих узлов в открытых teardown не опубликованы. Ниже — кандидаты по ремонтным форумам; они проверены только по функции и корпусу, а не по маркировке на конкретной плате. PDF скачаны с сайтов производителей, пометок `Confidential`/NDA нет.
+
+- **TPS61163A — кандидат на драйвер подсветки LCD (ранняя Switch).** [Сохранённый datasheet TI](datasheets/display/TI_TPS61163A_Backlight_Driver_Candidate.pdf), SLVSC26B, Rev. B, May 2024, 36 страниц. На [Tronics Fix Forum](https://www.tronicsfixforum.com/t/lost-components/11558) ремонтники называют TPS61163A драйвером подсветки и подбирают обвязку по его datasheet (например, дроссель 4.7 µH); корпус DSBGA-9 совпадает с описанием «9-контактный BGA» у Lite. Маркировкой на плате это не подтверждено. Для OLED продавцы запчастей указывают микросхему подсветки с маркировкой `PF3I`; с TPS61163A она не сопоставлена. [Страница TI](https://www.ti.com/product/TPS61163A); [официальный PDF](https://www.ti.com/lit/ds/symlink/tps61163a.pdf).
+
+- **BD8316GWL — кандидат на питание (bias) LCD-панели.** [Сохранённый datasheet ROHM](datasheets/display/ROHM_BD8316GWL_LCD_Bias_Candidate.pdf), редакция от 03.08.2012, 23 страницы. Это двухканальный step-up + inverting DC/DC, то есть типичный источник положительного и отрицательного напряжения для LCD. Ремонтные форумы называют «8316»/BD8316GWL микросхемой питания LCD; точная позиция на плате не подтверждена. [Страница ROHM](https://www.rohm.com/products/power-management/switching-regulators/integrated-fet/boost-converters/bd8316gwl-product); [официальный PDF](https://fscdn.rohm.com/en/products/databook/datasheet/ic/power/switching_regulator/bd8316gwl-e.pdf).
