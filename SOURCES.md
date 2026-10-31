@@ -1,0 +1,41 @@
+# Каталог компонентов и источников
+
+Объём этого списка — 14 основных узлов/микросхем, для которых опубликованы маркировки на справочной странице аппаратной части Switch. Это не полный BOM каждой платы: пассивные элементы, все ревизии плат, разъёмы, Joy-Con и отдельные сенсоры сюда не входят. Совпадение маркировок и вариантов сверялось по [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware); спецификации Nintendo для обычной HAC-001 подтверждают, что консоль использует LCD 6,2″ 1280×720 и процессор NVIDIA Tegra ([Nintendo technical specs](https://www.nintendo.com/us/gaming-systems/switch/tech-specs/)).
+
+## Узлы с добавленными PDF
+
+1. **SoC NVIDIA Tegra X1 — ODNX02-A2 / ODNX10-A1.** В репозитории уже лежат два пользовательских TRM Tegra X1. Дополнительно сохранён [семейный datasheet NVIDIA](datasheets/tegra/NVIDIA_Tegra_X1_Family_Datasheet.pdf). В нём указаны другие коммерческие обозначения Tegra X1, а не Nintendo ODNX02-A2/ODNX10-A1; используйте его как общий reference, не как точную спецификацию Switch silicon. [Оригинал PDF](https://cdck-file-uploads-global.s3.dualstack.us-west-2.amazonaws.com/nvidia/original/2X/1/1eecf66463f700c4515bfe091b2a0f6527d13571.pdf).
+
+2. **Wi-Fi/Bluetooth Broadcom BCM4356XKUBG.** Добавлен [datasheet CYW4356](datasheets/wireless/Broadcom_BCM4356XKUBG_CYW4356_Datasheet.pdf). В таблице Broadcom/Cypress для этого варианта указана маркировка BCM4356XKUBG; документ Rev. D помечен ADVANCE. [PDF-копия DigiKey](https://media.digikey.com/pdf/Data%20Sheets/Cypress%20PDFs/CYW4356_RevD_Nov14%2C2016.pdf).
+
+3. **eMMC SK hynix H26M62002JPR, Switch Mariko.** Добавлена [семейная спецификация e-NAND](datasheets/storage/SKHynix_H26M62002JPR_eMMC_Datasheet.pdf), Rev. 1.0, Sep. 2017. В перечне моделей прямо присутствует H26M62002JPR как 32 GB, корпус 153-FBGA. [Страница архива и PDF](https://datasheet4u.com/datasheets/Hynix/H26M62002JPR/1568185).
+
+4. **Secondary PMIC MAX77812EWB.** Добавлен [официальный datasheet MAX77812](datasheets/power/Analog_MAX77812_Datasheet.pdf), Rev. 12, Oct. 2022; ordering table включает MAX77812EWB+T. Суффикс +T — вариант упаковки/поставки. [PDF Analog Devices](https://www.analog.com/media/en/technical-documentation/data-sheets/max77812.pdf).
+
+5. **FCC-фото HAC-001.** Это не TRM/datasheet, а вспомогательный документ для сверки платы и модулей. Он доступен в публичной записи [FCC ID BKEHAC001](https://fccid.io/BKEHAC001/Internal-Photos/Internal-photos-3239267); внутри PDF есть отметка «Nintendo Confidential», хотя в карточке FCC указано, что документ опубликован и не имеет активного срока конфиденциальности.
+
+## Семейные документы и ограничения
+
+6. **LCD Innolux P062CCA-AZ1 / P062CCA-AZ2.** Точный публичный datasheet/TRM панели не подтверждён. Switchbrew указывает AZ1 для обычной модели и AZ2 для Mariko, но найденные LCD PDF относились к другим панелям. Никакой похожий экран не добавлен вместо нужного.
+
+7. **Samsung eMMC KLMBG2JENB-B041, ранняя HAC.** Найдена семейная спецификация Samsung eMMC 5.1, в таблицах которой прямо указан KLMBG2JENB-B041, 32 GB. PDF размещён как вложение обсуждения [TI E2E](https://e2e.ti.com/support/processors-group/processors/f/processors-forum/673003/linux-am5728-custom-board-emmc-issue), однако сам файл помечен «SAMSUNG CONFIDENTIAL», поэтому копию в репозиторий не добавляли.
+
+8. **Toshiba eMMC THGBMHG8C2LBAIL, ранняя HAC.** Подтверждён публичный 2-страничный семейный обзор Toshiba eMMC: в таблице моделей присутствует точный THGBMHG8C2LBAIL (32 GB, JEDEC 5.1, 153-FBGA). Это обзор линейки, а не полный TRM; PDF доступен на [зеркале NTChip](https://www.ntchip.com/Datasheets/IntegratedCircuits/Toshiba_FAB_eMMC.pdf). Хост не позволил сохранить копию в этот коммит.
+
+9. **Samsung LPDDR4 K4F6E304HB-MGCH, ранняя HAC.** Найден публичный краткий product sheet с точной маркировкой, но не полный электрический/временной datasheet. Ссылка на [карточку/документ Arrow](https://static6.arrow.com/aropdfconversion/817bb2c490e9336379c57fbe4dc8ce19ade99e16/pgurl_k4f6e304hb-mgchia3107.pdf); передача самого файла с этого хоста не завершилась, поэтому он не вошёл в репозиторий.
+
+10. **SK hynix LPDDR4 H9HCNNNBPUMLHR-NLE, ранняя HAC.** Точный NLE datasheet/TRM не найден. Найденный SK hynix PDF относится к другим SKU KUMLXR-NEE/NEI с отличающимися организацией/скоростью и помечен confidential; его не добавляли как замену.
+
+11. **Micron LPDDR4 MT53B512M32D2NP-062-WTC, ранняя HAC.** Точное совпадение маркировки подтверждается карточкой компонента, но доступный публичный результат не является полноценным datasheet. Официальная страница Micron относится к варианту AUT:C, а не точному WT:C; PDF для целевой ревизии не добавлен.
+
+12. **Samsung LPDDR4x K4U6E3S4AM-MGCJ, Mariko.** Публичный datasheet/TRM с точным суффиксом MGCJ не подтверждён. Документ на близкую маркировку MGCL не добавлен, потому что это другой part number.
+
+13. **Primary PMIC MAX77620AEWJ / MAX77620HEWJ.** Маркировки для обычной Switch и Mariko подтверждаются аппаратным справочником, но проверяемый публичный PDF datasheet/TRM не найден. Карточки продавцов без содержимого технического документа не считались достаточным источником.
+
+14. **MAX77621AEWI / MAX77812EWB.** Для MAX77812EWB документ добавлен выше. Публичный точный datasheet для MAX77621AEWI не подтверждён; найденные сторонние PDF-ссылки не соответствовали этой микросхеме.
+
+15. **Audio codec Realtek ALC5639.** Публичный datasheet/TRM точной модели не найден. ALC5640 — отдельный близкий codec, и его datasheet не добавлялся как будто он относится к ALC5639.
+
+16. **Game-card interface ASIC B1633 / B1834.** Найдено упоминание предварительного Lotus3 Bridge ASIC PDF в сообществе, но точная связь номера документа с маркировками B1633/B1834 не подтверждена, а ссылка на сам файл была недоступна при скачивании. Поэтому он не добавлен.
+
+Для новых моделей/ревизий Switch список нужно расширять отдельно, сверяя маркировки на соответствующей плате. Наличие похожего part-family документа не означает, что он полностью описывает точную модификацию чипа в консоли.
