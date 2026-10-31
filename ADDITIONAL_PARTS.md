@@ -34,7 +34,7 @@
 
 ### PDF, добавленные в репозиторий
 
-- **BQ24072 — зарядный контроллер Joy-Con (левый и правый).** [Сохранённый datasheet TI](datasheets/power/TI_BQ24072_Joy-Con_Battery_Charger_Datasheet.pdf), SLUS810N, Rev. N, Oct. 2021, 55 страниц. Документ общий для BQ24072/73/74/75/79 и содержит точную модель BQ24072. Switchbrew указывает чип семейства BQ2407x и в Pro Controller. [Страница TI](https://www.ti.com/product/BQ24072); [официальный PDF](https://www.ti.com/lit/ds/symlink/bq24072.pdf).
+- **BQ24072 — зарядный контроллер Joy-Con (левый и правый).** [Сохранённый datasheet TI](datasheets/power/TI_BQ24072_Joy-Con_Battery_Charger_Datasheet.pdf), SLUS810N, Rev. N, Oct. 2021, 55 страниц. Документ общий для BQ24072/73/74/75/79 и содержит точную модель BQ24072. Маркировку `CKP` на этом чипе указывают [TechInsights](https://www.techinsights.com/blog/nintendo-switch-teardown) для обоих Joy-Con и Switchbrew для Pro Controller; в таблице TI `CKP` принадлежит `BQ24072RGT` (у BQ24073 — `CKQ`, у BQ24074 — `NXK`), так что в обоих контроллерах стоит именно BQ24072. [Страница TI](https://www.ti.com/product/BQ24072); [официальный PDF](https://www.ti.com/lit/ds/symlink/bq24072.pdf).
 
 - **MX25U4033E — SPI flash Joy-Con, 4 Mbit, 1.8 V.** [Сохранённый datasheet Macronix](datasheets/storage/Macronix_MX25U4033E_Joy-Con_SPI_Flash_Datasheet.pdf), P/N PM1755, Rev. 1.9, Jan. 12, 2016, 70 страниц. Точное совпадение part number; это PDF-копия дистрибьютора Rapid Electronics, а не файл с macronix.com. [PDF-копия](https://static.rapidonline.com/pdf/73-3760.pdf).
 
