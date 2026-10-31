@@ -116,4 +116,6 @@
 
 - **BD8316GWL — кандидат на питание (bias) LCD-панели.** [Сохранённый datasheet ROHM](datasheets/display/ROHM_BD8316GWL_LCD_Bias_Candidate.pdf), редакция от 03.08.2012, 23 страницы. Это двухканальный step-up + inverting DC/DC, то есть типичный источник положительного и отрицательного напряжения для LCD. Ремонтные форумы называют «8316»/BD8316GWL микросхемой питания LCD; точная позиция на плате не подтверждена. [Страница ROHM](https://www.rohm.com/products/power-management/switching-regulators/integrated-fet/boost-converters/bd8316gwl-product); [официальный PDF](https://fscdn.rohm.com/en/products/databook/datasheet/ic/power/switching_regulator/bd8316gwl-e.pdf).
 
+## Прочее питание платы
+
 - **MAX8969 — boost-преобразователь 5 V для вентилятора и зарядки Joy-Con (Mariko), без локальной копии.** По [Tronics Fix Forum](https://www.tronicsfixforum.com/t/info-board-diagram-and-part-numbers/91) на плате Mariko стоит чип с маркировкой `+AJZxxx`. Участники форума сопоставляют `+AJZ` с MAX8969EWL50+, а `+ALJ` — с MAX8969EWL53+ (последние три символа — date code); по таблицам Analog Devices это не проверено. Серверы ADI и Farnell сбрасывали соединение при скачивании. [Страница ADI](https://www.analog.com/en/products/max8969.html).
