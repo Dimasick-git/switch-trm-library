@@ -26,6 +26,7 @@
 - [`datasheets/tegra/`](datasheets/tegra/) — общий datasheet семейства NVIDIA Tegra X1.
 - [`datasheets/wireless/`](datasheets/wireless/) — Broadcom/Cypress BCM4356/CYW4356.
 - [`datasheets/storage/`](datasheets/storage/) — eMMC и e-NAND документы.
+- [`datasheets/memory/`](datasheets/memory/) — LPDDR4/LPDDR4X документы и семейные datasheet.
 - [`datasheets/power/`](datasheets/power/) — PMIC, зарядка и контроль заряда батареи.
 - [`datasheets/interfaces/`](datasheets/interfaces/) — USB 3.0/DisplayPort matrix switch.
 - [`datasheets/sensors/`](datasheets/sensors/) — температурный, световой и IMU-документы.

@@ -4,6 +4,16 @@
 
 Каталог охватывает основные узлы и маркировки, опубликованные в аппаратном справочнике Switch. Он не является полным BOM: пассивные элементы, все разъёмы, Joy-Con, док-станции и часть вспомогательных сенсоров требуют отдельной идентификации. Для ревизий HAC-001, Mariko, Lite и OLED состав компонентов различается, поэтому каждый документ привязан к конкретному part number или помечен как семейный/кандидатный. Сверка выполнена по [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware), а общие характеристики моделей — по [Nintendo technical specifications](https://www.nintendo.com/us/gaming-systems/switch/tech-specs/).
 
+## Недавно добавленные PDF
+
+В каталог добавлены реальные PDF-файлы, которые скачиваются и открываются локально:
+
+- [Samsung K4F6E3S4HM-MGCJ LPDDR4](datasheets/memory/Samsung_K4F6E3S4HM_MGCJ_LPDDR4_Datasheet.pdf) — 16 Gb LPDDR4 SDRAM, семейный документ для сопоставления с LPDDR4-компонентами ранней Switch. Источник-копия: [NXP community attachment](https://community.nxp.com/pwmxy87654/attachments/pwmxy87654/imx-processors/178542/1/K4F6E3S4HM-MGCJ_200F_10x15_R10.pdf). Это не точный K4F6E304HB-MGCH и не точный K4U6E3S4AM-MGCJ.
+- [Samsung KLMxGxJENB-B041 eMMC](datasheets/storage/Samsung_KLMBG2JENB_B041_eMMC_Datasheet.pdf) — 28-страничный документ Samsung для семейства eMMC 5.1, в котором присутствует part-family ранней Switch. Источник-копия: [TI E2E attachment](https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/791/KLMxGxJENB_2D00_B041_2800_eMMC5.1-1ynm-based-e_5F00_MMC_2900_1.0.pdf).
+- [Samsung JETD-B041 eMMC family](datasheets/storage/Samsung_JETD_B041_eMMC_Family_Datasheet.pdf) — семейный 28-страничный документ для 32/64 GB JETD-B041 вариантов, включая семейство Lite/OLED. Источник-копия: [UUgear mirror](https://www.uugear.com/doc/datasheet/KLMAG1JETD-B041.pdf).
+
+Страницы-карточки продавцов и HTML, сохранённые под расширением PDF, не добавляются. Для M92T36, ALC5639, FT9CJ, B1633/B1834/B1921/B2049 и точного K4U6E3S4AM-MGCJ открытый проверяемый datasheet PDF пока не найден.
+
 ## Узлы с добавленными PDF
 
 1. **SoC NVIDIA Tegra X1 — ODNX02-A2 / ODNX10-A1.** В репозитории уже лежат две локальные копии публичных TRM Tegra X1. Дополнительно сохранён [семейный datasheet NVIDIA](datasheets/tegra/NVIDIA_Tegra_X1_Family_Datasheet.pdf). В нём указаны другие коммерческие обозначения Tegra X1, а не Nintendo ODNX02-A2/ODNX10-A1; используйте его как общий reference, не как точную спецификацию Switch silicon. [Оригинал PDF](https://cdck-file-uploads-global.s3.dualstack.us-west-2.amazonaws.com/nvidia/original/2X/1/1eecf66463f700c4515bfe091b2a0f6527d13571.pdf).
