@@ -14,19 +14,19 @@
 
 ## 2. LPDDR4 и LPDDR4X
 
-Для ранней платформы подтверждена Samsung `K4F6E304HB-MGCH`, 16 Gb LPDDR4, две микросхемы по 2 GB. Для Switch Lite iFixit прямо указывает Samsung `K4U6E3S4AM-MGCJ`, 16 Gb LPDDR4X, две микросхемы.
+Для ранней платформы подтверждена Samsung `K4F6E304HB-MGCH`, 16 Gb LPDDR4, две микросхемы по 2 GB. Для Switch Lite iFixit прямо указывает Samsung `K4U6E3S4AM-MGCJ`, 16 Gb LPDDR4X, две микросхемы. В библиотеку добавлен скачанный product-list SK hynix; он содержит ближайшие H9HCNNN/H54G-позиции, но в проверенной копии exact `H9HCNNNBPUMLHR-NLE` отсутствует.
 
 Для обычного Switch в hardware inventory также перечислены SK hynix `H9HCNNNBPUMLHR-NLE` и Micron `MT53B512M32D2NP-062-WTC`, но открытой привязки каждого варианта к HAC-CPU-10 или HAC-CPU-20 не найдено. Для OLED есть конфликт: Switchbrew указывает Samsung `K4U6E3S4AA-MGCL`, а iFixit сообщает о Micron LPDDR4 без точного part number. Поэтому для OLED обе точные маркировки остаются кандидатами.
 
-Источники: [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware), [iFixit Switch](https://www.ifixit.com/Teardown/Nintendo+Switch+Teardown/78263), [iFixit Lite](https://www.ifixit.com/Teardown/Nintendo+Switch+Lite+Teardown/126223), [Samsung LPDDR4](https://semiconductor.samsung.com/dram/lpddr/lpddr4/), [Samsung LPDDR4X](https://semiconductor.samsung.com/dram/lpddr/lpddr4x/), [Micron LPDDR4](https://www.micron.com/products/memory/lpddr-components/lpddr4).
+Источники: [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware), [iFixit Switch](https://www.ifixit.com/Teardown/Nintendo+Switch+Teardown/78263), [iFixit Lite](https://www.ifixit.com/Teardown/Nintendo+Switch+Lite+Teardown/126223), [Samsung LPDDR4](https://semiconductor.samsung.com/dram/lpddr/lpddr4/), [Samsung LPDDR4X](https://semiconductor.samsung.com/dram/lpddr/lpddr4x/), [SK hynix product-list PDF](https://suntsu.com/wp-content/uploads/2026/09/H9HCNNNCPMMLXR-NEE_Datasheet.pdf), [Micron LPDDR4](https://www.micron.com/products/memory/lpddr-components/lpddr4).
 
 ## 3. eMMC/e-NAND
 
-Для раннего Switch iFixit идентифицирует Toshiba `THGBMHG8C2LBAIL`, 32 GB eMMC. Switchbrew также перечисляет Samsung `KLMBG2JENB-B041`, 32 GB, как другой вариант ранней платформы. Это не позволяет назначить один part number каждой из HAC-CPU-01/10/20.
+Для раннего Switch iFixit идентифицирует Toshiba `THGBMHG8C2LBAIL`, 32 GB eMMC. В библиотеку добавлен Toshiba e-MMC product-list PDF, где exact part присутствует в таблице: 15 nm, JEDEC 5.1, 153-FBGA 11.5×13 mm. Switchbrew также перечисляет Samsung `KLMBG2JENB-B041`, 32 GB, как другой вариант ранней платформы. Это не позволяет назначить один part number каждой из HAC-CPU-01/10/20.
 
 Для Mariko hardware inventory указывает SK hynix `H26M62002JPR`, 32 GB. Для Lite iFixit указывает Samsung `KLMBG2JETD-B041`, 32 GB. Для OLED Switchbrew и CircuitScope указывают Samsung `KLMCG4JETD-B041`, 64 GB. Для этих вариантов существуют семейные eMMC документы, но часть открытых копий помечена как confidential или размещена на зеркалах.
 
-Источники: [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware), [iFixit Switch](https://www.ifixit.com/Teardown/Nintendo+Switch+Teardown/78263), [iFixit Lite PDF](https://documents.cdn.ifixit.com/pdf/ifixit/guide_126223_en.pdf), [H26M62002JPR](https://suntsu.com/product/integrated-circuits/memory/emmc-memory/h26m62002jpr/), [OLED board inventory](https://circuitscope.co.uk/board/nintendo-switch-oled), [Samsung JETD family PDF](https://www.uugear.com/doc/datasheet/KLMAG1JETD-B041.pdf).
+Источники: [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware), [iFixit Switch](https://www.ifixit.com/Teardown/Nintendo+Switch+Teardown/78263), [iFixit Lite PDF](https://documents.cdn.ifixit.com/pdf/ifixit/guide_126223_en.pdf), [Toshiba FAB eMMC PDF](https://www.mouser.lt/datasheet/2/408/Toshiba_FAB_eMMC_Web-963994.pdf), [H26M62002JPR](https://suntsu.com/product/integrated-circuits/memory/emmc-memory/h26m62002jpr/), [OLED board inventory](https://circuitscope.co.uk/board/nintendo-switch-oled), [Samsung JETD family PDF](https://www.uugear.com/doc/datasheet/KLMAG1JETD-B041.pdf).
 
 ## 4. PMIC и питание
 
