@@ -46,6 +46,14 @@
 
 - **RP602Z330C — buck-boost DC/DC 3.3 V Switch Lite.** [Сохранённый datasheet Nisshinbo (ex-Ricoh)](datasheets/power/Nisshinbo_RP602Z330C_Buck-Boost_Lite_Datasheet.pdf), No. EA-353-251006, Oct. 2025, 34 страницы. Документ общий для RP602x; вариант `RP602Z330C` (маркировка EN) указан в таблице part marking. Маркировку для HDH-CPU-02 даёт iFixit. [Официальный PDF](https://www.nisshinbo-microdevices.co.jp/en/pdf/datasheet/rp602-ea.pdf).
 
+- **CYW20734 / BCM20734 — Bluetooth SoC Joy-Con и Pro Controller.** [Сохранённый datasheet Infineon (Cypress)](datasheets/wireless/Infineon_CYW20734_Joy-Con_Pro_Controller_Bluetooth_Datasheet.pdf), Document Number 002-14874, Rev. *S, Oct. 2016, 51 страница. Чип BCM20734 в обоих Joy-Con указывают iFixit и TechInsights, в Pro Controller Switchbrew видит маркировку `BCM20734UA1`. [PDF Infineon](https://www.infineon.com/dgdl/Infineon-CYW20734_Single-Chip_Bluetooth_Transceiver_for_Wireless_Input_Devices_Datasheet-AdditionalTechnicalInformation-v20_00-EN.pdf?fileId=8ac78c8c7d0d8da4017d0ee2030d683e).
+
+- **ST21NFCB — NFC правого Joy-Con.** [Сохранённый data brief ST](datasheets/wireless/ST_ST21NFCB_Joy-Con_NFC_Data_Brief.pdf), DocID023616, Rev. 1, Feb. 2014, 8 страниц. Это краткое описание; полного datasheet в открытых источниках нет. [Страница ST](https://www.st.com/en/secure-mcus/st21nfcb.html).
+
+- **ST21NFCD — NFC Switch Lite.** [Сохранённый data brief ST](datasheets/wireless/ST_ST21NFCD_Lite_NFC_Data_Brief.pdf), DocID030297, Rev. 2, Feb. 2017, 3 страницы. Маркировку даёт iFixit; Switchbrew указывает для Lite NFC-чип с маркировкой `NFCDDR A92089 19`, вероятно это тот же компонент. Полного datasheet в открытых источниках нет. [Страница ST](https://www.st.com/en/secure-mcus/st21nfcd.html).
+
+- **ABLIC S-1318 — LDO-регулятор Pro Controller (маркировка `D1878`).** [Сохранённый datasheet ABLIC](datasheets/power/ABLIC_S-1318_Pro_Controller_LDO_Datasheet.pdf), Rev. 1.3, 2023, 42 страницы. Серия выпускается в корпусе HSNT-4(1010), который указывает Switchbrew; таблицы маркировок в datasheet нет, поэтому сопоставление `D1878` ↔ S-1318 дано только по Switchbrew. [Официальный PDF](https://www.ablic.com/en/doc/datasheet/voltage_regulator/S1318_E.pdf).
+
 ### PDF для док-станции
 
 Маркировки на корпусах сверены с таблицами Package Option / Part Marking в самих datasheet.
@@ -58,25 +66,17 @@
 
 - **BD2242G — high-side power switch USB-A, док OLED (две штуки).** [Сохранённый datasheet ROHM](datasheets/power/ROHM_BD2242G_OLED_Dock_USB_Power_Switch_Datasheet.pdf), Rev. 006, Nov. 2020, 31 страница; документ общий для BD2222G/BD2242G/BD2243G. Маркировка `AY` по ChargerLAB совпадает с таблицей ROHM для BD2242G. [Страница ROHM](https://www.rohm.com/products/power-management/power-management-switch-ics/1-channel-high-side-switch-ics/bd2242g-product); [официальный PDF](https://fscdn.rohm.com/en/products/databook/datasheet/ic/power/power_switch/bd2242g-e.pdf).
 
+- **STM32F070RBT6 — MCU док-станции HEG-CDH-MAIN-02.** [Сохранённый datasheet ST](datasheets/mcu/ST_STM32F070RB_OLED_Dock_MCU_Datasheet.pdf), DS10697, Rev. 4, Apr. 2024, 84 страницы; документ общий для STM32F070CB/RB/C6/F6. Маркировку для дока OLED дают Switchbrew и ChargerLAB. [Страница ST](https://www.st.com/en/microcontrollers-microprocessors/stm32f070rb.html); [reference manual RM0360](https://www.st.com/resource/en/reference_manual/dm00091010-stm32f030x4x6x8xc-and-stm32f070x6xb-advanced-armbased-32bit-mcus-stmicroelectronics.pdf) (без локальной копии).
+
 ### Публичные документы без локальной копии
 
-Серверы ST, Infineon и ABLIC отклоняли автоматическую загрузку, поэтому копий этих документов в репозитории нет. Их можно скачать вручную с официальных страниц и добавить после проверки.
-
-- **ST21NFCB — NFC правого Joy-Con.** В открытом доступе найден только 8-страничный data brief ST (DocID023616, Rev. 1, Feb. 2014); полного datasheet в открытых источниках нет. [Страница ST](https://www.st.com/en/secure-mcus/st21nfcb.html); [data brief](https://www.st.com.cn/resource/en/data_brief/st21nfcb.pdf).
-
-- **ST21NFCD — NFC Switch Lite.** Маркировку даёт iFixit; Switchbrew указывает для Lite NFC-чип с маркировкой `NFCDDR A92089 19`, вероятно это тот же компонент. Документы ST собраны на [странице продукта](https://www.st.com/en/secure-mcus/st21nfcd.html); какие из них открыты, проверить не удалось.
-
-- **CYW20734 / BCM20734 — Bluetooth SoC Joy-Con и Pro Controller.** Infineon публикует datasheet `CYW20734 Single-Chip Bluetooth Transceiver for Wireless Input Devices`; ссылку на него даёт Switchbrew. [PDF Infineon](https://www.infineon.com/dgdl/Infineon-CYW20734_Single-Chip_Bluetooth_Transceiver_for_Wireless_Input_Devices_Datasheet-AdditionalTechnicalInformation-v20_00-EN.pdf?fileId=8ac78c8c7d0d8da4017d0ee2030d683e).
+Серверы ST отклоняли автоматическую загрузку, поэтому копий этих документов в репозитории нет. Их можно скачать вручную с официальных страниц и добавить после проверки.
 
 - **STM32L052 — MCU Pro Controller (маркировка `32LP052`).** [Datasheet ST](https://www.st.com/resource/en/datasheet/stm32l052c6.pdf).
-
-- **ABLIC S-1318 — LDO-регулятор Pro Controller (маркировка `D1878`).** Сопоставление маркировки дано по Switchbrew. [Datasheet ABLIC](https://www.ablic.com/en/doc/datasheet/voltage_regulator/S1318_E.pdf).
 
 - **STM32F038C6 — MCU Switch Lite (HDH-CPU-02).** Открытый datasheet ST для линейки `STM32F038x6` (DM00110868). [Страница ST](https://www.st.com/en/microcontrollers-microprocessors/stm32f038c6.html).
 
 - **LD39020D — LDO в Joy-Con и раннем доке.** Маркировку даёт TechInsights. Открытый datasheet ST доступен на [странице продукта](https://www.st.com/en/power-management/ld39020.html).
-
-- **STM32F070RBT6 — MCU док-станции HEG-CDH-MAIN-02.** Открытый datasheet ST DS10697 (Rev. 4, Apr. 2024) общий для STM32F070CB/RB/C6/F6. [Страница ST](https://www.st.com/en/microcontrollers-microprocessors/stm32f070rb.html); [официальный PDF](https://www.st.com/resource/en/datasheet/stm32f070rb.pdf); [reference manual RM0360](https://www.st.com/resource/en/reference_manual/dm00091010-stm32f030x4x6x8xc-and-stm32f070x6xb-advanced-armbased-32bit-mcus-stmicroelectronics.pdf).
 
 ### Не удалось подтвердить точный документ
 
@@ -96,9 +96,9 @@
 
 - **FAN53528 — I2C-программируемый buck-регулятор питания RAM (I2C 4:0x52), Hoag/Iowa/Aula.** [Сохранённый datasheet onsemi](datasheets/power/onsemi_FAN53528_RAM_Buck_Regulator_Datasheet.pdf), FAN53528/D, Rev. 4, Feb. 2025, 20 страниц. Switchbrew указывает адрес 0x52, а для прошивок 4.0.0–8.0.0 — запись `A4` (8-битная форма того же адреса). По таблице I2C Slave Address в datasheet адрес `A4` имеют варианты FAN53528DUC/EUC/GUC, а у FAN53528BUC — `A0`, поэтому вариант BUC исключён. onsemi помечает FAN53528 как Last Shipments. [Страница onsemi](https://www.onsemi.com/products/power-management/dc-dc-power-conversion/converters/FAN53528); [официальный PDF](https://www.onsemi.com/pdf/datasheet/fan53528-d.pdf).
 
-### Без локальной копии
+- **MAX77801 — buck-boost регулятор питания аудиокодека ALC5639 (I2C 4:0x18), только Aula (OLED), прошивки 12.0.0+.** [Сохранённый datasheet Analog Devices](datasheets/power/ADI_MAX77801_OLED_Audio_Buck-Boost_Datasheet.pdf), 19-7515, Rev. 8, Jun. 2023, 31 страница. 7-битный slave address 0x18 в datasheet совпадает с таблицей Switchbrew. [Страница ADI](https://www.analog.com/en/products/max77801.html).
 
-- **MAX77801 — buck-boost регулятор питания аудиокодека ALC5639 (I2C 4:0x18), только Aula (OLED), прошивки 12.0.0+.** Открытый datasheet Analog Devices существует, но серверы ADI сбрасывали соединение при скачивании. [Страница ADI](https://www.analog.com/en/products/max77801.html); [официальный PDF](https://www-cce.cldnet.analog.com/media/en/technical-documentation/data-sheets/max77801.pdf).
+### Без локальной копии
 
 - **INA226 — монитор тока и напряжения (I2C шина 1, адреса 0x40–0x4E).** В таблице Switchbrew эти устройства отмечены как `Factory`: они используются на заводских и отладочных платах, а не в розничных консолях. Открытый datasheet TI: [страница TI](https://www.ti.com/product/INA226).
 
@@ -118,4 +118,4 @@
 
 ## Прочее питание платы
 
-- **MAX8969 — boost-преобразователь 5 V для вентилятора и зарядки Joy-Con (Mariko), без локальной копии.** По [Tronics Fix Forum](https://www.tronicsfixforum.com/t/info-board-diagram-and-part-numbers/91) на плате Mariko стоит чип с маркировкой `+AJZxxx`. Участники форума сопоставляют `+AJZ` с MAX8969EWL50+, а `+ALJ` — с MAX8969EWL53+ (последние три символа — date code); по таблицам Analog Devices это не проверено. Серверы ADI и Farnell сбрасывали соединение при скачивании. [Страница ADI](https://www.analog.com/en/products/max8969.html).
+- **MAX8969 — boost-преобразователь 5 V для вентилятора и зарядки Joy-Con (Mariko).** [Сохранённый datasheet Analog Devices](datasheets/power/ADI_MAX8969_Mariko_5V_Boost_Datasheet.pdf), 19-6038, Rev. 7, Apr. 2020, 18 страниц. По [Tronics Fix Forum](https://www.tronicsfixforum.com/t/info-board-diagram-and-part-numbers/91) на плате Mariko стоит чип с маркировкой `+AJZxxx`; участники форума сопоставляют `+AJZ` с MAX8969EWL50+, а `+ALJ` — с MAX8969EWL53+ (последние три символа — date code). По таблице вариантов в datasheet EWL50+ даёт на выходе 5.0 V, а EWL53+ — 5.3 V, что согласуется с цепью 5 V. Маркировок корпуса в datasheet нет, поэтому сопоставление `AJZ` ↔ EWL50+ остаётся по данным форума. [Страница ADI](https://www.analog.com/en/products/max8969.html).
