@@ -83,3 +83,27 @@
 - **STM32P411 — MCU правого Joy-Con.** Маркировка не совпадает с публичными part number STM32; точная модель не подтверждена.
 
 - **ROHM BM92T36 и док-станция.** На официальном CDN ROHM datasheet для BM92T36, BM92T17 и BM92T55 нет (ответ 404), открытые копии тоже не найдены. Для MegaChips STDP2550, Realtek RTD2172N и RTL8154B, Genesys GL3510 и ROHM BD92B17 открытые datasheet точных моделей не найдены. Для Macronix MX25L512E, MX25V2006E и Winbond 25X20CL нашлись только копии на сторонних сайтах или документы на соседние part number, поэтому они не добавлены. Для VIA Labs VL210 найден только `Preliminary Engineering Draft` Rev. 0.80 (2014) на хостинге дистрибьютора LCSC с запретом воспроизведения без разрешения VIA Labs. Копия не добавлена: [ссылка](https://atta.szlcsc.com/upload/public/pdf/source/20161119/1479540132786.pdf).
+
+## Устройства из таблицы I2C Switchbrew
+
+Источник — таблица `I2cDevice` на странице [Switchbrew Bus services](https://switchbrew.org/wiki/Bus_services): в ней перечислены I2C-устройства, к которым обращается системное ПО, с номером шины, адресом и списком платформ (Icosa — ранняя Switch, Iowa — Mariko, Hoag — Lite, Aula — OLED). Адреса из таблицы сверены с адресами в самих datasheet, поэтому можно определить конкретный вариант чипа. Все PDF скачаны с сайтов производителей и проверены: пометок `Confidential`/NDA нет.
+
+### PDF, добавленные в репозиторий
+
+- **BH1730FVC — цифровой датчик окружающего света (I2C 1:0x29), Icosa/Hoag/Iowa/Aula.** [Сохранённый datasheet ROHM](datasheets/sensors/ROHM_BH1730FVC_Ambient_Light_Sensor_Datasheet.pdf), Rev. 001, Jun. 2016, 23 страницы. Slave address `0101001` (0x29) в datasheet совпадает с таблицей Switchbrew. iFixit на ранней плате определил `BH1603FVC` (аналоговый датчик без I2C, его datasheet тоже лежит в `datasheets/sensors/`), а системное ПО работает с BH1730 по I2C; какой датчик стоит на конкретной плате, нужно проверять по маркировке. [Официальный PDF](https://fscdn.rohm.com/en/products/databook/datasheet/ic/sensor/light/bh1730fvc-e.pdf).
+
+- **NCT72 — датчик температуры (I2C 0:0x4C), все платформы.** [Сохранённый datasheet onsemi](datasheets/sensors/onsemi_NCT72_Temperature_Sensor_Datasheet.pdf), NCT72/D, Rev. 6, Feb. 2026, 22 страницы. Switchbrew даёт NCT72 тот же адрес 0x4C, что и TMP451, то есть это взаимозаменяемая альтернатива на той же позиции. По datasheet адрес 0x4C у обычного NCT72, а у варианта NCT72D — 0x4D, поэтому речь о NCT72 без суффикса D. [Официальный PDF](https://www.onsemi.com/pdf/datasheet/nct72-d.pdf).
+
+- **FAN53528 — I2C-программируемый buck-регулятор питания RAM (I2C 4:0x52), Hoag/Iowa/Aula.** [Сохранённый datasheet onsemi](datasheets/power/onsemi_FAN53528_RAM_Buck_Regulator_Datasheet.pdf), FAN53528/D, Rev. 4, Feb. 2025, 20 страниц. Switchbrew указывает адрес 0x52, а для прошивок 4.0.0–8.0.0 — запись `A4` (8-битная форма того же адреса). По таблице I2C Slave Address в datasheet адрес `A4` имеют варианты FAN53528DUC/EUC/GUC, а у FAN53528BUC — `A0`, поэтому вариант BUC исключён. onsemi помечает FAN53528 как Last Shipments. [Страница onsemi](https://www.onsemi.com/products/power-management/dc-dc-power-conversion/converters/FAN53528); [официальный PDF](https://www.onsemi.com/pdf/datasheet/fan53528-d.pdf).
+
+### Без локальной копии
+
+- **MAX77801 — buck-boost регулятор питания аудиокодека ALC5639 (I2C 4:0x18), только Aula (OLED), прошивки 12.0.0+.** Открытый datasheet Analog Devices существует, но серверы ADI сбрасывали соединение при скачивании. [Страница ADI](https://www.analog.com/en/products/max77801.html); [официальный PDF](https://www-cce.cldnet.analog.com/media/en/technical-documentation/data-sheets/max77801.pdf).
+
+- **INA226 — монитор тока и напряжения (I2C шина 1, адреса 0x40–0x4E).** В таблице Switchbrew эти устройства отмечены как `Factory`: они используются на заводских и отладочных платах, а не в розничных консолях. Открытый datasheet TI: [страница TI](https://www.ti.com/product/INA226).
+
+### Не удалось подтвердить точный документ
+
+- **BM92T30MWV — USB-PD controller (I2C 0:0x18), все платформы.** Это имя устройства в системном ПО; разборки называют на этой позиции `BM92T36` (ранняя плата) и `BM92T10MWV-Z` (Lite). На официальном CDN ROHM datasheet BM92T30MWV нет (ответ 404).
+
+- **FTM3BD56 — контроллер сенсорного экрана (I2C 2:0x49), Icosa/Hoag/Iowa/Aula.** Это контроллер семейства ST FingerTip; открытый datasheet точной модели не найден.
