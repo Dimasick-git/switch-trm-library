@@ -35,7 +35,7 @@
 
 6. **LCD Innolux P062CCA-AZ1 / P062CCA-AZ2.** Точный публичный datasheet/TRM панели не подтверждён. Switchbrew указывает AZ1 для обычной модели и AZ2 для Mariko, но найденные LCD PDF относились к другим панелям. Никакой похожий экран не добавлен вместо нужного.
 
-7. **Samsung eMMC KLMBG2JENB-B041, ранняя HAC.** Найдена семейная спецификация Samsung eMMC 5.1, в таблицах которой прямо указан KLMBG2JENB-B041, 32 GB. PDF размещён как вложение обсуждения [TI E2E](https://e2e.ti.com/support/processors-group/processors/f/processors-forum/673003/linux-am5728-custom-board-emmc-issue), однако сам файл помечен «SAMSUNG CONFIDENTIAL», поэтому копию в репозиторий не добавляли.
+7. **Samsung eMMC KLMBG2JENB-B041, ранняя HAC.** Найдена семейная спецификация Samsung eMMC 5.1, в таблицах которой прямо указан KLMBG2JENB-B041, 32 GB. PDF размещён как вложение обсуждения [TI E2E](https://e2e.ti.com/support/processors-group/processors/f/processors-forum/673003/linux-am5728-custom-board-emmc-issue), сам файл помечен «SAMSUNG CONFIDENTIAL». Локальная копия при этом лежит в репозитории: [datasheets/storage/Samsung_KLMBG2JENB_B041_eMMC_Datasheet.pdf](datasheets/storage/Samsung_KLMBG2JENB_B041_eMMC_Datasheet.pdf) (см. раздел «Недавно добавленные PDF»).
 
 8. **Toshiba eMMC THGBMHG8C2LBAIL, ранняя HAC.** Добавлен скачанный 3-страничный семейный обзор Toshiba eMMC: в таблице моделей присутствует точный THGBMHG8C2LBAIL (32 GB, 15 nm, JEDEC 5.1, 153-FBGA 11.5×13 mm). Это обзор линейки, а не полный TRM; локальная копия лежит в `datasheets/storage/Toshiba_FAB_eMMC_Product_List.pdf`, источник — [Toshiba FAB eMMC PDF](https://www.mouser.lt/datasheet/2/408/Toshiba_FAB_eMMC_Web-963994.pdf).
 
