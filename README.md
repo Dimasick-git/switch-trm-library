@@ -23,16 +23,18 @@
 ## Структура
 
 - [`trm/tegra-x1/`](trm/tegra-x1/) — локально сохранённые Tegra X1 TRM и их описание.
-- [`datasheets/tegra/`](datasheets/tegra/) — общий datasheet семейства NVIDIA Tegra X1.
+- [`trm/arm/`](trm/arm/) — открытые (Non-Confidential) TRM Arm на Cortex-A57 и GIC-400 из состава Tegra X1, плюс errata Cortex-A57.
+- [`datasheets/tegra/`](datasheets/tegra/) — общий datasheet семейства NVIDIA Tegra X1 и официальный whitepaper Tegra X1.
 - [`datasheets/wireless/`](datasheets/wireless/) — Broadcom/Cypress BCM4356/CYW4356.
 - [`datasheets/storage/`](datasheets/storage/) — eMMC и e-NAND документы.
 - [`datasheets/memory/`](datasheets/memory/) — LPDDR4/LPDDR4X документы и семейные datasheet.
-- [`datasheets/power/`](datasheets/power/) — PMIC, зарядка и контроль заряда батареи.
-- [`datasheets/interfaces/`](datasheets/interfaces/) — USB 3.0/DisplayPort matrix switch.
+- [`datasheets/power/`](datasheets/power/) — PMIC, DC/DC, зарядка и контроль заряда батареи.
+- [`datasheets/interfaces/`](datasheets/interfaces/) — USB 3.0/DisplayPort matrix switch и USB-PD controller Switch Lite.
+- [`datasheets/audio/`](datasheets/audio/) — усилитель динамика Joy-Con.
 - [`datasheets/sensors/`](datasheets/sensors/) — температурный, световой и IMU-документы.
 - [`reference/`](reference/) — вспомогательные материалы для идентификации платы.
 - [`SOURCES.md`](SOURCES.md) — основной каталог компонентов, статусы подтверждения и внешние ссылки.
-- [`ADDITIONAL_PARTS.md`](ADDITIONAL_PARTS.md) — дополнительные узлы дисплейной сборки и платы, а также Joy-Con, MCU Switch Lite и док-станция.
+- [`ADDITIONAL_PARTS.md`](ADDITIONAL_PARTS.md) — дополнительные узлы дисплейной сборки и платы, а также Joy-Con, Pro Controller, Switch Lite и док-станция.
 - [`DOCUMENT_DISCOVERY.md`](DOCUMENT_DISCOVERY.md) — расширенный отчёт поиска по десяти аппаратным категориям и список оставшихся пробелов.
 
 ## Важные ограничения
