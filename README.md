@@ -32,7 +32,7 @@
 - [`datasheets/sensors/`](datasheets/sensors/) — температурный, световой и IMU-документы.
 - [`reference/`](reference/) — вспомогательные материалы для идентификации платы.
 - [`SOURCES.md`](SOURCES.md) — основной каталог компонентов, статусы подтверждения и внешние ссылки.
-- [`ADDITIONAL_PARTS.md`](ADDITIONAL_PARTS.md) — дополнительные узлы дисплейной сборки и платы.
+- [`ADDITIONAL_PARTS.md`](ADDITIONAL_PARTS.md) — дополнительные узлы дисплейной сборки и платы, а также Joy-Con, MCU Switch Lite и док-станция.
 - [`DOCUMENT_DISCOVERY.md`](DOCUMENT_DISCOVERY.md) — расширенный отчёт поиска по десяти аппаратным категориям и список оставшихся пробелов.
 
 ## Важные ограничения
