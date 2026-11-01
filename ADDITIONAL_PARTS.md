@@ -98,9 +98,9 @@
 
 - **MAX77801 — buck-boost регулятор питания аудиокодека ALC5639 (I2C 4:0x18), только Aula (OLED), прошивки 12.0.0+.** [Сохранённый datasheet Analog Devices](datasheets/power/ADI_MAX77801_OLED_Audio_Buck-Boost_Datasheet.pdf), 19-7515, Rev. 8, Jun. 2023, 31 страница. 7-битный slave address 0x18 в datasheet совпадает с таблицей Switchbrew. [Страница ADI](https://www.analog.com/en/products/max77801.html).
 
-### Без локальной копии
+### Публичный документ в библиотеке: factory/debug only
 
-- **INA226 — монитор тока и напряжения (I2C шина 1, адреса 0x40–0x4E).** В таблице Switchbrew эти устройства отмечены как `Factory`: они используются на заводских и отладочных платах, а не в розничных консолях. Открытый datasheet TI: [страница TI](https://www.ti.com/product/INA226).
+- **INA226 — монитор тока и напряжения (I2C шина 1, адреса 0x40–0x4E).** [Сохранённый datasheet TI](datasheets/power/TI_INA226_Current_Monitor_Datasheet.pdf), Rev. C, revised Aug. 2026, 41 страница. В таблице Switchbrew эти устройства отмечены как `Factory`: они используются на заводских и отладочных платах, а не в розничных консолях. [Страница TI](https://www.ti.com/product/INA226); [официальный PDF](https://www.ti.com/lit/ds/symlink/ina226.pdf).
 
 ### Не удалось подтвердить точный документ
 
