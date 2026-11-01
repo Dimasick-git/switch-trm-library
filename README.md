@@ -31,6 +31,7 @@
 - [`datasheets/flash/`](datasheets/flash/) — SPI-NOR family references, including Winbond `W25Q128JW`; exact Switch mapping is stated separately for each file.
 - [`datasheets/memory/`](datasheets/memory/) — LPDDR4/LPDDR4X документы и семейные datasheet, включая Samsung `K4U6E3S4AA-MGCR` для LPDDR4X-чипов Mariko, Lite и OLED.
 - [`datasheets/power/`](datasheets/power/) — PMIC, DC/DC, зарядка и контроль заряда батареи.
+- [`datasheets/protection/`](datasheets/protection/) — USB/ESD protection and discrete protection parts, including the Switch-relevant `TPD2E1B06` and `NSR05F40` references.
 - [`datasheets/interfaces/`](datasheets/interfaces/) — USB 3.0/DisplayPort matrix switch и USB-PD controller Switch Lite.
 - [`datasheets/dock/`](datasheets/dock/) — external TI buck-converter datasheets tied to public HAC/HEG dock teardown BOMs, with TPS/TLV marking distinctions.
 - [`datasheets/connectors/`](datasheets/connectors/) — разъём eMMC платы (Molex 500913-0302).

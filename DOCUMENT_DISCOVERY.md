@@ -48,6 +48,8 @@ Hardware inventory указывает Realtek `ALC5639`. Публичный exac
 
 Дополнительно проверены три последних файла из Google Drive. `W25Q128JW` добавлен как generic 1.8 V SPI-NOR reference; его PDF metadata ошибочно называет `W25Q32JW`, а технический текст — `W25Q128JW`, и exact Switch mapping не подтверждён. `602-7R375-0000-D00` добавлен отдельно как NVIDIA TK1 Compact Development Module schematic: он полезен для сравнения power-tree, AS3722/AS3728 и TK1 I/O, но не является Tegra X1/Switch schematic. `AirJet Mini Product Card` исключён как нерелевантный документ по стороннему охлаждающему модулю.
 
+Следующая семёрка из Google Drive дала только одно новое Switch-relevant пополнение: официальный onsemi `NSR05F40` datasheet для 40 V/500 mA Schottky в DSN2/0402, который уже был связан repair-источниками с LCD-bias узлом вокруг `BD8316GWL`. `tpd2e1b06.pdf`, `fixing_nintendo_switch.pdf` и `Tegra-X1-whitepaper-v1.0.pdf` совпали с файлами каталога по SHA-256. `A700000012409076.pdf` — более старая RP602x revision; в каталоге уже есть более свежая редакция EA-353-251006, поэтому старую копию не дублировал. `MCZ1210AD221` — distributor-generated Hongda page, не оригинальный TDK datasheet, поэтому не добавлен. `p579520-DG-09693-001_v0.91.pdf` — Jetson Xavier NX module design guide, не Switch/Tegra X1 документ; сохранён только как Drive lead без копирования.
+
 ## 10. Display references
 
 В display index собраны `AUO A062EAN01.0`, `FT5x06`, `ST FingerTip`, `AMS699VC01` marking references, OLED PMIC references и FPC connector information. Полные публичные datasheet для `Innolux P062CCA-AZ1/AZ2`, `Samsung AMS699VC01`, exact `FT9CJ` и `S2DOS04` не подтверждены.
