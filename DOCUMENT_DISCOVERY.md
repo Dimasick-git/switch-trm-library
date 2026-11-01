@@ -66,9 +66,9 @@ NFC нельзя смешивать с BCM4356. В раннем правом Joy
 
 ## 8. Дисплей, OLED и touchscreen
 
-Для ранней Switch TechInsights идентифицирует на отдельной display board сенсорный контроллер `FT9CJ`, вероятно относящийся к STM FingerTip. Открытого официального datasheet именно FT9CJ нет. Для OLED iFixit подтверждает Samsung-made OLED display и отдельный display power IC `S2DOS04`, но точный номер панели не опубликован.
+Для ранней Switch TechInsights идентифицирует на отдельной display board сенсорный контроллер `FT9CJ`, вероятно относящийся к STM FingerTip. Открытого официального datasheet именно FT9CJ нет. Для OLED iFixit подтверждает Samsung-made OLED display и отдельный display power IC `S2DOS04`.
 
-Официальные характеристики Nintendo подтверждают классы экранов: 6.2-inch LCD 1280×720 для обычной Switch, 5.5-inch LCD 1280×720 для Lite и 7-inch OLED 1280×720 для OLED Model. Точные module numbers, touch-controller revisions и display-board schematics для большинства плат не найдены.
+Официальные характеристики Nintendo подтверждают классы экранов: 6.2-inch LCD 1280×720 для обычной Switch, 5.5-inch LCD 1280×720 для Lite и 7-inch OLED 1280×720 для OLED Model. Номера панелей по платформам перечисляет [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware): Innolux `P062CCA-AZ1` для ранней Switch, `P062CCA-AZ2` для Mariko, Innolux `ZJ055IA-27A` для Lite и Samsung `AMS699VC01` для OLED. Это идентификация панели, а не datasheet: публичных документов производителя на эти модули нет, touch-controller revisions и display-board schematics для большинства плат тоже не опубликованы.
 
 Источники: [TechInsights Switch teardown](https://www.techinsights.com/blog/nintendo-switch-teardown), [iFixit LCD guide](https://www.ifixit.com/Guide/Nintendo+Switch+LCD+Replacement/117395), [iFixit OLED teardown](https://www.ifixit.com/News/53272/nintendo-switch-oled-teardown), [Nintendo specs](https://www.nintendo.com/us/gaming-systems/switch/tech-specs/), [FCC HEG001](https://fccid.io/BKEHEG001).
 

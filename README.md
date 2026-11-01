@@ -30,6 +30,7 @@
 - [`datasheets/memory/`](datasheets/memory/) — LPDDR4/LPDDR4X документы и семейные datasheet, включая Samsung `K4U6E3S4AA-MGCR` для LPDDR4X-чипов Mariko, Lite и OLED.
 - [`datasheets/power/`](datasheets/power/) — PMIC, DC/DC, зарядка и контроль заряда батареи.
 - [`datasheets/interfaces/`](datasheets/interfaces/) — USB 3.0/DisplayPort matrix switch и USB-PD controller Switch Lite.
+- [`datasheets/connectors/`](datasheets/connectors/) — разъём eMMC платы (Molex 500913-0302).
 - [`datasheets/audio/`](datasheets/audio/) — усилитель динамика Joy-Con.
 - [`datasheets/mcu/`](datasheets/mcu/) — микроконтроллеры (MCU док-станции OLED).
 - [`datasheets/display/`](datasheets/display/) — кандидаты на драйвер подсветки и питание LCD-панели.
