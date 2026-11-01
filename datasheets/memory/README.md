@@ -9,6 +9,7 @@
 - [SK hynix LPDDR Products List](SK_hynix_LPDDR_Products_List_2021.pdf) — действительный 5-страничный каталог SK hynix с вариантами LPDDR4/LPDDR4X. Он содержит ближайшие H9HCNNN/H54G-позиции (16/32/64 Gb, 200-ball, до 4266 Mbps), но скачанная копия не содержит точную строку `H9HCNNNBPUMLHR-NLE`; этот файл не выдаётся за exact datasheet.
 - [Micron MT53D512M32D2DS-053 WT:D](Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf) — 304-страничный Micron LPDDR4/LPDDR4X family PDF с 8/16/32 Gb вариантами; confidential family reference, не exact Switch part.
 - [Micron MT53E512M32D1 / z42m](Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf) — 296-страничный family PDF с WT/IT и package/speed variant tables; не exact Switch part.
+- [Micron MT53D1024M32D4DT-046-WT:D](Micron_MT53D1024M32D4DT_046_WT_LPDDR4X_Datasheet.pdf) — 300-страничный 200-ball x32 LPDDR4/LPDDR4X family PDF, package `DT`, speed `-046`, temperature/revision `WT:D`; отдельный документ от DS/NP family, не exact Switch marking.
 
 Полная сверка новых файлов, хешей, дубликатов и статусов находится в [COMPARISON.md](COMPARISON.md).
 
