@@ -165,3 +165,9 @@
 ## Дополнительная проверка power/charging
 
 Подробный аудит новых позиций и оставшихся exact-datasheet пробелов вынесен в [`POWER_CHARGING_DISCOVERY.md`](POWER_CHARGING_DISCOVERY.md). В текущем проходе добавлен официальный PDF `TPD2E1B06DRLR`; `MCZ1210DH900L2TA0G`, `MCZ0605AH900SDT000` и `NSR05F40` подтверждены техническими страницами производителей, но относятся к EMI/diode parts, а не к PMIC.
+
+## Samsung display-power service schematics: S2DOS04
+
+- **S2DOS04 — Samsung SM-A520F OLED/display power service schematic.** [Сохранённый PDF](datasheets/display/Samsung_SM-A520F_S2DOS04_OLED_Display_Service_Schematic.pdf), 10-page service schematic mirror; component `U7015 S2DOS04` is shown in the OLED/display rail section. This is a board service schematic, **not** an exact Samsung S2DOS04 electrical datasheet. [Source mirror](https://www.tamiraat.com/_static/repository/other/1398/11/07/jaqjlusx.siv.pdf).
+
+- **S2DOS04 — Samsung SM-A530F OLED/display power service schematic.** [Сохранённый PDF](datasheets/display/Samsung_SM-A530F_S2DOS04_OLED_Display_Service_Schematic.pdf), 10-page service schematic; component `U7094 S2DOS04` and the OLED rail connections are shown. This independently corroborates the S2DOS04 pin/function context; it is **not** an exact Samsung electrical datasheet. [Source mirror](https://raw.githubusercontent.com/bizoonydb/db/main/SM-A530F_sch.pdf).

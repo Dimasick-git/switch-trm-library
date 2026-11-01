@@ -36,3 +36,8 @@ Repair Wiki перечисляет эти две TDK-позиции как large
 ## Вывод
 
 Да, ненайденные позиции ещё есть. Самые полезные новые additions для библиотеки — `TPD2E1B06DRLR`, два `MCZ`-фильтра и `NSR05F40`; из них только `TPD2E1B06` является активной защитной микросхемой, а `MCZ` и `NSR05F40` относятся к пассивной/дискретной части силовых и сигнальных цепей. Главные нерешённые IC-пробелы остаются прежними: `M92T36`, `BM92T17`, `BM92T55`, `BD92B17`, `MAX77620/21` и точный `ENxx` 3.3 V regulator.
+
+### S2DOS04 service-schematic evidence
+
+
+`S2DOS04` получил два related service schematic PDF в `datasheets/display/`: Samsung SM-A520F (`U7015`) и SM-A530F (`U7094`). Оба документа показывают микросхему в OLED/display power rail и подтверждают pin/function context. Это не exact vendor datasheet; поиск полноценного S2DOS04 electrical datasheet продолжается.
