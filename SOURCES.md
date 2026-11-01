@@ -8,6 +8,10 @@
 
 В каталог добавлены реальные PDF-файлы, которые скачиваются и открываются локально:
 
+- [ROHM UT6J3TCR](datasheets/power/ROHM_UT6J3TCR_Datasheet.pdf) — официальный 14-страничный datasheet dual P-channel MOSFET; exact Switch relevance приходит из repair identification `PP5/PP5-822`, а не из самого ROHM PDF.
+- [Joy-Con PCB layout/test points](reference/JoyCon_PCB_Layout_and_Test_Points.pdf) — 4-страничный public reverse-engineering PDF dekuNukem, layout and test points for left/right Joy-Con; не factory schematic.
+- [Original dock firmware dumps](reference/firmware/dock/) — `Dock.512K.bin`, `Dock.2M.bin` и STM32 region, опубликованные через Switchbrew для `HAC-CDH-MAIN-01` firmware 1.0.0; не прошивки `HEG-007`.
+- [HAD/HDH/HEG PCB layers](reference/boardviews/) — XZZPCB-ImHex GitHub examples для Endurance `HAD-CPU-10`, Lite `HDH-CPU-02` и OLED `HEG-CPU-01`; provenance `XZZ-derived / redistribution unclear`, SHA-256 записаны рядом с файлами.
 - [ROHM BD8316GWL](datasheets/display/ROHM_BD8316GWL_Datasheet.pdf) — официальный 23-страничный datasheet для двухканального boost/inverting LCD bias converter в корпусе WLCSP 1.8 × 1.5 мм. Компонент отмечен на Switch LCD/display board в публичных ремонтных фото; документ описывает сам IC, не Nintendo-схему.
 - [Infineon/Cypress CYW4356/CG8674](datasheets/wireless/Infineon_CYW4356_CG8674_Datasheet.pdf) — официальный 144-страничный datasheet семейства 802.11ac 2×2 + Bluetooth; relevant для BCM/CYW4356-перехода в HAC-CPU-20/V2 и Mariko/Lite. Это generic manufacturer document, не Switch firmware или leaked Nintendo design.
 - [SK hynix eMMC 5.1 product catalog](datasheets/storage/SK_hynix_eMMC_5.1_Product_Catalog_2020.pdf) — 2-страничный каталог 2020 года с H26M eMMC, включая 32 GB `H26M62002JPR` и 64 GB `H26M74002HMR` family references; PDF с публичного mirror `netlist.com`.

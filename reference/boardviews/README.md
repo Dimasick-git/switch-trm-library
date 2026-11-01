@@ -9,6 +9,14 @@
 - [HAC-CPU-20 YiDianTong Diode value.pcb](HAC-CPU-20%20YiDianTong%20Diode%20value.pcb) — 648,546 bytes, SHA-256 `f7b712ca9456e32be64981e60651763868ecb7ded178507a708fec769a3dc7a6`. Это отдельная версия с diode values, не считать её заменой обычного HAC-CPU-20 слоя. Источник: [Sendspace 9ze8ro](https://www.sendspace.com/file/9ze8ro).
 - [HAC-EMMC01 SUB PCB layer.pcb](HAC-EMMC01%20SUB%20PCB%20layer.pcb) — 28,651 bytes, SHA-256 `bb34fcf4fb330911e4f843bd066ddc2af83052949ff4c320e80fb2e62f77c982`. Источник: [Sendspace 9j1muo](https://www.sendspace.com/file/9j1muo).
 
+Из публичного GitHub-репозитория [XZZPCB-ImHex — Example PCB Files/Switch Boards](https://github.com/slimeinacloak/XZZPCB-ImHex/tree/main/Example%20PCB%20Files/Switch%20Boards) добавлены три новые ревизии. Это уже не Sendspace-копии: GitHub показывает сами файлы и commit history, но репозиторий не доказывает право на исходные XZZ-данные, поэтому provenance всё равно помечен как `XZZ-derived / redistribution unclear`.
+
+- [SWITCH Endurance-HAD-CPU-10 PCB Layer.pcb](SWITCH%20Endurance-HAD-CPU-10%20PCB%20Layer.pcb) — 1,633,773 bytes, SHA-256 `a29f8b971f0574b2bab55ee218c6d3c5c30e1c587a0a6e307801f8b4c79f1462`.
+- [SWITCH OLED-HEG-CPU-01 PCB Layer.pcb](SWITCH%20OLED-HEG-CPU-01%20PCB%20Layer.pcb) — 1,610,148 bytes, SHA-256 `0b1fb38a811e5d485f1cc88dbeabc9d7d276898203c15a9f463c04a12a99629c`.
+- [SWITCH lite-HDH-CPU-02 PCB Layer.pcb](SWITCH%20lite-HDH-CPU-02%20PCB%20Layer.pcb) — 1,483,215 bytes, SHA-256 `da2af97561e90d19bc867c37c23530d5ed0d9d99e1bb760bf29c76723b34787c`.
+
+HAC-CPU-10 и HAC-CPU-20 из GitHub совпали с уже сохранёнными Sendspace-файлами, поэтому дубли не добавлялись. В каталоге также есть `No XOR`, `decrypted` и Switch 2 `BEE-CPU-01` варианты, но они не добавлены: первые два требуют отдельного сравнения формата, а Switch 2 не относится к текущему охвату Switch 1.
+
 У этих четырёх файлов не указан автор, лицензия, версия платы или цепочка происхождения. Поэтому они помечены как `user-hosted / unknown provenance`; названия файлов сами по себе подтверждают целевую ревизию, но не доказывают точность каждого слоя или соответствие каждой физической плате.
 
 ## Lite boardview
