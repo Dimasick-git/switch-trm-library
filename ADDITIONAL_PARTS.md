@@ -18,7 +18,7 @@
 
 ## Не удалось подтвердить точный документ
 
-- **FT9CJ — touchscreen controller дисплейной сборки.** TechInsights указывает, что это отдельная display board и кастомное решение для Nintendo. Проверенные публичные источники не дали datasheet/TRM именно FT9CJ. Общий [ST FingerTip data brief](https://www.st.com/resource/en/data_brief/fingertip.pdf) не содержит маркировку FT9CJ и не добавлен как будто это точная спецификация. Атрибуция к FocalTech не подтверждена проверенными источниками.
+- **FT9CJ — touchscreen controller дисплейной сборки.** TechInsights указывает, что это отдельная display board и кастомное решение для Nintendo. Публичного datasheet/TRM именно FT9CJ или bus-ID `FTM3BD56` не найдено. В библиотеку добавлен только [официальный ST FingerTip family data brief](datasheets/display/ST_FingerTip_Family_Data_Brief_Candidate_for_FT9CJ.pdf), DocID028206 Rev. 1, Aug. 2015, 5 страниц; в нём нет маркировок FT9CJ/FTM3BD56, поэтому это кандидат по семейству, не точная спецификация. Атрибуция к FocalTech не подтверждена.
 
 - **Дополнительная ревизионная оговорка.** TMP451, BH1603FVC и SH641 обнаружены в разборках HAC-001; те же точные микросхемы для Mariko/HAC-001(-01) независимо не подтверждены. PI3USB30532 и BQ24193 перечислены для HAC-001 и HAC-001(-01) в Repair Wiki, но наличие каждой ревизии следует сверять с конкретной платой.
 
@@ -104,9 +104,15 @@
 
 ### Не удалось подтвердить точный документ
 
-- **BM92T30MWV — USB-PD controller (I2C 0:0x18), все платформы.** Это имя устройства в системном ПО; разборки называют на этой позиции `BM92T36` (ранняя плата) и `BM92T10MWV-Z` (Lite). На официальном CDN ROHM datasheet BM92T30MWV нет (ответ 404).
+- **BM92T30MWV — USB-PD controller name in Switch software (I2C 0:0x18).** [Сохранённый datasheet](datasheets/interfaces/ROHM_BM92T30MWV_USB-PD_Controller_Datasheet.pdf), exact BM92T30MWV, Rev. 001, 30 Jul. 2015, 31 pages; public PDF copy hosted by Mouser. Это не доказывает, что физически на каждой плате стоит именно BM92T30MWV: разборки указывают `BM92T36` на ранней плате и `BM92T10MWV-Z` на Lite.
+
+- **BM92T36/M92T36, BM92T17 и BM92T55.** Публичный exact datasheet для этих маркировок не найден. Наличие документа BM92T30MWV выше не означает, что он покрывает другие номера; семейные страницы ROHM не подтверждают их точные характеристики.
 
 - **FTM3BD56 — контроллер сенсорного экрана (I2C 2:0x49), Icosa/Hoag/Iowa/Aula.** Это контроллер семейства ST FingerTip; открытый datasheet точной модели не найден.
+
+## Предохранитель USB-C
+
+- **Panasonic ERBRD2R00X — микропредохранитель 2 A, корпус 0402; distributor SKU P15123CT-ND.** [Сохранённый datasheet Panasonic](datasheets/power/Panasonic_ERBRD2R00X_USB-C_Fuse_Datasheet.pdf), серия ERB RD/RE/RG, 8 страниц. DigiKey связывает SKU P15123CT-ND с MPN ERBRD2R00X; Repair Wiki приводит P15123CT для USB-C protection на HAC-001/HAC-001(-01). `P15123CT` здесь — distributor SKU, не подтверждённая маркировка корпуса. [Карточка Panasonic](https://industrial.panasonic.com/ww/products/pt/fuses/models/ERBRD2R00X); [официальный PDF](https://industrial.panasonic.com/cdbs/www-data/pdf/AFA0000/AFA0000C7.pdf); [DigiKey mapping](https://www.digikey.com/en/products/detail/panasonic-industry/ERB-RD2R00X/2796785); [Repair Wiki](https://repair.wiki/w/Nintendo_Switch).
 
 ## Дисплей: подсветка и питание панели
 
