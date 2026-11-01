@@ -92,7 +92,9 @@
 
 - **STM32P411 — MCU правого Joy-Con.** Маркировка не совпадает с публичными part number STM32; точная модель не подтверждена.
 
-- **Остаток проверки.** Для `STM32P411` exact part number ST не подтверждён; ближайший публичный документ — STM32F411, его нельзя выдавать за `P411`. Для `RTD2172N`, `RTL8154B` и `BD92B17` exact PDF производителя не найден. Для `GL3510` найден только confidential PDF `GL3510-OSY52`; для `STDP2550` найден также confidential Rev. 03b с order codes `-AD/-ADT`, но он не добавлен. Для Winbond `W25X20CL` exact публичный PDF подтверждён, но локально пока не сохранён. Для VIA Labs VL210 найден только `Preliminary Engineering Draft` Rev. 0.80 (2014) на хостинге дистрибьютора LCSC с запретом воспроизведения без разрешения VIA Labs; копия не добавлена: [ссылка](https://atta.szlcsc.com/upload/public/pdf/source/20161119/1479540132786.pdf).
+- **Остаток проверки.** Для `STM32P411` exact part number ST не подтверждён; ближайший публичный документ — STM32F411, его нельзя выдавать за `P411`. Для `RTD2172N`, `RTL8154B` и `BD92B17` exact PDF производителя не найден. Для `GL3510` найден только confidential PDF `GL3510-OSY52`; для `STDP2550` найден также confidential Rev. 03b с order codes `-AD/-ADT`, но он не добавлен. Для VIA Labs VL210 найден только `Preliminary Engineering Draft` Rev. 0.80 (2014) на хостинге дистрибьютора LCSC с запретом воспроизведения без разрешения VIA Labs; копия не добавлена: [ссылка](https://atta.szlcsc.com/upload/public/pdf/source/20161119/1479540132786.pdf).
+
+- **Winbond W25X20CL — 2 Mbit Serial Flash.** [Сохранённый PDF](datasheets/flash/Winbond_W25X20CL_2Mb_Serial_Flash_Datasheet.pdf), 50 страниц, Publication Release Date 2015-08-06, Revision F; текст документа точно озаглавлен `W25X20CL`, 2.3–3.6 V, 4-KB sectors, Dual I/O SPI. Файл скачан через публичный AllDatasheet Download endpoint; metadata viewer содержит имя варианта `W25X20CLUXIG-TR`, но содержимое самого документа — общий exact datasheet `W25X20CL`.
 
 ## Устройства из таблицы I2C Switchbrew
 
