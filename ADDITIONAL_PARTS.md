@@ -84,15 +84,19 @@
 
 - **STDP2550 — MyDP/DisplayPort-to-HDMI converter в Dock.** [Сохранённый ST data brief](datasheets/display/ST_STDP2550_MyDP_to_HDMI_Data_Brief.pdf), DocID023732 Rev. 2, 8 страниц; содержит точный базовый код `STDP2550` и order codes STDP2550-AC/-ACT. Это публичный data brief, не полный confidential datasheet и не доказательство конкретного суффикса `-AD/-ADT` в конкретной плате. [Копия PDF](https://datasheet.octopart.com/STDP2550-AD-STMicroelectronics-datasheet-16348532.pdf).
 
+- **STDP2550 — exact confidential datasheet Rev. 03b (Rev. H).** [Пользовательская копия из Google Drive](datasheets/display/Kinetic_STDP2550_Rev03b_Confidential_Datasheet.pdf), 48 страниц, April 2020; на каждой странице указано `Company Confidential`, order codes `STDP2550-AD/-ADT`, корпус 81 VFBGA 5×5 mm. Добавлен по пользовательскому файлу.
+
 - **Macronix MX25L512E — 512 Kbit Serial NOR Flash.** [Сохранённый datasheet Macronix](datasheets/flash/Macronix_MX25L512E_512Kb_Serial_Flash_Datasheet.pdf), PM1669 Rev. 1.4, 49 страниц; 2.7–3.6 V, до 104 MHz, варианты SOP/USON/TSSOP. [Официальный PDF Macronix](https://www.macronix.com/Lists/Datasheet/Attachments/8654/MX25L512E,%203V,%20512Kb,%20v1.4.pdf).
 
 - **Macronix MX25V2006E — 2 Mbit Serial NOR Flash.** [Сохранённый datasheet Macronix](datasheets/flash/Macronix_MX25V2006E_2Mb_Serial_Flash_Datasheet.pdf), PM1709 Rev. 1.3, 49 страниц; 2.35–3.6 V, до 75 MHz, 4-KB sectors. [Проверенная копия PDF Digi-Key](https://media.digikey.com/pdf/data%20sheets/macronix/mx25v2006e.pdf).
+
+- **Genesys GL3510-OSY52 — USB 3.1 Gen 1 Hub Controller в Dock.** [Пользовательская confidential-копия из Google Drive](datasheets/usb/Genesys_GL3510_OSY52_Confidential_Datasheet.pdf), 30 страниц; точный текст `GL3510-52`, order code `GL3510-OSY52`, документ Genesys Logic с ограничением воспроизведения без разрешения.
 
 ### Не удалось подтвердить точный документ
 
 - **STM32P411 — MCU правого Joy-Con.** Маркировка не совпадает с публичными part number STM32; точная модель не подтверждена.
 
-- **Остаток проверки.** Для `STM32P411` exact part number ST не подтверждён; ближайший публичный документ — STM32F411, его нельзя выдавать за `P411`. Для `RTD2172N`, `RTL8154B` и `BD92B17` exact PDF производителя не найден. Для `GL3510` найден только confidential PDF `GL3510-OSY52`; для `STDP2550` найден также confidential Rev. 03b с order codes `-AD/-ADT`, но он не добавлен. Для VIA Labs VL210 найден только `Preliminary Engineering Draft` Rev. 0.80 (2014) на хостинге дистрибьютора LCSC с запретом воспроизведения без разрешения VIA Labs; копия не добавлена: [ссылка](https://atta.szlcsc.com/upload/public/pdf/source/20161119/1479540132786.pdf).
+- **Остаток проверки.** Для `STM32P411` exact part number ST не подтверждён; ближайший публичный документ — STM32F411, его нельзя выдавать за `P411`. Для `RTD2172N`, `RTL8154B` и `BD92B17` exact PDF производителя не найден. Для VIA Labs VL210 найден только `Preliminary Engineering Draft` Rev. 0.80 (2014) на хостинге дистрибьютора LCSC с запретом воспроизведения без разрешения VIA Labs; копия не добавлена: [ссылка](https://atta.szlcsc.com/upload/public/pdf/source/20161119/1479540132786.pdf).
 
 - **Winbond W25X20CL — 2 Mbit Serial Flash.** [Сохранённый PDF](datasheets/flash/Winbond_W25X20CL_2Mb_Serial_Flash_Datasheet.pdf), 50 страниц, Publication Release Date 2015-08-06, Revision F; текст документа точно озаглавлен `W25X20CL`, 2.3–3.6 V, 4-KB sectors, Dual I/O SPI. Файл скачан через публичный AllDatasheet Download endpoint; metadata viewer содержит имя варианта `W25X20CLUXIG-TR`, но содержимое самого документа — общий exact datasheet `W25X20CL`.
 
