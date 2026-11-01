@@ -1,12 +1,14 @@
 # Расширенный поиск TRM и datasheet Nintendo Switch
 
-Дата проверки: 31 октября 2026 года.
+Дата проверки: 1 ноября 2026 года.
 
 Этот файл фиксирует результаты расширенного поиска публичной технической документации. Под «подтверждено» здесь понимается точная маркировка детали, найденная в открытом teardown, hardware inventory или документе производителя. Слово «кандидат» означает семейный datasheet, вторичную идентификацию или документ для близкой детали. Закрытые Nintendo-файлы, FCC exhibits с одной только записью metadata и неподтверждённые утечки не выдаются за открытый официальный TRM.
 
 ## 1. Tegra X1 и TRM
 
-Для раннего Switch TechInsights и iFixit указывают Nintendo-маркировку SoC `ODNX02-A2`, которую связывают с Tegra X1/T210. В репозитории уже сохранены две большие копии TRM `DP07225001`, а NVIDIA публично перечисляет редакцию 1.3 Tegra X1 TRM. Эти документы полезны как reference по Tegra X1, но не являются отдельным открытым Nintendo TRM для конкретного кристалла Switch. Дополнительно сохранены открытые (Non-Confidential) TRM Arm на Cortex-A57 r1p3 и GIC-400, errata Cortex-A57 и официальный whitepaper Tegra X1; см. [`trm/arm/`](trm/arm/) и [`datasheets/tegra/`](datasheets/tegra/).
+Для раннего Switch TechInsights и iFixit указывают Nintendo-маркировку SoC `ODNX02-A2`, которую связывают с Tegra X1/T210. В репозитории сохранены две большие копии TRM `DP07225001`; сверка колонтитулов показала, что первая из них — это `v1.3p` (2019), то есть та самая редакция, которую NVIDIA публикует как Tegra X1 SoC TRM, а вторая — ранний черновик 2015 года с пометками `ALPHA`/`BETA`/`CONFIDENTIAL`. Редакция `v1.0` 2015 года из форума NVIDIA больше не скачивается: вложение отдаёт 404. Эти документы полезны как reference по Tegra X1, но не являются отдельным открытым Nintendo TRM для конкретного кристалла Switch.
+
+Вместе с TRM в библиотеку добавлены четыре документа Arm, которые глава 42 `Design for Debugging` перечисляет как обязательные для работы с отладочной подсистемой: CoreSight SoC-400 TRM r2p1 (`DDI 0480D`), Trace Memory Controller r0p1 (`DDI 0461B`), System Trace Macrocell r0p1 (`DDI 0444B`) и спецификация PFT v1.0/v1.1 (`IHI 0035B`). Все они с официального сервера Arm и помечены `Non-Confidential`; см. [`trm/arm/`](trm/arm/). Пятый документ из того же списка, ARMv8 ARM `DDI 0487`, в библиотеке не хранится и оставлен ссылкой: это общая архитектурная спецификация, а не документ по блоку Tegra. Ранее добавленные Cortex-A57 r1p3 и GIC-400, errata Cortex-A57 и whitepaper Tegra X1 остаются на месте; см. [`datasheets/tegra/`](datasheets/tegra/).
 
 Для Mariko, Lite и OLED встречается связь с 16-нм Tegra X1/T214, однако открытого первичного документа NVIDIA или Nintendo с однозначной таблицей `board code → SoC marking` не найдено. Для OLED Nintendo официально пишет только «customised Tegra processor», а FCC публикует внутренние фото HEG001 без открытой расшифровки маркировки.
 
@@ -17,6 +19,8 @@
 Для ранней Switch подтверждена Samsung `K4F6E304HB-MGCH`: плотность одной микросхемы — 16 Gbit (2 GB), две микросхемы дают 4 GB RAM всего. Для Switch Lite iFixit указывает Samsung `K4U6E3S4AM-MGCJ` с той же плотностью 16 Gbit (2 GB) на микросхему; две микросхемы также дают 4 GB RAM. В библиотеку добавлен скачанный product-list SK hynix; он содержит ближайшие H9HCNNN/H54G-позиции, но в проверенной копии exact `H9HCNNNBPUMLHR-NLE` отсутствует.
 
 Для обычного Switch в hardware inventory также перечислены SK hynix `H9HCNNNBPUMLHR-NLE` и Micron `MT53B512M32D2NP-062-WTC`, но открытой привязки каждого варианта к HAC-CPU-10 или HAC-CPU-20 не найдено. Для OLED есть конфликт: Switchbrew указывает Samsung `K4U6E3S4AA-MGCL`, а iFixit сообщает о Micron LPDDR4 без точного part number. Поэтому для OLED обе точные маркировки остаются кандидатами. По таблице `DramId` на [Switchbrew SMC](https://switchbrew.org/wiki/SMC) для OLED (Aula) предусмотрена память Samsung, SK hynix и Micron, так что оба наблюдения могут быть верны для разных партий; сводка по платформам — в [README памяти](datasheets/memory/README.md).
+
+Для LPDDR4X-поколения (Mariko, Lite, OLED) найден и локально проверен 107-страничный target datasheet Samsung на `K4U6E3S4AA-MGCR` (`Rev. 0.0, Oct. 2019`, `SAMSUNG CONFIDENTIAL`). Это тот же базовый номер, что и у `K4U6E3S4AA-MGCL`, но другой speed code: декодер в самом документе разбирает `CR` как 0.468 нс, то есть 4266 Mbps. Документ добавлен как family/near и не выдаётся за exact `MGCL` или `MGCJ`; разбор суффикса — в [README памяти](datasheets/memory/README.md).
 
 Источники: [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware), [iFixit Switch](https://www.ifixit.com/Teardown/Nintendo+Switch+Teardown/78263), [iFixit Lite](https://www.ifixit.com/Teardown/Nintendo+Switch+Lite+Teardown/126223), [Samsung LPDDR4](https://semiconductor.samsung.com/dram/lpddr/lpddr4/), [Samsung LPDDR4X](https://semiconductor.samsung.com/dram/lpddr/lpddr4x/), [SK hynix product-list PDF](https://suntsu.com/wp-content/uploads/2026/09/H9HCNNNCPMMLXR-NEE_Datasheet.pdf), [Micron LPDDR4](https://www.micron.com/products/memory/lpddr-components/lpddr4).
 

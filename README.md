@@ -22,19 +22,19 @@
 
 ## Структура
 
-- [`trm/tegra-x1/`](trm/tegra-x1/) — локально сохранённые Tegra X1 TRM и их описание.
-- [`trm/arm/`](trm/arm/) — открытые (Non-Confidential) TRM Arm на Cortex-A57, Cortex-A53 и GIC-400 из состава Tegra X1, спецификация GICv2 и errata Cortex-A57.
+- [`trm/tegra-x1/`](trm/tegra-x1/) — локально сохранённые Tegra X1 TRM (`DP-07225-001_v1.3p` и ранний черновик 2015 года) и их описание.
+- [`trm/arm/`](trm/arm/) — открытые (Non-Confidential) TRM Arm на Cortex-A57, Cortex-A53 и GIC-400 из состава Tegra X1, спецификация GICv2, errata Cortex-A57 и документы CoreSight, на которые ссылается глава 42 TRM (SoC-400, TMC, STM, PFT).
 - [`datasheets/tegra/`](datasheets/tegra/) — общий datasheet семейства NVIDIA Tegra X1 и официальный whitepaper Tegra X1.
 - [`datasheets/wireless/`](datasheets/wireless/) — Broadcom/Cypress BCM4356/CYW4356, Bluetooth CYW20734 и NFC ST21NFCB/ST21NFCD.
 - [`datasheets/storage/`](datasheets/storage/) — eMMC и e-NAND документы.
-- [`datasheets/memory/`](datasheets/memory/) — LPDDR4/LPDDR4X документы и семейные datasheet.
+- [`datasheets/memory/`](datasheets/memory/) — LPDDR4/LPDDR4X документы и семейные datasheet, включая Samsung `K4U6E3S4AA-MGCR` для LPDDR4X-чипов Mariko, Lite и OLED.
 - [`datasheets/power/`](datasheets/power/) — PMIC, DC/DC, зарядка и контроль заряда батареи.
 - [`datasheets/interfaces/`](datasheets/interfaces/) — USB 3.0/DisplayPort matrix switch и USB-PD controller Switch Lite.
 - [`datasheets/audio/`](datasheets/audio/) — усилитель динамика Joy-Con.
 - [`datasheets/mcu/`](datasheets/mcu/) — микроконтроллеры (MCU док-станции OLED).
 - [`datasheets/display/`](datasheets/display/) — кандидаты на драйвер подсветки и питание LCD-панели.
 - [`datasheets/sensors/`](datasheets/sensors/) — температурный, световой и IMU-документы.
-- [`reference/`](reference/) — вспомогательные материалы для идентификации платы.
+- [`reference/`](reference/) — вспомогательные материалы для идентификации платы: фото FCC по HAC-001, а также карта заявок FCC для Lite и OLED.
 - [`SOURCES.md`](SOURCES.md) — основной каталог компонентов, статусы подтверждения и внешние ссылки.
 - [`ADDITIONAL_PARTS.md`](ADDITIONAL_PARTS.md) — дополнительные узлы дисплейной сборки и платы, а также Joy-Con, Pro Controller, Switch Lite и док-станция.
 - [`DOCUMENT_DISCOVERY.md`](DOCUMENT_DISCOVERY.md) — расширенный отчёт поиска по десяти аппаратным категориям и список оставшихся пробелов.
