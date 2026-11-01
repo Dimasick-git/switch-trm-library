@@ -90,8 +90,24 @@ Switchbrew описывает Lotus3 как bridge ASIC между Tegra и game
 
 Источники: [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware), [Switchbrew Lotus3](https://switchbrew.org/wiki/Lotus3), [Switchbrew Gamecard](https://switchbrew.org/wiki/Gamecard), [RetroReversing](https://www.retroreversing.com/switch-game-card-data-sheets), [Macronix custom ROM](https://www.macronix.com/CachePages/en-us-Product-ROM-default.aspx).
 
+## 11. Boardview и reverse-engineered PCB files
+
+Найдены и скачаны четыре user-hosted файла из публичной Sendspace-группы: слои `HAC-CPU-10`, `HAC-CPU-20`, отдельная версия `HAC-CPU-20 YiDianTong (Diode value)` и слой `HAC-EMMC01 SUB`. Это не Nintendo service manuals и не полные схемы: автор, версия платы, лицензия и chain of custody не указаны. Файлы сохранены в [`reference/boardviews/`](reference/boardviews/) с SHA-256 и исходными ссылками, чтобы их можно было сравнивать с другими копиями.
+
+Для Switch Lite подтверждён отдельный reverse-engineered boardview uSoldering на [Internet Archive](https://archive.org/details/switch-lite-logic-board-boardview), с CC BY-SA 4.0 и описанной методикой по 2,444 фотографиям, 760 демонтированным компонентам и 1,917 проводникам. Полный ZIP в текущей сессии не добавлен: CDN отдал неполный архив, проверка `unzip -t` не прошла. Ссылку и статус оставил в [`reference/boardviews/README.md`](reference/boardviews/README.md).
+
+Обсуждения GBAtemp про cracked XZZ boardviews и proprietary OBData не превращены в файлы: они дают полезный provenance lead, но не дают проверяемых прав на распространение. FCC-публикации для Lite, OLED и Joy-Con подтверждены как страницы/exhibits, однако прямые PDF-эндпоинты отвечают `403`, поэтому в репозитории остаются ссылки, а не выдуманные локальные копии.
+
+## 12. Новые component documents и repair evidence
+
+Добавлены публичная презентация Synacktiv [Fixing Nintendo Switch for Fun and Profit?](reference/Synacktiv_Fixing_Nintendo_Switch_for_Fun_and_Profit.pdf) и три новые компонентные копии: официальный [ROHM BD8316GWL](datasheets/display/ROHM_BD8316GWL_Datasheet.pdf), официальный [Infineon/Cypress CYW4356/CG8674](datasheets/wireless/Infineon_CYW4356_CG8674_Datasheet.pdf) и [SK hynix eMMC 5.1 catalog](datasheets/storage/SK_hynix_eMMC_5.1_Product_Catalog_2020.pdf). Synacktiv — не Nintendo service manual; CYW4356 — generic radio datasheet; SK hynix PDF — family catalog с relevant `H26M62002JPR`, но не Nintendo-specific BOM.
+
+Точный Samsung `KLMxGxJENB-B041` eMMC Confidential PDF уже был в репозитории; поиск подтвердил, что новая найденная копия байт-в-байт совпадает, поэтому дубль не добавлялся. Аналогично BQ24072 и LD39020 уже присутствуют. По ALC5639, MAX77620/MAX77621 и S2DOS04 новых проверенных datasheet не найдено: есть только provenance/repair discussions и generic близкие документы, которые не выдаются за exact part.
+
+Источники новых материалов: [Sendspace HAC group](https://www.sendspace.com/filegroup/%2BXRTDGT2a0vow%2BNHFEIORLv5UBi8QVaI), [uSoldering Lite boardview](https://usoldering.com/switch-lite/), [Synacktiv PDF](https://www.synacktiv.com/sites/default/files/2024-11/fixing_nintendo_switch.pdf), [CYW4356 official page](https://www.infineon.com/part/CYW4356), [BD8316GWL official PDF](https://fscdn.rohm.com/en/products/databook/datasheet/ic/power/switching_regulator/bd8316gwl-e.pdf), [SK hynix eMMC catalog mirror](https://netlist.com/wp-content/uploads/2023/06/SK-Hynix_Managed-NAND_eMMC.pdf).
+
 ## Итог поиска
 
-Публичная библиотека уже покрывает основные открытые документы для SoC, wireless, storage, power, charging, sensors и interfaces. Дополнительный поиск нашёл точные board-level идентификации для Lite/OLED и новые источники по M92T36, OLED storage, game-card markings и FCC exhibits.
+Приватная библиотека теперь дополнительно покрывает несколько реально скачанных reverse-engineered boardview/PCB-файлов Erista, отдельную repair-презентацию и новые документы по CYW4356, BD8316GWL и H26M eMMC. Также зафиксированы публичные, но пока недоступные из этого окружения FCC exhibits Lite/OLED/Joy-Con и полный Lite boardview Internet Archive.
 
 При этом не найдено единого публичного полного Nintendo Switch TRM, production BOM, service schematic или boardview для всех ревизий. Самые большие пробелы остаются для Nintendo-specific Tegra T214 documentation, M92T36 datasheet, ALC5639 datasheet, FT9CJ datasheet, точных OLED/Lite display modules, revision-specific LPDDR mappings и официальных B1633/B1834/B1921/B2049 datasheets. Эти пробелы сохранены явно, чтобы каталог не создавал ложного впечатления полноты.

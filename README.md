@@ -6,7 +6,7 @@
 
 - **Tegra X1 TRM** — два варианта Technical Reference Manual с идентификатором NVIDIA `DP07225001`, включая большой публичный reference manual для Tegra X1/Erista.
 - **Datasheet компонентов** — документы для SoC, беспроводного модуля, eMMC, PMIC, зарядного контроллера, fuel gauge, USB/DisplayPort switch и датчиков.
-- **Справочные материалы** — фотографии платы из FCC и ссылки на аппаратные разборы, по которым проверяются маркировки и назначение компонентов.
+- **Справочные материалы** — фотографии платы из FCC, repair-презентации и reverse-engineered boardview/PCB-файлы, по которым проверяются маркировки и назначение компонентов.
 - **Каталог источников** — для каждого узла указано, является ли документ точным совпадением, семейным datasheet, вероятным кандидатом или неподтверждённым.
 
 ## Охват моделей
@@ -25,7 +25,7 @@
 - [`trm/tegra-x1/`](trm/tegra-x1/) — локально сохранённые Tegra X1 TRM (`DP-07225-001_v1.3p` и ранний черновик 2015 года) и их описание.
 - [`trm/arm/`](trm/arm/) — открытые (Non-Confidential) TRM Arm на Cortex-A57, Cortex-A53 и GIC-400 из состава Tegra X1, спецификация GICv2, errata Cortex-A57 и документы CoreSight, на которые ссылается глава 42 TRM (SoC-400, TMC, STM, PFT).
 - [`datasheets/tegra/`](datasheets/tegra/) — общий datasheet семейства NVIDIA Tegra X1 и официальный whitepaper Tegra X1.
-- [`datasheets/wireless/`](datasheets/wireless/) — Broadcom/Cypress BCM4356/CYW4356, Bluetooth CYW20734 и NFC ST21NFCB/ST21NFCD.
+- [`datasheets/wireless/`](datasheets/wireless/) — Broadcom/Cypress BCM4356/CYW4356, Bluetooth CYW20734 и NFC ST21NFCB/ST21NFCD; добавлен generic CYW4356/CG8674 datasheet.
 - [`datasheets/storage/`](datasheets/storage/) — eMMC и e-NAND документы.
 - [`datasheets/memory/`](datasheets/memory/) — LPDDR4/LPDDR4X документы и семейные datasheet, включая Samsung `K4U6E3S4AA-MGCR` для LPDDR4X-чипов Mariko, Lite и OLED.
 - [`datasheets/power/`](datasheets/power/) — PMIC, DC/DC, зарядка и контроль заряда батареи.
@@ -33,16 +33,16 @@
 - [`datasheets/connectors/`](datasheets/connectors/) — разъём eMMC платы (Molex 500913-0302).
 - [`datasheets/audio/`](datasheets/audio/) — усилитель динамика Joy-Con.
 - [`datasheets/mcu/`](datasheets/mcu/) — микроконтроллеры (MCU док-станции OLED).
-- [`datasheets/display/`](datasheets/display/) — кандидаты на драйвер подсветки и питание LCD-панели.
+- [`datasheets/display/`](datasheets/display/) — кандидаты на драйвер подсветки, питание LCD-панели и ROHM BD8316GWL.
 - [`datasheets/sensors/`](datasheets/sensors/) — температурный, световой и IMU-документы.
-- [`reference/`](reference/) — вспомогательные материалы для идентификации платы: фото FCC по HAC-001, а также карта заявок FCC для Lite и OLED.
+- [`reference/`](reference/) — вспомогательные материалы для идентификации платы: фото FCC, Synacktiv repair presentation и [`reference/boardviews/`](reference/boardviews/) с PCB/boardview-файлами для HAC-CPU-10/20 и eMMC sub-board.
 - [`SOURCES.md`](SOURCES.md) — основной каталог компонентов, статусы подтверждения и внешние ссылки.
 - [`ADDITIONAL_PARTS.md`](ADDITIONAL_PARTS.md) — дополнительные узлы дисплейной сборки и платы, а также Joy-Con, Pro Controller, Switch Lite и док-станция.
 - [`DOCUMENT_DISCOVERY.md`](DOCUMENT_DISCOVERY.md) — расширенный отчёт поиска по десяти аппаратным категориям и список оставшихся пробелов.
 
 ## Важные ограничения
 
-Публичного официального полного Nintendo Switch TRM или полного BOM для всех ревизий нет. Закрытые Nintendo-документы, сервисные схемы, boardview, NDA-материалы и документы без проверяемого источника сюда не добавляются. Если точный datasheet не найден, это явно отмечается в каталоге вместо подмены близким документом.
+Публичного официального полного Nintendo Switch TRM или полного BOM для всех ревизий нет. В приватной библиотеке допускаются уже опубликованные confidential/NDA-marked и user-hosted материалы, но они должны иметь отдельную пометку происхождения, статуса проверки и неизвестных прав. Закрытые файлы, доступные только через чужой аккаунт, paywall, CAPTCHA/DRM или обход ограничений, сюда не добавляются. Если точный datasheet не найден, это явно отмечается в каталоге вместо подмены близким документом.
 
 Локальные PDF следует использовать с учётом лицензии и условий правообладателя. Перед распространением копий проверьте права на каждый файл; ссылки на официальные страницы производителей приведены в каталогах.
 
