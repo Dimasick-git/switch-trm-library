@@ -74,21 +74,25 @@
 
 - **STM32F070RBT6 — MCU док-станции HEG-CDH-MAIN-02.** [Сохранённый datasheet ST](datasheets/mcu/ST_STM32F070RB_OLED_Dock_MCU_Datasheet.pdf), DS10697, Rev. 4, Apr. 2024, 84 страницы; документ общий для STM32F070CB/RB/C6/F6. Маркировку для дока OLED дают Switchbrew и ChargerLAB. [Страница ST](https://www.st.com/en/microcontrollers-microprocessors/stm32f070rb.html); [reference manual RM0360](https://www.st.com/resource/en/reference_manual/dm00091010-stm32f030x4x6x8xc-and-stm32f070x6xb-advanced-armbased-32bit-mcus-stmicroelectronics.pdf) (без локальной копии).
 
-### Публичные документы без локальной копии
+### PDF, добавленные по оставшимся позициям
 
-Серверы ST отклоняли автоматическую загрузку, поэтому копий этих документов в репозитории нет. Их можно скачать вручную с официальных страниц и добавить после проверки.
+- **STM32L052C6 — MCU Pro Controller (маркировка `32LP052`).** [Сохранённый datasheet ST](datasheets/mcu/ST_STM32L052C6_Pro_Controller_MCU_Datasheet.pdf), DS10182 Rev. 10, 150 страниц; семейство STM32L052x6/x8, таблица Device summary явно включает `STM32L052C6`. [Официальный PDF ST](https://www.st.com/resource/en/datasheet/stm32l052c6.pdf).
 
-- **STM32L052 — MCU Pro Controller (маркировка `32LP052`).** [Datasheet ST](https://www.st.com/resource/en/datasheet/stm32l052c6.pdf).
+- **STM32F038C6 — MCU Switch Lite (HDH-CPU-02).** [Сохранённый datasheet ST](datasheets/mcu/ST_STM32F038C6_Switch_Lite_MCU_Datasheet.pdf), STM32F038x6, DocID026079 Rev. 5, 102 страницы; таблица Device summary включает `STM32F038C6`, корпус LQFP48. [Официальный PDF ST](https://www.st.com/resource/en/datasheet/stm32f038c6.pdf).
 
-- **STM32F038C6 — MCU Switch Lite (HDH-CPU-02).** Открытый datasheet ST для линейки `STM32F038x6` (DM00110868). [Страница ST](https://www.st.com/en/microcontrollers-microprocessors/stm32f038c6.html).
+- **LD39020D — LDO в Joy-Con и раннем доке.** [Сохранённый datasheet ST](datasheets/power/ST_LD39020_LDO_Datasheet.pdf), DS9956 Rev. 6, 29 страниц; точное семейство `LD39020`, 200 mA, вход 1.5–5.5 V. [Официальный PDF ST](https://www.st.com/resource/en/datasheet/ld39020.pdf).
 
-- **LD39020D — LDO в Joy-Con и раннем доке.** Маркировку даёт TechInsights. Открытый datasheet ST доступен на [странице продукта](https://www.st.com/en/power-management/ld39020.html).
+- **STDP2550 — MyDP/DisplayPort-to-HDMI converter в Dock.** [Сохранённый ST data brief](datasheets/display/ST_STDP2550_MyDP_to_HDMI_Data_Brief.pdf), DocID023732 Rev. 2, 8 страниц; содержит точный базовый код `STDP2550` и order codes STDP2550-AC/-ACT. Это публичный data brief, не полный confidential datasheet и не доказательство конкретного суффикса `-AD/-ADT` в конкретной плате. [Копия PDF](https://datasheet.octopart.com/STDP2550-AD-STMicroelectronics-datasheet-16348532.pdf).
+
+- **Macronix MX25L512E — 512 Kbit Serial NOR Flash.** [Сохранённый datasheet Macronix](datasheets/flash/Macronix_MX25L512E_512Kb_Serial_Flash_Datasheet.pdf), PM1669 Rev. 1.4, 49 страниц; 2.7–3.6 V, до 104 MHz, варианты SOP/USON/TSSOP. [Официальный PDF Macronix](https://www.macronix.com/Lists/Datasheet/Attachments/8654/MX25L512E,%203V,%20512Kb,%20v1.4.pdf).
+
+- **Macronix MX25V2006E — 2 Mbit Serial NOR Flash.** [Сохранённый datasheet Macronix](datasheets/flash/Macronix_MX25V2006E_2Mb_Serial_Flash_Datasheet.pdf), PM1709 Rev. 1.3, 49 страниц; 2.35–3.6 V, до 75 MHz, 4-KB sectors. [Проверенная копия PDF Digi-Key](https://media.digikey.com/pdf/data%20sheets/macronix/mx25v2006e.pdf).
 
 ### Не удалось подтвердить точный документ
 
 - **STM32P411 — MCU правого Joy-Con.** Маркировка не совпадает с публичными part number STM32; точная модель не подтверждена.
 
-- **ROHM BM92T36 и док-станция.** На официальном CDN ROHM datasheet для BM92T36, BM92T17 и BM92T55 нет (ответ 404), открытые копии тоже не найдены. Для MegaChips STDP2550, Realtek RTD2172N и RTL8154B, Genesys GL3510 и ROHM BD92B17 открытые datasheet точных моделей не найдены. Для Macronix MX25L512E, MX25V2006E и Winbond 25X20CL нашлись только копии на сторонних сайтах или документы на соседние part number, поэтому они не добавлены. Для VIA Labs VL210 найден только `Preliminary Engineering Draft` Rev. 0.80 (2014) на хостинге дистрибьютора LCSC с запретом воспроизведения без разрешения VIA Labs. Копия не добавлена: [ссылка](https://atta.szlcsc.com/upload/public/pdf/source/20161119/1479540132786.pdf).
+- **Остаток проверки.** Для `STM32P411` exact part number ST не подтверждён; ближайший публичный документ — STM32F411, его нельзя выдавать за `P411`. Для `RTD2172N`, `RTL8154B` и `BD92B17` exact PDF производителя не найден. Для `GL3510` найден только confidential PDF `GL3510-OSY52`; для `STDP2550` найден также confidential Rev. 03b с order codes `-AD/-ADT`, но он не добавлен. Для Winbond `W25X20CL` exact публичный PDF подтверждён, но локально пока не сохранён. Для VIA Labs VL210 найден только `Preliminary Engineering Draft` Rev. 0.80 (2014) на хостинге дистрибьютора LCSC с запретом воспроизведения без разрешения VIA Labs; копия не добавлена: [ссылка](https://atta.szlcsc.com/upload/public/pdf/source/20161119/1479540132786.pdf).
 
 ## Устройства из таблицы I2C Switchbrew
 
