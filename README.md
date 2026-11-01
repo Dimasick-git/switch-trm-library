@@ -23,6 +23,7 @@
 ## Структура
 
 - [`trm/tegra-x1/`](trm/tegra-x1/) — сохранённые Tegra X1 TRM (`DP-07225-001_v1.3p` и ранний черновик 2015 года) и их описание.
+- [`trm/nvidia-orin/`](trm/nvidia-orin/) — отдельный NVIDIA Orin Series TRM `DP-10508-002_v1.2` как cross-reference по SMMU/BPMP/CCPLEX/Host/Display blocks; не спецификация Tegra X1 или Switch.
 - [`trm/arm/`](trm/arm/) — открытые (public technical document) TRM Arm на Cortex-A57, Cortex-A53 и GIC-400 из состава Tegra X1, спецификация GICv2, errata Cortex-A57 и документы CoreSight, на которые ссылается глава 42 TRM (SoC-400, TMC, STM, PFT).
 - [`datasheets/tegra/`](datasheets/tegra/) — общий datasheet семейства NVIDIA Tegra X1 и официальный whitepaper Tegra X1.
 - [`datasheets/wireless/`](datasheets/wireless/) — Broadcom/Cypress BCM4356/CYW4356, Bluetooth CYW20734 и NFC ST21NFCB/ST21NFCD; добавлен generic CYW4356/CG8674 datasheet.

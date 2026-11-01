@@ -50,6 +50,8 @@ Hardware inventory указывает Realtek `ALC5639`. Публичный exac
 
 Каждый новый PDF проходит четыре проверки: валидность PDF, part number и технический текст, SHA-256 против всего каталога и проверка на повторяющиеся family/revision documents. HTML-страницы, карточки продавцов и неполные загрузки не добавляются как datasheet.
 
+Пользовательский файл `NVIDIA Orin Series TRM DP-10508-002_v1.2` (29.09.2023, 8783 страницы) добавлен в отдельный `trm/nvidia-orin/` как cross-reference. Полный текст не содержит прямых упоминаний `Tegra X1`, `T210`, `Erista`, `Nintendo` или `Switch`, поэтому он не считается новым Switch TRM. Его полезность — в публичных описаниях NVIDIA SMMU, BPMP, CCPLEX, Host Controller, MIPI CSI и Display Controller для сравнительного анализа; offsets, reset values, clocks, power domains и GPU-блоки Orin нельзя переносить на Tegra X1.
+
 ## Итог
 
 Каталог покрывает Erista, Mariko, Lite и OLED, а также Joy-Con, Pro Controller и dock-related components. Основные оставшиеся пробелы: Nintendo-specific Tegra variants, `M92T36`, `ALC5639`, `FT9CJ`, `S2DOS04`, точные OLED/Lite display modules, revision-specific LPDDR mappings и официальные game-card ASIC documents.
