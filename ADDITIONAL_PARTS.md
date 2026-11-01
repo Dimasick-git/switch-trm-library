@@ -74,6 +74,12 @@
 
 - **VIA Labs VL210 / VL210-Q4 / VL210N-Q4 — USB 3.0 hub controller Dock.** [Сохранённый exact datasheet](datasheets/interfaces/VIA_Labs_VL210_USB_3_Hub_Datasheet.pdf), 18 страниц, Revision 0.80, March 31, 2014; документ прямо озаглавлен `VL210 USB 3.0 Hub Controller` и указывает VIA Labs. OLED-вариант `VL210N-Q4` подтверждён разборкой как близкая/маркировочная версия; отдельный NDA PDF для suffix `N-Q4` не найден. [Публичный PDF-источник](http://ftp3.us.freebsd.org/pub/misc/bitsavers/components/viaTechnologies/VL210_USB_3.0_Hub_201403.pdf).
 
+- **Realtek RTL8153-CG — USB Gigabit Ethernet family reference.** [Пользовательская копия из Google Drive](datasheets/interfaces/Realtek_RTL8153_CG_Confidential_Datasheet.pdf), документ `RTL8153-CG Datasheet 1.1`, 33 страницы по PDF-метаданным; внутри указано `CONFIDENTIAL: Development Partners Only`. Это не exact `RTL8154B`, а соседнее USB-Ethernet семейство.
+
+- **Realtek RTL8153B-VB-CG — USB Gigabit Ethernet family reference.** [Пользовательская копия из Google Drive](datasheets/interfaces/Realtek_RTL8153B_VB_CG_Confidential_Datasheet.pdf), Rev. 1.4, 35 страниц; документ помечен `CONFIDENTIAL: Development Partners Only`. Это не exact `RTL8154B`, но наиболее близкий найденный confidential-документ Realtek.
+
+- **Realtek RTD2171U — USB-C/DP-to-HDMI reference design.** [Пользовательская копия из Google Drive](datasheets/display/Realtek_RTD2171U_C2HDMI_Reference_Design.pdf), 1-страничная схема/reference design. Это соседний reference design, не exact `RTD2172N`; добавлен только как контекст для DP-to-HDMI семейства.
+
 - **STM32F070RBT6 — MCU док-станции HEG-CDH-MAIN-02.** [Сохранённый datasheet ST](datasheets/mcu/ST_STM32F070RB_OLED_Dock_MCU_Datasheet.pdf), DS10697, Rev. 4, Apr. 2024, 84 страницы; документ общий для STM32F070CB/RB/C6/F6. Маркировку для дока OLED дают Switchbrew и ChargerLAB. [Страница ST](https://www.st.com/en/microcontrollers-microprocessors/stm32f070rb.html); [reference manual RM0360](https://www.st.com/resource/en/reference_manual/dm00091010-stm32f030x4x6x8xc-and-stm32f070x6xb-advanced-armbased-32bit-mcus-stmicroelectronics.pdf) (без локальной копии).
 
 ### PDF, добавленные по оставшимся позициям
