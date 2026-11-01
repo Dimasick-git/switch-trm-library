@@ -16,6 +16,12 @@
 
 - **LSM6DS3H — кандидат для IMU с top-mark SH641.** [Сохранённый кандидатный PDF](datasheets/sensors/LSM6DS3H_Candidate_for_SH641.pdf), Rev. 4, Feb. 2016. iFixit предлагает LSM6DS3H как вероятную идентификацию узла, а TechInsights указывает top-mark SH641; сам datasheet не связывает SH641 с LSM6DS3H. Не считать подтверждённым точным совпадением. [Архивная копия datasheet](https://www.alldatasheet.com/html-pdf/796180/STMICROELECTRONICS/LSM6DS3H/1945/1/LSM6DS3H.html).
 
+- **Samsung KLMxGxJENB-B041 eMMC.** [Переданный PDF](datasheets/storage/Samsung_KLMxGxJENB_B041_eMMC_Datasheet.pdf), 28 страниц, eMMC 5.1 family document; в документе прямо указаны `KLMxGxJENB-B041` и `SAMSUNG CONFIDENTIAL`. Добавлен как пользовательский материал, не как открытый vendor PDF.
+
+- **Micron MT53D512M32D2DS-053 WT:D.** [Переданный PDF](datasheets/memory/Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf), 304 страницы, unified LPDDR4/LPDDR4X family datasheet; содержит `MT53D512M32D2` и пометку `Micron Confidential and Proprietary`. Добавлен как пользовательский материал.
+
+- **Micron z42m family.** [Переданный PDF](datasheets/memory/Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf), 296 страниц, LPDDR4X/LPDDR4 для `MT53E512M32D1`, `MT53E1G32D2`, `MT53E512M64D2`; содержит таблицу `WT:B/IT:B` и пометку `Micron Confidential and Proprietary`. Добавлен как пользовательский материал.
+
 ## Не удалось подтвердить точный документ
 
 - **FT9CJ — touchscreen controller дисплейной сборки.** TechInsights указывает, что это отдельная display board и кастомное решение для Nintendo. Публичного datasheet/TRM именно FT9CJ или bus-ID `FTM3BD56` не найдено. В библиотеку добавлен только [официальный ST FingerTip family data brief](datasheets/display/ST_FingerTip_Family_Data_Brief_Candidate_for_FT9CJ.pdf), DocID028206 Rev. 1, Aug. 2015, 5 страниц; в нём нет маркировок FT9CJ/FTM3BD56, поэтому это кандидат по семейству, не точная спецификация. Атрибуция к FocalTech не подтверждена.
