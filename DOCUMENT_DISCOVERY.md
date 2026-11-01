@@ -14,7 +14,7 @@
 
 ## 2. LPDDR4 и LPDDR4X
 
-Для ранней платформы подтверждена Samsung `K4F6E304HB-MGCH`, 16 Gb LPDDR4, две микросхемы по 2 GB. Для Switch Lite iFixit прямо указывает Samsung `K4U6E3S4AM-MGCJ`, 16 Gb LPDDR4X, две микросхемы. В библиотеку добавлен скачанный product-list SK hynix; он содержит ближайшие H9HCNNN/H54G-позиции, но в проверенной копии exact `H9HCNNNBPUMLHR-NLE` отсутствует.
+Для ранней Switch подтверждена Samsung `K4F6E304HB-MGCH`: плотность одной микросхемы — 16 Gbit (2 GB), две микросхемы дают 4 GB RAM всего. Для Switch Lite iFixit указывает Samsung `K4U6E3S4AM-MGCJ` с той же плотностью 16 Gbit (2 GB) на микросхему; две микросхемы также дают 4 GB RAM. В библиотеку добавлен скачанный product-list SK hynix; он содержит ближайшие H9HCNNN/H54G-позиции, но в проверенной копии exact `H9HCNNNBPUMLHR-NLE` отсутствует.
 
 Для обычного Switch в hardware inventory также перечислены SK hynix `H9HCNNNBPUMLHR-NLE` и Micron `MT53B512M32D2NP-062-WTC`, но открытой привязки каждого варианта к HAC-CPU-10 или HAC-CPU-20 не найдено. Для OLED есть конфликт: Switchbrew указывает Samsung `K4U6E3S4AA-MGCL`, а iFixit сообщает о Micron LPDDR4 без точного part number. Поэтому для OLED обе точные маркировки остаются кандидатами. По таблице `DramId` на [Switchbrew SMC](https://switchbrew.org/wiki/SMC) для OLED (Aula) предусмотрена память Samsung, SK hynix и Micron, так что оба наблюдения могут быть верны для разных партий; сводка по платформам — в [README памяти](datasheets/memory/README.md).
 
