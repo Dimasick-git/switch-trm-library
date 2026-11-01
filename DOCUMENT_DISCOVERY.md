@@ -46,6 +46,8 @@ Hardware inventory указывает Realtek `ALC5639`. Публичный exac
 
 Добавлен ARM `Power State Coordination Interface Platform Design Document`, `DEN 0022D`, revision D / PSCI 1.1. Он описывает стандартные SMC/HVC-интерфейсы и состояния для CPU idle, CPU_ON/OFF, secondary boot, system shutdown/reset и suspend. Это полезный software reference при разборе power-management стека Cortex-A53/A57, но не доказательство конкретной реализации NVIDIA Tegra X1 или Nintendo Switch и не описание PMIC rails.
 
+Дополнительно проверены три последних файла из Google Drive. `W25Q128JW` добавлен как generic 1.8 V SPI-NOR reference; его PDF metadata ошибочно называет `W25Q32JW`, а технический текст — `W25Q128JW`, и exact Switch mapping не подтверждён. `602-7R375-0000-D00` добавлен отдельно как NVIDIA TK1 Compact Development Module schematic: он полезен для сравнения power-tree, AS3722/AS3728 и TK1 I/O, но не является Tegra X1/Switch schematic. `AirJet Mini Product Card` исключён как нерелевантный документ по стороннему охлаждающему модулю.
+
 ## 10. Display references
 
 В display index собраны `AUO A062EAN01.0`, `FT5x06`, `ST FingerTip`, `AMS699VC01` marking references, OLED PMIC references и FPC connector information. Полные публичные datasheet для `Innolux P062CCA-AZ1/AZ2`, `Samsung AMS699VC01`, exact `FT9CJ` и `S2DOS04` не подтверждены.

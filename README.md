@@ -28,6 +28,7 @@
 - [`datasheets/tegra/`](datasheets/tegra/) — общий datasheet семейства NVIDIA Tegra X1 и официальный whitepaper Tegra X1.
 - [`datasheets/wireless/`](datasheets/wireless/) — Broadcom/Cypress BCM4356/CYW4356, Bluetooth CYW20734 и NFC ST21NFCB/ST21NFCD; добавлен generic CYW4356/CG8674 datasheet.
 - [`datasheets/storage/`](datasheets/storage/) — eMMC и e-NAND документы.
+- [`datasheets/flash/`](datasheets/flash/) — SPI-NOR family references, including Winbond `W25Q128JW`; exact Switch mapping is stated separately for each file.
 - [`datasheets/memory/`](datasheets/memory/) — LPDDR4/LPDDR4X документы и семейные datasheet, включая Samsung `K4U6E3S4AA-MGCR` для LPDDR4X-чипов Mariko, Lite и OLED.
 - [`datasheets/power/`](datasheets/power/) — PMIC, DC/DC, зарядка и контроль заряда батареи.
 - [`datasheets/interfaces/`](datasheets/interfaces/) — USB 3.0/DisplayPort matrix switch и USB-PD controller Switch Lite.
@@ -38,6 +39,7 @@
 - [`datasheets/display/`](datasheets/display/) — кандидаты на драйвер подсветки, питание LCD-панели и ROHM BD8316GWL.
 - [`datasheets/sensors/`](datasheets/sensors/) — температурный, световой и IMU-документы.
 - [`reference/`](reference/) — вспомогательные материалы для идентификации платы: фото FCC, Synacktiv repair presentation и [`reference/boardviews/`](reference/boardviews/) с PCB/boardview-файлами для HAC-CPU-10/20 и eMMC sub-board.
+- [`reference/nvidia/`](reference/nvidia/) — NVIDIA development-board schematics retained as cross-references; the TK1 schematic is not a Switch/Tegra X1 production schematic.
 - [`reference/display/`](reference/display/) — отдельный индекс внешних материалов по LCD/OLED, touch, backlight, FPC, diode maps и HDMI/DP; собственные OLED-дампы автора репозитория сюда не копируются.
 - [`reference/firmware/dock/`](reference/firmware/dock/) — публичные оригинальные dock firmware dumps Switchbrew, с привязкой к HAC-CDH-MN-01 и ограничениями по ревизии.
 - [`SOURCES.md`](SOURCES.md) — основной каталог компонентов, статусы подтверждения и внешние ссылки.
