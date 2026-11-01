@@ -16,11 +16,11 @@
 
 - **LSM6DS3H — кандидат для IMU с top-mark SH641.** [Сохранённый кандидатный PDF](datasheets/sensors/LSM6DS3H_Candidate_for_SH641.pdf), Rev. 4, Feb. 2016. iFixit предлагает LSM6DS3H как вероятную идентификацию узла, а TechInsights указывает top-mark SH641; сам datasheet не связывает SH641 с LSM6DS3H. Не считать подтверждённым точным совпадением. [Архивная копия datasheet](https://www.alldatasheet.com/html-pdf/796180/STMICROELECTRONICS/LSM6DS3H/1945/1/LSM6DS3H.html).
 
-- **Samsung KLMxGxJENB-B041 eMMC.** [Переданный PDF](datasheets/storage/Samsung_KLMxGxJENB_B041_eMMC_Datasheet.pdf), 28 страниц, eMMC 5.1 family document; в документе прямо указаны `KLMxGxJENB-B041` и `SAMSUNG CONFIDENTIAL`. Добавлен как пользовательский материал, не как открытый vendor PDF.
+- **Samsung KLMxGxJENB-B041 eMMC.** [Локальная копия](datasheets/storage/Samsung_KLMxGxJENB_B041_eMMC_Datasheet.pdf), 28 страниц, eMMC 5.1 family document; в документе прямо указаны `KLMxGxJENB-B041` и `SAMSUNG CONFIDENTIAL`. Добавлен как локальная confidential-копия, не как открытый vendor PDF.
 
-- **Micron MT53D512M32D2DS-053 WT:D.** [Переданный PDF](datasheets/memory/Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf), 304 страницы, unified LPDDR4/LPDDR4X family datasheet; содержит `MT53D512M32D2` и пометку `Micron Confidential and Proprietary`. Добавлен как пользовательский материал.
+- **Micron MT53D512M32D2DS-053 WT:D.** [Локальная копия](datasheets/memory/Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf), 304 страницы, unified LPDDR4/LPDDR4X family datasheet; содержит `MT53D512M32D2` и пометку `Micron Confidential and Proprietary`. Добавлен как локальная confidential-копия.
 
-- **Micron z42m family.** [Переданный PDF](datasheets/memory/Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf), 296 страниц, LPDDR4X/LPDDR4 для `MT53E512M32D1`, `MT53E1G32D2`, `MT53E512M64D2`; содержит таблицу `WT:B/IT:B` и пометку `Micron Confidential and Proprietary`. Добавлен как пользовательский материал.
+- **Micron z42m family.** [Локальная копия](datasheets/memory/Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf), 296 страниц, LPDDR4X/LPDDR4 для `MT53E512M32D1`, `MT53E1G32D2`, `MT53E512M64D2`; содержит таблицу `WT:B/IT:B` и пометку `Micron Confidential and Proprietary`. Добавлен как локальная confidential-копия.
 
 ## Не удалось подтвердить точный документ
 
@@ -74,11 +74,11 @@
 
 - **VIA Labs VL210 / VL210-Q4 / VL210N-Q4 — USB 3.0 hub controller Dock.** [Сохранённый exact datasheet](datasheets/interfaces/VIA_Labs_VL210_USB_3_Hub_Datasheet.pdf), 18 страниц, Revision 0.80, March 31, 2014; документ прямо озаглавлен `VL210 USB 3.0 Hub Controller` и указывает VIA Labs. OLED-вариант `VL210N-Q4` подтверждён разборкой как близкая/маркировочная версия; отдельный NDA PDF для suffix `N-Q4` не найден. [Публичный PDF-источник](http://ftp3.us.freebsd.org/pub/misc/bitsavers/components/viaTechnologies/VL210_USB_3.0_Hub_201403.pdf).
 
-- **Realtek RTL8153-CG — USB Gigabit Ethernet family reference.** [Пользовательская копия из Google Drive](datasheets/interfaces/Realtek_RTL8153_CG_Confidential_Datasheet.pdf), документ `RTL8153-CG Datasheet 1.1`, 33 страницы по PDF-метаданным; внутри указано `CONFIDENTIAL: Development Partners Only`. Это не exact `RTL8154B`, а соседнее USB-Ethernet семейство.
+- **Realtek RTL8153-CG — USB Gigabit Ethernet family reference.** [Локальная confidential-копия](datasheets/interfaces/Realtek_RTL8153_CG_Confidential_Datasheet.pdf), документ `RTL8153-CG Datasheet 1.1`, 33 страницы по PDF-метаданным; внутри указано `CONFIDENTIAL: Development Partners Only`. Это не exact `RTL8154B`, а соседнее USB-Ethernet семейство.
 
-- **Realtek RTL8153B-VB-CG — USB Gigabit Ethernet family reference.** [Пользовательская копия из Google Drive](datasheets/interfaces/Realtek_RTL8153B_VB_CG_Confidential_Datasheet.pdf), Rev. 1.4, 35 страниц; документ помечен `CONFIDENTIAL: Development Partners Only`. Это не exact `RTL8154B`, но наиболее близкий найденный confidential-документ Realtek.
+- **Realtek RTL8153B-VB-CG — USB Gigabit Ethernet family reference.** [Локальная confidential-копия](datasheets/interfaces/Realtek_RTL8153B_VB_CG_Confidential_Datasheet.pdf), Rev. 1.4, 35 страниц; документ помечен `CONFIDENTIAL: Development Partners Only`. Это не exact `RTL8154B`, но наиболее близкий найденный confidential-документ Realtek.
 
-- **Realtek RTD2171U — USB-C/DP-to-HDMI reference design.** [Пользовательская копия из Google Drive](datasheets/display/Realtek_RTD2171U_C2HDMI_Reference_Design.pdf), 1-страничная схема/reference design. Это соседний reference design, не exact `RTD2172N`; добавлен только как контекст для DP-to-HDMI семейства.
+- **Realtek RTD2171U — USB-C/DP-to-HDMI reference design.** [Локальная confidential-копия](datasheets/display/Realtek_RTD2171U_C2HDMI_Reference_Design.pdf), 1-страничная схема/reference design. Это соседний reference design, не exact `RTD2172N`; добавлен только как контекст для DP-to-HDMI семейства.
 
 - **STM32F070RBT6 — MCU док-станции HEG-CDH-MAIN-02.** [Сохранённый datasheet ST](datasheets/mcu/ST_STM32F070RB_OLED_Dock_MCU_Datasheet.pdf), DS10697, Rev. 4, Apr. 2024, 84 страницы; документ общий для STM32F070CB/RB/C6/F6. Маркировку для дока OLED дают Switchbrew и ChargerLAB. [Страница ST](https://www.st.com/en/microcontrollers-microprocessors/stm32f070rb.html); [reference manual RM0360](https://www.st.com/resource/en/reference_manual/dm00091010-stm32f030x4x6x8xc-and-stm32f070x6xb-advanced-armbased-32bit-mcus-stmicroelectronics.pdf) (без локальной копии).
 
@@ -92,13 +92,13 @@
 
 - **STDP2550 — MyDP/DisplayPort-to-HDMI converter в Dock.** [Сохранённый ST data brief](datasheets/display/ST_STDP2550_MyDP_to_HDMI_Data_Brief.pdf), DocID023732 Rev. 2, 8 страниц; содержит точный базовый код `STDP2550` и order codes STDP2550-AC/-ACT. Это публичный data brief, не полный confidential datasheet и не доказательство конкретного суффикса `-AD/-ADT` в конкретной плате. [Копия PDF](https://datasheet.octopart.com/STDP2550-AD-STMicroelectronics-datasheet-16348532.pdf).
 
-- **STDP2550 — exact confidential datasheet Rev. 03b (Rev. H).** [Пользовательская копия из Google Drive](datasheets/display/Kinetic_STDP2550_Rev03b_Confidential_Datasheet.pdf), 48 страниц, April 2020; на каждой странице указано `Company Confidential`, order codes `STDP2550-AD/-ADT`, корпус 81 VFBGA 5×5 mm. Добавлен по пользовательскому файлу.
+- **STDP2550 — exact confidential datasheet Rev. 03b (Rev. H).** [Локальная confidential-копия](datasheets/display/Kinetic_STDP2550_Rev03b_Confidential_Datasheet.pdf), 48 страниц, April 2020; на каждой странице указано `Company Confidential`, order codes `STDP2550-AD/-ADT`, корпус 81 VFBGA 5×5 mm. Сохранён в локальном архиве.
 
 - **Macronix MX25L512E — 512 Kbit Serial NOR Flash.** [Сохранённый datasheet Macronix](datasheets/flash/Macronix_MX25L512E_512Kb_Serial_Flash_Datasheet.pdf), PM1669 Rev. 1.4, 49 страниц; 2.7–3.6 V, до 104 MHz, варианты SOP/USON/TSSOP. [Официальный PDF Macronix](https://www.macronix.com/Lists/Datasheet/Attachments/8654/MX25L512E,%203V,%20512Kb,%20v1.4.pdf).
 
 - **Macronix MX25V2006E — 2 Mbit Serial NOR Flash.** [Сохранённый datasheet Macronix](datasheets/flash/Macronix_MX25V2006E_2Mb_Serial_Flash_Datasheet.pdf), PM1709 Rev. 1.3, 49 страниц; 2.35–3.6 V, до 75 MHz, 4-KB sectors. [Проверенная копия PDF Digi-Key](https://media.digikey.com/pdf/data%20sheets/macronix/mx25v2006e.pdf).
 
-- **Genesys GL3510-OSY52 — USB 3.1 Gen 1 Hub Controller в Dock.** [Пользовательская confidential-копия из Google Drive](datasheets/usb/Genesys_GL3510_OSY52_Confidential_Datasheet.pdf), 30 страниц; точный текст `GL3510-52`, order code `GL3510-OSY52`, документ Genesys Logic с ограничением воспроизведения без разрешения.
+- **Genesys GL3510-OSY52 — USB 3.1 Gen 1 Hub Controller в Dock.** [Локальная confidential-копия](datasheets/usb/Genesys_GL3510_OSY52_Confidential_Datasheet.pdf), 30 страниц; точный текст `GL3510-52`, order code `GL3510-OSY52`, документ Genesys Logic с ограничением воспроизведения без разрешения.
 
 ### Не удалось подтвердить точный документ
 
