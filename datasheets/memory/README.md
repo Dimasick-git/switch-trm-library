@@ -6,6 +6,10 @@
 - [Samsung K4U6E3S4AA-MGCR](Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf) — 16 Gb LPDDR4X SDRAM, 200-FBGA 10×15, `Rev. 0.0, Oct. 2019`, 107 страниц, на каждой странице `SAMSUNG CONFIDENTIAL`. Это ближайший найденный документ на LPDDR4X-чип, который стоит в Mariko, Lite и OLED: у него тот же базовый номер `K4U6E3S4AA`, что и у `K4U6E3S4AA-MGCL`, но другой суффикс скорости. Точного публичного документа с суффиксом `MGCL` по-прежнему нет.
 - [Micron MT53B512M32D2NP-062-WT:C](Micron_MT53B512M32D2NP_062_WTC_LPDDR4_Datasheet.pdf) — 16 Gbit LPDDR4, 200-WFBGA, точный part number из списка Micron-вариантов раннего Switch; PDF-копия дистрибьютора, не официальный Micron-hosted файл.
 - [SK hynix LPDDR Products List](SK_hynix_LPDDR_Products_List_2021.pdf) — действительный 5-страничный каталог SK hynix с вариантами LPDDR4/LPDDR4X. Он содержит ближайшие H9HCNNN/H54G-позиции (16/32/64 Gb, 200-ball, до 4266 Mbps), но скачанная копия не содержит точную строку `H9HCNNNBPUMLHR-NLE`; этот файл не выдаётся за exact datasheet.
+- [Micron MT53D512M32D2DS-053 WT:D](Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf) — 304-страничный Micron LPDDR4/LPDDR4X family PDF с 8/16/32 Gb вариантами; confidential family reference, не exact Switch part.
+- [Micron MT53E512M32D1 / z42m](Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf) — 296-страничный family PDF с WT/IT и package/speed variant tables; не exact Switch part.
+
+Полная сверка новых файлов, хешей, дубликатов и статусов находится в [COMPARISON.md](COMPARISON.md).
 
 ## LPDDR4X: что означает суффикс `MGC…`
 

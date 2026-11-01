@@ -1,0 +1,25 @@
+# Сравнение новых документов памяти
+
+Проверка выполнена после fast-forward до коммита `fc24be4` в основной ветке. Все перечисленные PDF проходят `pdfinfo`; SHA-256 указаны для исключения повторной загрузки одного и того же файла.
+
+| Файл | Part number / семейство | Объём и интерфейс | Связь со Switch | Статус |
+|---|---|---|---|---|
+| `Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf` | `K4U6E3S4AA-MGCR` | 16 Gb LPDDR4X, 200-FBGA 10×15, 4266 Mbps (`CR`) | Близкий документ для `K4U6E3S4AA-MGCL`, который указан для Lite/OLED; базовый номер совпадает, speed suffix отличается | **family/near**, не exact `MGCL`; Samsung Confidential |
+| `Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf` | `MT53D512M32D2DS-053:WT:D` family | 8/16/32 Gb variants, LPDDR4/LPDDR4X, 200-ball | Полезен для Micron 1y/1z/1a вариантов, но в нём нет доказательства конкретной платы или exact marking Switch | **family**, Micron Confidential |
+| `Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf` | `MT53E512M32D1` / z42m family | 16/32 Gb LPDDR4/LPDDR4X, варианты `WT:B`/`IT:B`, speed `-046` | Reference для Micron LPDDR4X generation; не exact Switch marking | **family**, Micron Confidential |
+| `SK_hynix_LPDDR_Products_List_2021.pdf` | H9HCNNN/H54G product list | 16/32/64 Gb, 200-ball, до 4266 Mbps | Подтверждает семейства и варианты SK hynix, но не содержит точную строку `H9HCNNNBPUMLHR-NLE` | **catalog/near**, не exact datasheet |
+| `Samsung_K4F6E3S4HM_MGCJ_LPDDR4_Datasheet.pdf` | `K4F6E3S4HM-MGCJ` | 16 Gb LPDDR4 | Samsung LPDDR4 family reference; не exact ранний `K4F6E304HB-MGCH` | **family/near** |
+| `Micron_MT53B512M32D2NP_062_WTC_LPDDR4_Datasheet.pdf` | `MT53B512M32D2NP-062:WT:C` | 16 Gb LPDDR4, 200-WFBGA | Exact part number из одного из публичных Switch hardware inventories | **exact marking / distributor PDF** |
+
+## Проверка дубликатов
+
+- `Samsung_KLMBG2JENB_B041_eMMC_Datasheet.pdf` и `Samsung_KLMxGxJENB_B041_eMMC_Datasheet.pdf` имеют одинаковый SHA-256 `7f70c6a5324b88786a00763ecd19c270c8cd853d6f2225a7d2ddbe802b74804d`; второй файл не является новым datasheet.
+- Новые LPDDR-файлы имеют разные SHA-256 и разные содержательные документы.
+- Ветка содержит отдельные документы для `K4U6E3S4AA-MGCR`, `MT53D...`, `MT53E...` и SK hynix catalog; они не заменяют exact-документы для `MGCL`, `H9HCNNNBPUMLHR-NLE` или `K4F6E304HB-MGCH`.
+
+## Практический вывод по ревизиям
+
+- **Erista/HAC-001:** exact открытый PDF для Samsung `K4F6E304HB-MGCH` всё ещё не скачан из рабочего зеркала; найденная Arrow-ссылка известна, но endpoint не отдаёт файл в текущей среде.
+- **Mariko/Lite/OLED:** `K4U6E3S4AA-MGCR` подтверждает electrical family LPDDR4X, но `MGCR` нельзя автоматически переименовать в `MGCL`. Для `MGCL` нужен отдельный speed-grade document.
+- **Micron:** `MT53B512M32D2NP-062:WT:C` — exact part document, а `MT53D...`/`MT53E...` — полезные family documents для анализа других DRAM IDs.
+- **SK hynix:** product list уточняет матрицу suffix и speed/temperature grades, но exact `H9HCNNNBPUMLHR-NLE` остаётся без открытого проверенного PDF.
