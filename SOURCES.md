@@ -6,6 +6,8 @@
 
 ## Недавно добавленные PDF
 
+- [TI TPD2E1B06 USB ESD protection](datasheets/protection/TI_TPD2E1B06_USB_ESD_Protection_Datasheet.pdf) — официальный 18-страничный Rev. D, exact model `TPD2E1B06DRLR` в SOT-5X3/DRL; добавлен как USB 2.0/сигнальная protection part из Switch parts list. [TI product page](https://www.ti.com/product/TPD2E1B06).
+
 В каталог добавлены реальные PDF-файлы, которые скачиваются и открываются в каталоге:
 
 - [ROHM UT6J3TCR](datasheets/power/ROHM_UT6J3TCR_Datasheet.pdf) — официальный 14-страничный datasheet dual P-channel MOSFET; exact Switch relevance приходит из repair identification `PP5/PP5-822`, а не из самого ROHM PDF.

@@ -42,6 +42,7 @@
 - [`SOURCES.md`](SOURCES.md) — основной каталог компонентов, статусы подтверждения и внешние ссылки.
 - [`ADDITIONAL_PARTS.md`](ADDITIONAL_PARTS.md) — дополнительные узлы дисплейной сборки и платы, а также Joy-Con, Pro Controller, Switch Lite и док-станция.
 - [`DOCUMENT_DISCOVERY.md`](DOCUMENT_DISCOVERY.md) — расширенный отчёт поиска по десяти аппаратным категориям и список оставшихся пробелов.
+- [`POWER_CHARGING_DISCOVERY.md`](POWER_CHARGING_DISCOVERY.md) — отдельная проверка цепей питания, зарядки, USB-C protection и dock power controllers.
 
 ## Важные ограничения
 
