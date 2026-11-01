@@ -10,6 +10,10 @@
 - [ARM_GIC_Architecture_Specification_v2_IHI0048B_b.pdf](ARM_GIC_Architecture_Specification_v2_IHI0048B_b.pdf) — ARM Generic Interrupt Controller Architecture Specification v2.0, ARM IHI 0048B.b, 214 страниц. GIC-400 реализует архитектуру GICv2: в TRM описана реализация, а здесь — модель прерываний и регистры дистрибьютора и CPU interface. [Страница Arm](https://developer.arm.com/documentation/ihi0048/bb/).
 - [ARM_Cortex-A53_MPCore_TRM_DDI0500J_r0p4.pdf](ARM_Cortex-A53_MPCore_TRM_DDI0500J_r0p4.pdf) — Cortex-A53 MPCore Processor TRM, Arm DDI 0500J, r0p4, 623 страницы. [Страница Arm](https://developer.arm.com/documentation/ddi0500/j/).
 
+## Power management interface
+
+- [ARM_Power_State_Coordination_Interface_PDD_DEN0022D.pdf](ARM_Power_State_Coordination_Interface_PDD_DEN0022D.pdf) — ARM Power State Coordination Interface (PSCI) Platform Design Document, `ARM DEN 0022D`, revision D, PSCI 1.1, 105 страниц. Это software ABI между ОС/гипервизором/secure firmware и power-management firmware для CPU idle, CPU hotplug, secondary boot, shutdown, reset и suspend. Документ не описывает NVIDIA-specific registers, rails или Nintendo implementation; он добавлен как стандартный интерфейсный reference для power-management анализа Tegra X1.
+
 ## CoreSight и Design for Debugging (DFD)
 
 Глава 42 Tegra X1 TRM (`Design for Debugging`) описывает отладочную подсистему SoC и в разделе `42.1 Related Documentation` прямо перечисляет документы Arm, без которых регистры и протокол трассировки не читаются. Раздел `42.1.1 Tegra X1 DFD Components` уточняет, что блоки DFD в Tegra X1 «contained in the CoreSight SOC-400 block», а регистровая карта DFD в главе 42 ссылается на эти же документы. Поэтому здесь лежат все четыре документа из этого списка; в самом TRM для них указаны ссылки на старый Infocenter, которых уже нет, поэтому файлы взяты со страниц Arm и с `documentation-service.arm.com`.

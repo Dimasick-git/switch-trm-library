@@ -38,9 +38,13 @@ Hardware inventory указывает Realtek `ALC5639`. Публичный exac
 
 Для game-card ASIC встречаются Nintendo markings `B1633`, `B1834`, `B1921` и `B2049`, а также обозначение Lotus3. Публичный exact datasheet/TRM по этим ASIC не подтверждён. В `datasheets/gamecard/README.md` собраны доступные reference links и границы подтверждения.
 
-## 9. Boardview и PCB references
+## 10. Boardview и PCB references
 
 В `reference/boardviews/` собраны слои для `HAC-CPU-10`, `HAC-CPU-20`, `HAC-EMMC01 SUB`, `HAD-CPU-10`, `HDH-CPU-02` и `HEG-CPU-01`. В `reference/` также находятся Joy-Con layout/test points, dock firmware references и display index. Для каждого бинарного файла сохраняется SHA-256; совпадающие копии не добавляются.
+
+## 10a. CPU power-state software interface
+
+Добавлен ARM `Power State Coordination Interface Platform Design Document`, `DEN 0022D`, revision D / PSCI 1.1. Он описывает стандартные SMC/HVC-интерфейсы и состояния для CPU idle, CPU_ON/OFF, secondary boot, system shutdown/reset и suspend. Это полезный software reference при разборе power-management стека Cortex-A53/A57, но не доказательство конкретной реализации NVIDIA Tegra X1 или Nintendo Switch и не описание PMIC rails.
 
 ## 10. Display references
 
