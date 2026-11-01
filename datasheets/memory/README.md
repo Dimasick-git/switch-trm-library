@@ -3,8 +3,15 @@
 Здесь хранятся реальные PDF-документы по мобильной памяти, сопоставленной с Nintendo Switch.
 
 - [Samsung K4F6E3S4HM-MGCJ](Samsung_K4F6E3S4HM_MGCJ_LPDDR4_Datasheet.pdf) — 16 Gb LPDDR4 SDRAM, семейный документ. Он полезен для сравнения с ранними Samsung LPDDR4, но не является точным документом для `K4F6E304HB-MGCH` и `K4U6E3S4AM-MGCJ`.
+- [Samsung K4U6E3S4AA-MGCR](Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf) — 16 Gb LPDDR4X SDRAM, 200-FBGA 10×15, `Rev. 0.0, Oct. 2019`, 107 страниц, на каждой странице `SAMSUNG CONFIDENTIAL`. Это ближайший найденный документ на LPDDR4X-чип, который стоит в Mariko, Lite и OLED: у него тот же базовый номер `K4U6E3S4AA`, что и у `K4U6E3S4AA-MGCL`, но другой суффикс скорости. Точного публичного документа с суффиксом `MGCL` по-прежнему нет.
 - [Micron MT53B512M32D2NP-062-WT:C](Micron_MT53B512M32D2NP_062_WTC_LPDDR4_Datasheet.pdf) — 16 Gbit LPDDR4, 200-WFBGA, точный part number из списка Micron-вариантов раннего Switch; PDF-копия дистрибьютора, не официальный Micron-hosted файл.
 - [SK hynix LPDDR Products List](SK_hynix_LPDDR_Products_List_2021.pdf) — действительный 5-страничный каталог SK hynix с вариантами LPDDR4/LPDDR4X. Он содержит ближайшие H9HCNNN/H54G-позиции (16/32/64 Gb, 200-ball, до 4266 Mbps), но скачанная копия не содержит точную строку `H9HCNNNBPUMLHR-NLE`; этот файл не выдаётся за exact datasheet.
+
+## LPDDR4X: что означает суффикс `MGC…`
+
+В документе Samsung на `K4U6E3S4AA-MGCR` есть собственный декодер part number. Он разбирает `K4U6E3S4AA-MGCR` так: `K4` — Samsung, `U` — LPDDR4X SDRAM, `6E` — плотность и организация, `3S` — организация 2 канала ×16, `4` — revision, `AA` — поколение, затем `M` — Mobile DRAM, `G` — температурный диапазон `Tc = −25…85 °C` (стандартный), и последние два символа — speed code. В таблице ordering information для `MGCR` указано `CR: 0.468 ns`, то есть PC 4266 Mbps.
+
+Отсюда практический вывод для каталога: `K4U6E3S4AA-MGCL` и `K4U6E3S4AA-MGCR` — не разные микросхемы памяти, а разные speed code одного 16 Gb LPDDR4X-кристалла, при одинаковых плотности, корпусе 200-FBGA 10×15 и температурном диапазоне. Значение для `CL` в этом документе не приведено, поэтому приписывать `MGCL` конкретную частоту по нему нельзя; карточки дистрибьюторов указывают для обоих вариантов 4266 Mbps и в этом месте расходятся с логикой декодера. Для Switch это означает, что найденный PDF даёт электрические и временные параметры семейства, но точную таблицу speed grade установленного чипа нужно брать из документа на конкретный суффикс.
 
 ## Варианты suffix у SK hynix
 
@@ -16,7 +23,7 @@
 
 В Micron-партномере записи `WTB`, `WTC`, `WTD`, `WTE` обычно являются склеенными вариантами `WT:B`, `WT:C`, `WT:D`, `WT:E`: `WT` — диапазон −25…85 °C, последняя буква — design revision. `IT:B` использует диапазон −40…95 °C и revision B. Это не следует путать с speed grade `-062` (625 ps), `-053` (535 ps) и `-046` (468 ps). Отдельный код корпуса также значим: например, `DS/DT/NP/NQ` — 200-ball WFBGA/VFBGA, а в другой Micron family `ZW/FW/NZ/HJ` обозначают другие корпуса.
 
-Полные Micron PDFs с таблицами `WT:B`, `WT:D` и другими revision были найдены и локально проверены, но в них прямо напечатано `Micron Confidential and Proprietary`; поэтому они не добавлены в библиотеку. В каталог попадают только открытые документы без такой отметки.
+Полные Micron PDFs с таблицами `WT:B`, `WT:D` и другими revision были найдены и локально проверены. В них прямо напечатано `Micron Confidential and Proprietary`, поэтому в библиотеке они лежат как закрытые копии с явной пометкой, а не как открытые документы производителя: [MT53D512M32D2DS-053 WT:D](Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf) и [family z42m](Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf). Ни один из них не является точным документом на `MT53B512M32D2NP-062-WTC` из ранней Switch.
 
 ## Варианты DRAM по платформам (DramId)
 
