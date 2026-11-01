@@ -36,6 +36,7 @@
 - [`datasheets/display/`](datasheets/display/) — кандидаты на драйвер подсветки, питание LCD-панели и ROHM BD8316GWL.
 - [`datasheets/sensors/`](datasheets/sensors/) — температурный, световой и IMU-документы.
 - [`reference/`](reference/) — вспомогательные материалы для идентификации платы: фото FCC, Synacktiv repair presentation и [`reference/boardviews/`](reference/boardviews/) с PCB/boardview-файлами для HAC-CPU-10/20 и eMMC sub-board.
+- [`reference/display/`](reference/display/) — отдельный индекс внешних материалов по LCD/OLED, touch, backlight, FPC, diode maps и HDMI/DP; собственные OLED-дампы автора репозитория сюда не копируются.
 - [`reference/firmware/dock/`](reference/firmware/dock/) — публичные оригинальные dock firmware dumps Switchbrew, с привязкой к HAC-CDH-MAIN-01 и ограничениями по ревизии.
 - [`SOURCES.md`](SOURCES.md) — основной каталог компонентов, статусы подтверждения и внешние ссылки.
 - [`ADDITIONAL_PARTS.md`](ADDITIONAL_PARTS.md) — дополнительные узлы дисплейной сборки и платы, а также Joy-Con, Pro Controller, Switch Lite и док-станция.
