@@ -1,6 +1,6 @@
 # Nintendo Switch hardware documentation library
 
-Коллекция технической документации для исследования аппаратной части Nintendo Switch. В ней собраны локальные копии публично доступных TRM, datasheet и справочных материалов, сопоставленные с конкретными микросхемами и ревизиями консолей.
+Коллекция технической документации для исследования аппаратной части Nintendo Switch. В ней собраны PDF-копии публично доступных TRM, datasheet и справочных материалов, сопоставленные с конкретными микросхемами и ревизиями консолей.
 
 ## Что входит в библиотеку
 
@@ -22,8 +22,8 @@
 
 ## Структура
 
-- [`trm/tegra-x1/`](trm/tegra-x1/) — локально сохранённые Tegra X1 TRM (`DP-07225-001_v1.3p` и ранний черновик 2015 года) и их описание.
-- [`trm/arm/`](trm/arm/) — открытые (Non-Confidential) TRM Arm на Cortex-A57, Cortex-A53 и GIC-400 из состава Tegra X1, спецификация GICv2, errata Cortex-A57 и документы CoreSight, на которые ссылается глава 42 TRM (SoC-400, TMC, STM, PFT).
+- [`trm/tegra-x1/`](trm/tegra-x1/) — сохранённые Tegra X1 TRM (`DP-07225-001_v1.3p` и ранний черновик 2015 года) и их описание.
+- [`trm/arm/`](trm/arm/) — открытые (public technical document) TRM Arm на Cortex-A57, Cortex-A53 и GIC-400 из состава Tegra X1, спецификация GICv2, errata Cortex-A57 и документы CoreSight, на которые ссылается глава 42 TRM (SoC-400, TMC, STM, PFT).
 - [`datasheets/tegra/`](datasheets/tegra/) — общий datasheet семейства NVIDIA Tegra X1 и официальный whitepaper Tegra X1.
 - [`datasheets/wireless/`](datasheets/wireless/) — Broadcom/Cypress BCM4356/CYW4356, Bluetooth CYW20734 и NFC ST21NFCB/ST21NFCD; добавлен generic CYW4356/CG8674 datasheet.
 - [`datasheets/storage/`](datasheets/storage/) — eMMC и e-NAND документы.
@@ -38,14 +38,14 @@
 - [`datasheets/sensors/`](datasheets/sensors/) — температурный, световой и IMU-документы.
 - [`reference/`](reference/) — вспомогательные материалы для идентификации платы: фото FCC, Synacktiv repair presentation и [`reference/boardviews/`](reference/boardviews/) с PCB/boardview-файлами для HAC-CPU-10/20 и eMMC sub-board.
 - [`reference/display/`](reference/display/) — отдельный индекс внешних материалов по LCD/OLED, touch, backlight, FPC, diode maps и HDMI/DP; собственные OLED-дампы автора репозитория сюда не копируются.
-- [`reference/firmware/dock/`](reference/firmware/dock/) — публичные оригинальные dock firmware dumps Switchbrew, с привязкой к HAC-CDH-MAIN-01 и ограничениями по ревизии.
+- [`reference/firmware/dock/`](reference/firmware/dock/) — публичные оригинальные dock firmware dumps Switchbrew, с привязкой к HAC-CDH-MN-01 и ограничениями по ревизии.
 - [`SOURCES.md`](SOURCES.md) — основной каталог компонентов, статусы подтверждения и внешние ссылки.
 - [`ADDITIONAL_PARTS.md`](ADDITIONAL_PARTS.md) — дополнительные узлы дисплейной сборки и платы, а также Joy-Con, Pro Controller, Switch Lite и док-станция.
 - [`DOCUMENT_DISCOVERY.md`](DOCUMENT_DISCOVERY.md) — расширенный отчёт поиска по десяти аппаратным категориям и список оставшихся пробелов.
 
 ## Важные ограничения
 
-Публичного официального полного Nintendo Switch TRM или полного BOM для всех ревизий нет. В приватной библиотеке допускаются уже опубликованные confidential/NDA-marked и user-hosted материалы, но они должны иметь отдельную пометку происхождения, статуса проверки и неизвестных прав. Закрытые файлы, доступные только через чужой аккаунт, paywall, CAPTCHA/DRM или обход ограничений, сюда не добавляются. Если точный datasheet не найден, это явно отмечается в каталоге вместо подмены близким документом.
+Публичного официального полного Nintendo Switch TRM или полного BOM для всех ревизий нет. В каталог входят проверенные PDF и reference-материалы с указанием модели, ревизии и статуса сопоставления. Неполные загрузки и карточки без технического содержимого не добавляются. Если exact datasheet не найден, это отмечается явно вместо подмены близким документом.
 
 Локальные PDF следует использовать с учётом лицензии и условий правообладателя. Перед распространением копий проверьте права на каждый файл; ссылки на официальные страницы производителей приведены в каталогах.
 

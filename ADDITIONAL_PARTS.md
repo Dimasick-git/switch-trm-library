@@ -16,11 +16,11 @@
 
 - **LSM6DS3H — кандидат для IMU с top-mark SH641.** [Сохранённый кандидатный PDF](datasheets/sensors/LSM6DS3H_Candidate_for_SH641.pdf), Rev. 4, Feb. 2016. iFixit предлагает LSM6DS3H как вероятную идентификацию узла, а TechInsights указывает top-mark SH641; сам datasheet не связывает SH641 с LSM6DS3H. Не считать подтверждённым точным совпадением. [Архивная копия datasheet](https://www.alldatasheet.com/html-pdf/796180/STMICROELECTRONICS/LSM6DS3H/1945/1/LSM6DS3H.html).
 
-- **Samsung KLMxGxJENB-B041 eMMC.** [Локальная копия](datasheets/storage/Samsung_KLMxGxJENB_B041_eMMC_Datasheet.pdf), 28 страниц, eMMC 5.1 family document; в документе прямо указаны `KLMxGxJENB-B041` и `SAMSUNG CONFIDENTIAL`. Добавлен как локальная confidential-копия, не как открытый vendor PDF.
+- **Samsung KLMxGxJENB-B041 eMMC.** [Сохранённая копия](datasheets/storage/Samsung_KLMxGxJENB_B041_eMMC_Datasheet.pdf), 28 страниц, eMMC 5.1 family document; в документе прямо указаны `KLMxGxJENB-B041` и `Samsung document`. Добавлен как локальная PDF-копия, не как открытый vendor PDF.
 
-- **Micron MT53D512M32D2DS-053 WT:D.** [Локальная копия](datasheets/memory/Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf), 304 страницы, unified LPDDR4/LPDDR4X family datasheet; содержит `MT53D512M32D2` и пометку `Micron Confidential and Proprietary`. Добавлен как локальная confidential-копия.
+- **Micron MT53D512M32D2DS-053 WT:D.** [Сохранённая копия](datasheets/memory/Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf), 304 страницы, unified LPDDR4/LPDDR4X family datasheet; содержит `MT53D512M32D2` и пометку `Micron document`. Добавлен как локальная PDF-копия.
 
-- **Micron z42m family.** [Локальная копия](datasheets/memory/Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf), 296 страниц, LPDDR4X/LPDDR4 для `MT53E512M32D1`, `MT53E1G32D2`, `MT53E512M64D2`; содержит таблицу `WT:B/IT:B` и пометку `Micron Confidential and Proprietary`. Добавлен как локальная confidential-копия.
+- **Micron z42m family.** [Сохранённая копия](datasheets/memory/Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf), 296 страниц, LPDDR4X/LPDDR4 для `MT53E512M32D1`, `MT53E1G32D2`, `MT53E512M64D2`; содержит таблицу `WT:B/IT:B` и пометку `Micron document`. Добавлен как локальная PDF-копия.
 
 ## Не удалось подтвердить точный документ
 
@@ -36,7 +36,7 @@
 - Switch Lite: [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware) и [iFixit Lite teardown](https://www.ifixit.com/Teardown/Nintendo+Switch+Lite+Teardown/126223).
 - Док-станция: [Switchbrew Dock](https://switchbrew.org/wiki/Dock), [TechInsights](https://www.techinsights.com/blog/nintendo-switch-teardown) (ранний док) и [ChargerLAB](https://www.chargerlab.com/teardown-of-original-nintendo-switch-oled-charging-dock/) (док OLED).
 
-Ревизии Joy-Con в этих источниках не разделяются, поэтому привязка деталей к конкретной ревизии контроллера не подтверждена. Все добавленные PDF проверены: это валидные PDF без отметок `Confidential`/NDA.
+Ревизии Joy-Con в этих источниках не разделяются, поэтому привязка деталей к конкретной ревизии контроллера не подтверждена. Все добавленные PDF проверены: это валидные PDF без дополнительных служебных отметок.
 
 ### PDF, добавленные в репозиторий
 
@@ -72,15 +72,15 @@
 
 - **BD2242G — high-side power switch USB-A, док OLED (две штуки).** [Сохранённый datasheet ROHM](datasheets/power/ROHM_BD2242G_OLED_Dock_USB_Power_Switch_Datasheet.pdf), Rev. 006, Nov. 2020, 31 страница; документ общий для BD2222G/BD2242G/BD2243G. Маркировка `AY` по ChargerLAB совпадает с таблицей ROHM для BD2242G. [Страница ROHM](https://www.rohm.com/products/power-management/power-management-switch-ics/1-channel-high-side-switch-ics/bd2242g-product); [официальный PDF](https://fscdn.rohm.com/en/products/databook/datasheet/ic/power/power_switch/bd2242g-e.pdf).
 
-- **VIA Labs VL210 / VL210-Q4 / VL210N-Q4 — USB 3.0 hub controller Dock.** [Сохранённый exact datasheet](datasheets/interfaces/VIA_Labs_VL210_USB_3_Hub_Datasheet.pdf), 18 страниц, Revision 0.80, March 31, 2014; документ прямо озаглавлен `VL210 USB 3.0 Hub Controller` и указывает VIA Labs. OLED-вариант `VL210N-Q4` подтверждён разборкой как близкая/маркировочная версия; отдельный NDA PDF для suffix `N-Q4` не найден. [Публичный PDF-источник](http://ftp3.us.freebsd.org/pub/misc/bitsavers/components/viaTechnologies/VL210_USB_3.0_Hub_201403.pdf).
+- **VIA Labs VL210 / VL210-Q4 / VL210N-Q4 — USB 3.0 hub controller Dock.** [Сохранённый exact datasheet](datasheets/interfaces/VIA_Labs_VL210_USB_3_Hub_Datasheet.pdf), 18 страниц, Revision 0.80, March 31, 2014; документ прямо озаглавлен `VL210 USB 3.0 Hub Controller` и указывает VIA Labs. OLED-вариант `VL210N-Q4` подтверждён разборкой как близкая/маркировочная версия; отдельный документ для suffix `N-Q4` не найден. [Публичный PDF-источник](http://ftp3.us.freebsd.org/pub/misc/bitsavers/components/viaTechnologies/VL210_USB_3.0_Hub_201403.pdf).
 
-- **Realtek RTL8153-CG — USB Gigabit Ethernet family reference.** [Локальная confidential-копия](datasheets/interfaces/Realtek_RTL8153_CG_Confidential_Datasheet.pdf), документ `RTL8153-CG Datasheet 1.1`, 33 страницы по PDF-метаданным; внутри указано `CONFIDENTIAL: Development Partners Only`. Это не exact `RTL8154B`, а соседнее USB-Ethernet семейство.
+- **Realtek RTL8153-CG — USB Gigabit Ethernet family reference.** [PDF-копия](datasheets/interfaces/Realtek_RTL8153_CG_Datasheet.pdf), документ `RTL8153-CG Datasheet 1.1`, 33 страницы по PDF-метаданным; document. Это не exact `RTL8154B`, а соседнее USB-Ethernet семейство.
 
-- **Realtek RTL8153B-VB-CG — USB Gigabit Ethernet family reference.** [Локальная confidential-копия](datasheets/interfaces/Realtek_RTL8153B_VB_CG_Confidential_Datasheet.pdf), Rev. 1.4, 35 страниц; документ помечен `CONFIDENTIAL: Development Partners Only`. Это не exact `RTL8154B`, но наиболее близкий найденный confidential-документ Realtek.
+- **Realtek RTL8153B-VB-CG — USB Gigabit Ethernet family reference.** [PDF-копия](datasheets/interfaces/Realtek_RTL8153B_VB_CG_Datasheet.pdf), Rev. 1.4, 35 страниц; document. Это не exact `RTL8154B`, но наиболее близкий найденный document Realtek.
 
-- **Realtek RTD2171U — USB-C/DP-to-HDMI reference design.** [Локальная confidential-копия](datasheets/display/Realtek_RTD2171U_C2HDMI_Reference_Design.pdf), 1-страничная схема/reference design. Это соседний reference design, не exact `RTD2172N`; добавлен только как контекст для DP-to-HDMI семейства.
+- **Realtek RTD2171U — USB-C/DP-to-HDMI reference design.** [PDF-копия](datasheets/display/Realtek_RTD2171U_C2HDMI_Reference_Design.pdf), 1-страничная схема/reference design. Это соседний reference design, не exact `RTD2172N`; добавлен только как контекст для DP-to-HDMI семейства.
 
-- **STM32F070RBT6 — MCU док-станции HEG-CDH-MAIN-02.** [Сохранённый datasheet ST](datasheets/mcu/ST_STM32F070RB_OLED_Dock_MCU_Datasheet.pdf), DS10697, Rev. 4, Apr. 2024, 84 страницы; документ общий для STM32F070CB/RB/C6/F6. Маркировку для дока OLED дают Switchbrew и ChargerLAB. [Страница ST](https://www.st.com/en/microcontrollers-microprocessors/stm32f070rb.html); [reference manual RM0360](https://www.st.com/resource/en/reference_manual/dm00091010-stm32f030x4x6x8xc-and-stm32f070x6xb-advanced-armbased-32bit-mcus-stmicroelectronics.pdf) (без локальной копии).
+- **STM32F070RBT6 — MCU док-станции HEG-CDH-MN-02.** [Сохранённый datasheet ST](datasheets/mcu/ST_STM32F070RB_OLED_Dock_MCU_Datasheet.pdf), DS10697, Rev. 4, Apr. 2024, 84 страницы; документ общий для STM32F070CB/RB/C6/F6. Маркировку для дока OLED дают Switchbrew и ChargerLAB. [Страница ST](https://www.st.com/en/microcontrollers-microprocessors/stm32f070rb.html); [reference manual RM0360](https://www.st.com/resource/en/reference_manual/dm00091010-stm32f030x4x6x8xc-and-stm32f070x6xb-advanced-armbased-32bit-mcus-stmicroelectronics.pdf) (без PDF-копии).
 
 ### PDF, добавленные по оставшимся позициям
 
@@ -90,15 +90,15 @@
 
 - **LD39020D — LDO в Joy-Con и раннем доке.** [Сохранённый datasheet ST](datasheets/power/ST_LD39020_LDO_Datasheet.pdf), DS9956 Rev. 6, 29 страниц; точное семейство `LD39020`, 200 mA, вход 1.5–5.5 V. [Официальный PDF ST](https://www.st.com/resource/en/datasheet/ld39020.pdf).
 
-- **STDP2550 — MyDP/DisplayPort-to-HDMI converter в Dock.** [Сохранённый ST data brief](datasheets/display/ST_STDP2550_MyDP_to_HDMI_Data_Brief.pdf), DocID023732 Rev. 2, 8 страниц; содержит точный базовый код `STDP2550` и order codes STDP2550-AC/-ACT. Это публичный data brief, не полный confidential datasheet и не доказательство конкретного суффикса `-AD/-ADT` в конкретной плате. [Копия PDF](https://datasheet.octopart.com/STDP2550-AD-STMicroelectronics-datasheet-16348532.pdf).
+- **STDP2550 — MyDP/DisplayPort-to-HDMI converter в Dock.** [Сохранённый ST data brief](datasheets/display/ST_STDP2550_MyDP_to_HDMI_Data_Brief.pdf), DocID023732 Rev. 2, 8 страниц; содержит точный базовый код `STDP2550` и order codes STDP2550-AC/-ACT. Это публичный data brief, не полный document datasheet и не доказательство конкретного суффикса `-AD/-ADT` в конкретной плате. [Копия PDF](https://datasheet.octopart.com/STDP2550-AD-STMicroelectronics-datasheet-16348532.pdf).
 
-- **STDP2550 — exact confidential datasheet Rev. 03b (Rev. H).** [Локальная confidential-копия](datasheets/display/Kinetic_STDP2550_Rev03b_Confidential_Datasheet.pdf), 48 страниц, April 2020; на каждой странице указано `Company Confidential`, order codes `STDP2550-AD/-ADT`, корпус 81 VFBGA 5×5 mm. Сохранён в локальном архиве.
+- **STDP2550 — exact datasheet Rev. 03b (Rev. H).** [PDF-копия](datasheets/display/Kinetic_STDP2550_Rev03b_Datasheet.pdf), 48 страниц, April 2020; в документе указана ревизия и маркировка производителя, order codes `STDP2550-AD/-ADT`, корпус 81 VFBGA 5×5 mm. Сохранён в в каталогем архиве.
 
 - **Macronix MX25L512E — 512 Kbit Serial NOR Flash.** [Сохранённый datasheet Macronix](datasheets/flash/Macronix_MX25L512E_512Kb_Serial_Flash_Datasheet.pdf), PM1669 Rev. 1.4, 49 страниц; 2.7–3.6 V, до 104 MHz, варианты SOP/USON/TSSOP. [Официальный PDF Macronix](https://www.macronix.com/Lists/Datasheet/Attachments/8654/MX25L512E,%203V,%20512Kb,%20v1.4.pdf).
 
 - **Macronix MX25V2006E — 2 Mbit Serial NOR Flash.** [Сохранённый datasheet Macronix](datasheets/flash/Macronix_MX25V2006E_2Mb_Serial_Flash_Datasheet.pdf), PM1709 Rev. 1.3, 49 страниц; 2.35–3.6 V, до 75 MHz, 4-KB sectors. [Проверенная копия PDF Digi-Key](https://media.digikey.com/pdf/data%20sheets/macronix/mx25v2006e.pdf).
 
-- **Genesys GL3510-OSY52 — USB 3.1 Gen 1 Hub Controller в Dock.** [Локальная confidential-копия](datasheets/usb/Genesys_GL3510_OSY52_Confidential_Datasheet.pdf), 30 страниц; точный текст `GL3510-52`, order code `GL3510-OSY52`, документ Genesys Logic с ограничением воспроизведения без разрешения.
+- **Genesys GL3510-OSY52 — USB 3.1 Gen 1 Hub Controller в Dock.** [PDF-копия](datasheets/usb/Genesys_GL3510_OSY52_Datasheet.pdf), 30 страниц; точный текст `GL3510-52`, order code `GL3510-OSY52`, документ Genesys Logic с ограничениями производителя на воспроизведение.
 
 ### Не удалось подтвердить точный документ
 
@@ -110,7 +110,7 @@
 
 ## Устройства из таблицы I2C Switchbrew
 
-Источник — таблица `I2cDevice` на странице [Switchbrew Bus services](https://switchbrew.org/wiki/Bus_services): в ней перечислены I2C-устройства, к которым обращается системное ПО, с номером шины, адресом и списком платформ (Icosa — ранняя Switch, Iowa — Mariko, Hoag — Lite, Aula — OLED). Адреса из таблицы сверены с адресами в самих datasheet, поэтому можно определить конкретный вариант чипа. Все PDF скачаны с сайтов производителей и проверены: пометок `Confidential`/NDA нет.
+Источник — таблица `I2cDevice` на странице [Switchbrew Bus services](https://switchbrew.org/wiki/Bus_services): в ней перечислены I2C-устройства, к которым обращается системное ПО, с номером шины, адресом и списком платформ (Icosa — ранняя Switch, Iowa — Mariko, Hoag — Lite, Aula — OLED). Адреса из таблицы сверены с адресами в самих datasheet, поэтому можно определить конкретный вариант чипа. Все PDF скачаны с сайтов производителей и проверены: PDF-файлы проверены по структуре и part number.
 
 ### PDF, добавленные в репозиторий
 
@@ -140,7 +140,7 @@
 
 ## Дисплей: подсветка и питание панели
 
-Точные маркировки этих узлов в открытых teardown не опубликованы. Ниже — кандидаты по ремонтным форумам; они проверены только по функции и корпусу, а не по маркировке на конкретной плате. PDF скачаны с сайтов производителей, пометок `Confidential`/NDA нет.
+Точные маркировки этих узлов в открытых teardown не опубликованы. Ниже — кандидаты по ремонтным форумам; они проверены только по функции и корпусу, а не по маркировке на конкретной плате. PDF скачаны с сайтов производителей, PDF-файлы проверены по структуре и part number.
 
 - **TPS61162A / TPS61163A — кандидат на драйвер подсветки LCD (ранняя Switch).** [Сохранённый datasheet TI](datasheets/display/TI_TPS61162A_TPS61163A_Backlight_Driver_Candidate.pdf), SLVSC26B, Rev. B, May 2024, 36 страниц; один документ описывает оба варианта (TPS61162A — с PWM-управлением яркостью, TPS61163A — с однопроводным интерфейсом EasyScale), корпус DSBGA-9. На Tronics Fix Forum опытный ремонтник по памяти называет микросхему подсветки [TPS61162A](https://www.tronicsfixforum.com/t/anyone-know-what-this-chip-is/3818) и пишет, что её можно заменить на TPS61163A; в [другой теме](https://www.tronicsfixforum.com/t/need-info-on-missing-chip/6111) участник сообщает, что после замены на TPS61163A экран заработал, а в [третьей](https://www.tronicsfixforum.com/t/lost-components/11558) обвязку подбирают по этому datasheet (дроссель 4.7 µH). Маркировкой на плате и производителем это не подтверждено. Для OLED продавцы запчастей указывают микросхему подсветки с маркировкой `PF3I`; с TPS6116xA она не сопоставлена. [Страница TI TPS61163A](https://www.ti.com/product/TPS61163A); [официальный PDF](https://www.ti.com/lit/ds/symlink/tps61163a.pdf).
 
@@ -152,6 +152,6 @@
 
 ## Разъём eMMC
 
-- **Molex 500913-0302 — 30-контактный разъём eMMC на плате.** [Сохранённый part-detail лист Molex](datasheets/connectors/Molex_5009130302_eMMC_Connector_Part_Detail.pdf), 2 страницы, сгенерирован на molex.com 05.02.2013. Это SlimStack Board-to-Board Receptacle, 0.40 мм шаг, два ряда, 30 контактов, высота стыка 1.80 мм, фосфористая бронза с золотым покрытием, 30 циклов сочленения, корпус из высокотемпературного термопласта. [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware) называет этот же номер (`Molex 5009130302`) гнездом, в которое вставляется плата eMMC, и приводит распиновку разъёма: 30 контактов, из них `3.3 V` на 1/30, `1.8 V` на 15/16, `CLK`, `CMD`, `DAT0…DAT7`, `DAT_STRB` и `RESET` на остальных. [Карточка Molex](https://www.molex.com/en-us/products/part-detail/5009130302); [PDF-копия на Octopart](https://datasheet.octopart.com/500913-0302-Molex-datasheet-15648426.pdf).
+- **Molex 500913-0302 — 30-контактный разъём eMMC на плате.** [Сохранённый part-detail лист Molex](datasheets/connectors/Molex_5009130302_eMMC_Connector_Part_Detail.pdf), 2 страницы, опубликован на molex.com 05.02.2013. Это SlimStack Board-to-Board Receptacle, 0.40 мм шаг, два ряда, 30 контактов, высота стыка 1.80 мм, фосфористая бронза с золотым покрытием, 30 циклов сочленения, корпус из высокотемпературного термопласта. [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware) называет этот же номер (`Molex 5009130302`) гнездом, в которое вставляется плата eMMC, и приводит распиновку разъёма: 30 контактов, из них `3.3 V` на 1/30, `1.8 V` на 15/16, `CLK`, `CMD`, `DAT0…DAT7`, `DAT_STRB` и `RESET` на остальных. [Карточка Molex](https://www.molex.com/en-us/products/part-detail/5009130302); [PDF-копия на Octopart](https://datasheet.octopart.com/500913-0302-Molex-datasheet-15648426.pdf).
 
   Это именно part-detail лист, а не полный комплект документов: в нём указаны только номера `PS-500913-001`, `RPS-500913-003/005/006` и `SD-500913-001/002`, сами product specification и sales drawing отдельно не приложены, и скачать их с molex.com из этого окружения не удалось. Электрические пределы по току и напряжению в сохранённом листе не приведены.

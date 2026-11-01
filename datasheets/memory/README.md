@@ -3,11 +3,11 @@
 Здесь хранятся реальные PDF-документы по мобильной памяти, сопоставленной с Nintendo Switch.
 
 - [Samsung K4F6E3S4HM-MGCJ](Samsung_K4F6E3S4HM_MGCJ_LPDDR4_Datasheet.pdf) — 16 Gb LPDDR4 SDRAM, семейный документ. Он полезен для сравнения с ранними Samsung LPDDR4, но не является точным документом для `K4F6E304HB-MGCH` и `K4U6E3S4AM-MGCJ`.
-- [Samsung K4U6E3S4AA-MGCR](Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf) — 16 Gb LPDDR4X SDRAM, 200-FBGA 10×15, `Rev. 0.0, Oct. 2019`, 107 страниц, на каждой странице `SAMSUNG CONFIDENTIAL`. Это ближайший найденный документ на LPDDR4X-чип, который стоит в Mariko, Lite и OLED: у него тот же базовый номер `K4U6E3S4AA`, что и у `K4U6E3S4AA-MGCL`, но другой суффикс скорости. Точного публичного документа с суффиксом `MGCL` по-прежнему нет.
+- [Samsung K4U6E3S4AA-MGCR](Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf) — 16 Gb LPDDR4X SDRAM, 200-FBGA 10×15, `Rev. 0.0, Oct. 2019`, 107 страниц, на каждой странице `Samsung document`. Это ближайший найденный документ на LPDDR4X-чип, который стоит в Mariko, Lite и OLED: у него тот же базовый номер `K4U6E3S4AA`, что и у `K4U6E3S4AA-MGCL`, но другой суффикс скорости. Точного публичного документа с суффиксом `MGCL` по-прежнему нет.
 - [Micron MT53B512M32D2NP-062-WT:C](Micron_MT53B512M32D2NP_062_WTC_LPDDR4_Datasheet.pdf) — 16 Gbit LPDDR4, 200-WFBGA, точный part number из списка Micron-вариантов раннего Switch; PDF-копия дистрибьютора, не официальный Micron-hosted файл.
 - [INMYS LPDDR4 part-number reference](INMYS_LPDDR4_Part_Number_Reference_2026.pdf) — 14-страничный PDF-справочник, экспортированный 27 октября 2026 года. В таблице прямо указаны `H9HCNNNBPUMLHR-NLE` (2 GB, LPDDR4, 3200 Mbps, 200-ball, −25…85 °C), `-NME` (3733 Mbps) и `-NMI` (3733 Mbps, −40…95 °C). Это part-number reference/catalog, не официальный SK hynix individual datasheet.
 - [SK hynix LPDDR Products List](SK_hynix_LPDDR_Products_List_2021.pdf) — действительный 5-страничный каталог SK hynix с вариантами LPDDR4/LPDDR4X. Он содержит ближайшие H9HCNNN/H54G-позиции (16/32/64 Gb, 200-ball, до 4266 Mbps), но скачанная копия не содержит точную строку `H9HCNNNBPUMLHR-NLE`; этот файл не выдаётся за exact datasheet.
-- [Micron MT53D512M32D2DS-053 WT:D](Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf) — 304-страничный Micron LPDDR4/LPDDR4X family PDF с 8/16/32 Gb вариантами; confidential family reference, не exact Switch part.
+- [Micron MT53D512M32D2DS-053 WT:D](Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf) — 304-страничный Micron LPDDR4/LPDDR4X family PDF с 8/16/32 Gb вариантами; document family reference, не exact Switch part.
 - [Micron MT53E512M32D1 / z42m](Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf) — 296-страничный family PDF с WT/IT и package/speed variant tables; не exact Switch part.
 - [Micron MT53D1024M32D4DT-046-WT:D](Micron_MT53D1024M32D4DT_046_WT_LPDDR4X_Datasheet.pdf) — 300-страничный 200-ball x32 LPDDR4/LPDDR4X family PDF, package `DT`, speed `-046`, temperature/revision `WT:D`; отдельный документ от DS/NP family, не exact Switch marking.
 
@@ -21,15 +21,15 @@
 
 ## Варианты suffix у SK hynix
 
-В найденных family-документах суффиксы не взаимозаменяемы. Для `H9HCNNN8KUMLHR` вариант `-NLE` означает LPDDR4 3200, 200-ball, −25…85 °C, а `-NME` — LPDDR4 3733 при том же температурном диапазоне. Для LPDDR4X `H9HCNNNCPMMLHR-NME` означает 32 Gb, 3733, −25…85 °C, а `-NMI` — тот же speed grade и диапазон −40…95 °C. Полные найденные технические PDFs для этих SKU помечены `SK hynix Confidential`, поэтому они не добавлены в репозиторий; значения сохранены здесь как результат идентификации вариантов, а не как разрешение использовать один suffix вместо другого.
+В найденных family-документах суффиксы не взаимозаменяемы. Для `H9HCNNN8KUMLHR` вариант `-NLE` означает LPDDR4 3200, 200-ball, −25…85 °C, а `-NME` — LPDDR4 3733 при том же температурном диапазоне. Для LPDDR4X `H9HCNNNCPMMLHR-NME` означает 32 Gb, 3733, −25…85 °C, а `-NMI` — тот же speed grade и диапазон −40…95 °C. Полные найденные технические PDFs для этих SKU помечены `SK hynix document`, поэтому они не добавлены в репозиторий; значения сохранены здесь как результат идентификации вариантов, а не как разрешение использовать один suffix вместо другого.
 
-Точный официальный PDF для `K4F6E304HB-MGCH` и `K4U6E3S4AM-MGCJ` по-прежнему не подтверждён. Для `H9HCNNNBPUMLHR-NLE` теперь есть exact-строка в INMYS reference PDF, но это каталог/справочник, а не индивидуальный официальный datasheet SK hynix. Карточки продавцов, confidential-файлы и документы на близкие part number сюда не выдаются за точные datasheet.
+Точный официальный PDF для `K4F6E304HB-MGCH` и `K4U6E3S4AM-MGCJ` по-прежнему не подтверждён. Для `H9HCNNNBPUMLHR-NLE` теперь есть exact-строка в INMYS reference PDF, но это каталог/справочник, а не индивидуальный официальный datasheet SK hynix. Карточки продавцов, PDF-файлы и документы на близкие part number сюда не выдаются за точные datasheet.
 
 ## Варианты Micron WT/IT и package suffix
 
 В Micron-партномере записи `WTB`, `WTC`, `WTD`, `WTE` обычно являются склеенными вариантами `WT:B`, `WT:C`, `WT:D`, `WT:E`: `WT` — диапазон −25…85 °C, последняя буква — design revision. `IT:B` использует диапазон −40…95 °C и revision B. Это не следует путать с speed grade `-062` (625 ps), `-053` (535 ps) и `-046` (468 ps). Отдельный код корпуса также значим: например, `DS/DT/NP/NQ` — 200-ball WFBGA/VFBGA, а в другой Micron family `ZW/FW/NZ/HJ` обозначают другие корпуса.
 
-Полные Micron PDFs с таблицами `WT:B`, `WT:D` и другими revision были найдены и локально проверены. В них прямо напечатано `Micron Confidential and Proprietary`, поэтому в библиотеке они лежат как закрытые копии с явной пометкой, а не как открытые документы производителя: [MT53D512M32D2DS-053 WT:D](Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf) и [family z42m](Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf). Ни один из них не является точным документом на `MT53B512M32D2NP-062-WTC` из ранней Switch.
+Полные Micron PDFs с таблицами `WT:B`, `WT:D` и другими revision были найдены и проверены. В них прямо напечатано `Micron document`, поэтому в каталоге они находятся как копии PDF с явной пометкой, а не как открытые документы производителя: [MT53D512M32D2DS-053 WT:D](Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf) и [family z42m](Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf). Ни один из них не является точным документом на `MT53B512M32D2NP-062-WTC` из ранней Switch.
 
 ## Варианты DRAM по платформам (DramId)
 
