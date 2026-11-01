@@ -15,7 +15,7 @@
 
 ## Проверка дубликатов
 
-- `Samsung_KLMBG2JENB_B041_eMMC_Datasheet.pdf` и `Samsung_KLMxGxJENB_B041_eMMC_Datasheet.pdf` имеют одинаковый SHA-256 `7f70c6a5324b88786a00763ecd19c270c8cd853d6f2225a7d2ddbe802b74804d`; второй файл не является новым datasheet.
+- Удалён байт-в-байт дубликат `Samsung_KLMBG2JENB_B041_eMMC_Datasheet.pdf`; в каталоге оставлен canonical `Samsung_KLMxGxJENB_B041_eMMC_Datasheet.pdf`. SHA-256 сохранённого PDF: `7f70c6a5324b88786a00763ecd19c270c8cd853d6f2225a7d2ddbe802b74804d`.
 - Новые LPDDR-файлы имеют разные SHA-256 и разные содержательные документы.
 - Ветка содержит отдельные документы для `K4U6E3S4AA-MGCR`, `MT53D...`, `MT53E...` и SK hynix catalog; они не заменяют exact-документы для `MGCL`, `H9HCNNNBPUMLHR-NLE` или `K4F6E304HB-MGCH`.
 

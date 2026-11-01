@@ -22,16 +22,16 @@ Repair Wiki перечисляет эти две TDK-позиции как large
 
 ## Компоненты, для которых exact datasheet всё ещё не найден
 
-- `M92T36/BM92T36` — USB-C Power Delivery/power-management controller ранних плат и ряда ремонтных идентификаций. `BM92T10MWV-Z` для Lite и `BM92T30MWV` уже представлены как отдельные документы, но они не заменяют exact `M92T36`.
-- `BM92T17` и `BM92T55` — USB-PDC-H и USB-PDC-A в оригинальном и обновлённом доке. Switchbrew подтверждает роли и I²C-адреса, но публичного exact PDF на эти маркировки не найдено.
+- `M92T36/BM92T36` — USB-C Power Delivery/power-management controller ранних плат и ряда ремонтных идентификаций. Exact datasheet не найден; добавлен официальный общий [BM92Txx family outline](datasheets/interfaces/ROHM_BM92Txx_USB-PD_Controller_Family_Outline.pdf), который не заменяет exact `M92T36`. `BM92T10MWV-Z` для Lite и `BM92T30MWV` остаются отдельными документами.
+- `BM92T17` и `BM92T55` — USB-PDC-H и USB-PDC-A в оригинальном и обновлённом доке. Exact PDF не найден; общий BM92Txx outline добавлен для `BM92T17`, а related `BM92T50MWV` datasheet — для `BM92T55`. Ни один из них не выдан за exact part.
 - `BD92B17` — USB-C controller OLED dock. Switchbrew и ChargerLAB подтверждают маркировку и роль, но exact vendor datasheet не найден.
 - `MAX77620AEWJ/HEWJ` и `MAX77621AEWI` — primary/sub-PMIC ранней и обновлённых платформ. Hardware inventory подтверждает part numbers, но свободный публичный exact datasheet не найден.
-- `ENxx` — 3.3 V regulator над audio IC на ранней плате. Диагностический материал подтверждает функцию и связь с `VSYS`/`BQ24193`, но точная маркировка и производитель не установлены.
-- `P13USB/PI3USB30532` — USB-C audio/video switch рядом с charging path. Идентификация есть, но отдельный exact Switch-specific datasheet не найден; это не PMIC.
+- `ENxx` — 3.3 V regulator над audio IC на ранней плате. Официальный Nisshinbo [RP602Z marking document](datasheets/power/Nisshinbo_RP602Z_Part_Marking.pdf) связывает `RP602Z330C` с top-mark `EN`; основной RP602x electrical datasheet уже был в каталоге. Это закрывает part-marking mapping, но не превращает ENxx в отдельную exact model.
+- `P13USB/PI3USB30532` — USB-C audio/video switch рядом с charging path. Exact PI3USB30532 datasheet уже есть в каталоге; это не PMIC и не Switch-specific Nintendo document.
 
 ## Уже покрытые силовые и зарядные узлы
 
-В каталоге уже есть документы для `BQ24193`, `MAX17050`, `MAX77812`, `MAX8969`, `RP602Z330C`, `BQ24072`, `ERBRD2R00X/P15123CT`, `TCR2EE48`, `LD39020`, `UT6J3TCR`, `TPS62150`, `TLV62130A`, `TLV62568P`, `BD2242G`, `BM92T10MWV` и `BM92T30MWV`. Для `MAX77620`, `MAX77621`, `M92T36`, `BM92T17`, `BM92T55`, `BD92B17` и `ENxx` в каталоге сохранены идентификация и статус отсутствующего exact документа, но близкие family PDF не выдаются за точные.
+В каталоге уже есть документы для `BQ24193`, `MAX17050`, `MAX77812`, `MAX8969`, `RP602Z330C` и его официального part-marking reference `EN`, `BQ24072`, `ERBRD2R00X/P15123CT`, `TCR2EE48`, `LD39020`, `UT6J3TCR`, `TPS62150`, `TLV62130A`, `TLV62568P`, `BD2242G`, `BM92T10MWV` и `BM92T30MWV`. Для `MAX77620`, `MAX77621`, `M92T36`, `BM92T17`, `BM92T55`, `BD92B17` и `ENxx` в каталоге сохранены идентификация и статус отсутствующего exact документа, но близкие family PDF не выдаются за точные.
 
 ## Вывод
 
