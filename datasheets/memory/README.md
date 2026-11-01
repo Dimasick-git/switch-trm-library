@@ -5,6 +5,7 @@
 - [Samsung K4F6E3S4HM-MGCJ](Samsung_K4F6E3S4HM_MGCJ_LPDDR4_Datasheet.pdf) — 16 Gb LPDDR4 SDRAM, семейный документ. Он полезен для сравнения с ранними Samsung LPDDR4, но не является точным документом для `K4F6E304HB-MGCH` и `K4U6E3S4AM-MGCJ`.
 - [Samsung K4U6E3S4AA-MGCR](Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf) — 16 Gb LPDDR4X SDRAM, 200-FBGA 10×15, `Rev. 0.0, Oct. 2019`, 107 страниц, на каждой странице `SAMSUNG CONFIDENTIAL`. Это ближайший найденный документ на LPDDR4X-чип, который стоит в Mariko, Lite и OLED: у него тот же базовый номер `K4U6E3S4AA`, что и у `K4U6E3S4AA-MGCL`, но другой суффикс скорости. Точного публичного документа с суффиксом `MGCL` по-прежнему нет.
 - [Micron MT53B512M32D2NP-062-WT:C](Micron_MT53B512M32D2NP_062_WTC_LPDDR4_Datasheet.pdf) — 16 Gbit LPDDR4, 200-WFBGA, точный part number из списка Micron-вариантов раннего Switch; PDF-копия дистрибьютора, не официальный Micron-hosted файл.
+- [INMYS LPDDR4 part-number reference](INMYS_LPDDR4_Part_Number_Reference_2026.pdf) — 14-страничный PDF-справочник, экспортированный 27 октября 2026 года. В таблице прямо указаны `H9HCNNNBPUMLHR-NLE` (2 GB, LPDDR4, 3200 Mbps, 200-ball, −25…85 °C), `-NME` (3733 Mbps) и `-NMI` (3733 Mbps, −40…95 °C). Это part-number reference/catalog, не официальный SK hynix individual datasheet.
 - [SK hynix LPDDR Products List](SK_hynix_LPDDR_Products_List_2021.pdf) — действительный 5-страничный каталог SK hynix с вариантами LPDDR4/LPDDR4X. Он содержит ближайшие H9HCNNN/H54G-позиции (16/32/64 Gb, 200-ball, до 4266 Mbps), но скачанная копия не содержит точную строку `H9HCNNNBPUMLHR-NLE`; этот файл не выдаётся за exact datasheet.
 - [Micron MT53D512M32D2DS-053 WT:D](Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf) — 304-страничный Micron LPDDR4/LPDDR4X family PDF с 8/16/32 Gb вариантами; confidential family reference, не exact Switch part.
 - [Micron MT53E512M32D1 / z42m](Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf) — 296-страничный family PDF с WT/IT и package/speed variant tables; не exact Switch part.
@@ -21,7 +22,7 @@
 
 В найденных family-документах суффиксы не взаимозаменяемы. Для `H9HCNNN8KUMLHR` вариант `-NLE` означает LPDDR4 3200, 200-ball, −25…85 °C, а `-NME` — LPDDR4 3733 при том же температурном диапазоне. Для LPDDR4X `H9HCNNNCPMMLHR-NME` означает 32 Gb, 3733, −25…85 °C, а `-NMI` — тот же speed grade и диапазон −40…95 °C. Полные найденные технические PDFs для этих SKU помечены `SK hynix Confidential`, поэтому они не добавлены в репозиторий; значения сохранены здесь как результат идентификации вариантов, а не как разрешение использовать один suffix вместо другого.
 
-Точные открытые PDF для `K4F6E304HB-MGCH`, `K4U6E3S4AM-MGCJ` и `H9HCNNNBPUMLHR-NLE` не удалось подтвердить. Для SK hynix найден только product-list PDF через рабочее зеркало; поиск exact-строки в скачанном файле отрицательный. Карточки продавцов, confidential-файлы и документы на близкие part number сюда не выдаются за точные datasheet.
+Точный официальный PDF для `K4F6E304HB-MGCH` и `K4U6E3S4AM-MGCJ` по-прежнему не подтверждён. Для `H9HCNNNBPUMLHR-NLE` теперь есть exact-строка в INMYS reference PDF, но это каталог/справочник, а не индивидуальный официальный datasheet SK hynix. Карточки продавцов, confidential-файлы и документы на близкие part number сюда не выдаются за точные datasheet.
 
 ## Варианты Micron WT/IT и package suffix
 
