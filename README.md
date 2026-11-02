@@ -47,6 +47,7 @@
 - [`ADDITIONAL_PARTS.md`](ADDITIONAL_PARTS.md) — дополнительные узлы дисплейной сборки и платы, а также Joy-Con, Pro Controller, Switch Lite и док-станция.
 - [`DOCUMENT_DISCOVERY.md`](DOCUMENT_DISCOVERY.md) — расширенный отчёт поиска по десяти аппаратным категориям и список оставшихся пробелов.
 - [`POWER_CHARGING_DISCOVERY.md`](POWER_CHARGING_DISCOVERY.md) — отдельная проверка цепей питания, зарядки, USB-C protection и dock power controllers.
+- [`AMOLED_DRIVER_SEARCH.md`](AMOLED_DRIVER_SEARCH.md) — exact-поиск `E2 5A 5A 5A 5A 5A 5A` и отдельный разбор близких AMOLED/MIPI DSI drivers.
 
 ## Важные ограничения
 

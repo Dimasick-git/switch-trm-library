@@ -5,6 +5,7 @@
 Каталог охватывает основные узлы и маркировки, опубликованные в аппаратном справочнике Switch. Он не является полным BOM: пассивные элементы, все разъёмы, Joy-Con, док-станции и часть вспомогательных сенсоров требуют отдельной идентификации. Для ревизий HAC-001, Mariko, Lite и OLED состав компонентов различается, поэтому каждый документ привязан к конкретному part number или помечен как семейный/кандидатный. Сверка выполнена по [Switchbrew Hardware](https://switchbrew.org/wiki/Hardware), а общие характеристики моделей — по [Nintendo technical specifications](https://www.nintendo.com/us/gaming-systems/switch/tech-specs/).
 
 ## Недавно добавленные PDF
+- [SH8601A AMOLED MIPI DSI driver](datasheets/display/SH8601A_AMOLED_MIPI_DSI_Driver_Preliminary_Datasheet.pdf) — открытый 157-страничный preliminary user-command datasheet для сравнительного анализа DSI/DCS и AMOLED init; не выдаётся за документацию `AMS699VC01`. [Source PDF](https://dl.espressif.com/AE/esp-iot-solution/SH8601A0_DataSheet_Preliminary_V0.0_UCS__191107_1_.pdf).
 
 - [TI TPD2E1B06 USB ESD protection](datasheets/protection/TI_TPD2E1B06_USB_ESD_Protection_Datasheet.pdf) — официальный 18-страничный Rev. D, exact model `TPD2E1B06DRLR` в SOT-5X3/DRL; добавлен как USB 2.0/сигнальная protection part из Switch parts list. [TI product page](https://www.ti.com/product/TPD2E1B06).
 
