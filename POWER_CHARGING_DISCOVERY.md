@@ -29,6 +29,7 @@ Repair Wiki включает `TPD2E1B06DRLR` в Switch parts list. Это реа
 - `BM92T17` и `BM92T55` — USB-PD контроллеры original и обновлённого дока. Exact PDF отсутствует.
 - `BD92B17` — USB-C controller OLED Dock. Маркировка подтверждена только repair/evidence sources.
 - `MAX77620AEWJ/HEWJ` и `MAX77621AEWI` — primary/sub-PMIC. Hardware inventory подтверждает маркировки, но публичный exact datasheet не найден.
+- GBAtemp search evidence подтверждает board-level роли и voltage rails для [`MAX77620`](https://gbatemp.net/search/1/?q=MAX77620&o=date) и [`MAX77621`](https://gbatemp.net/search/1/?q=MAX77621&o=date), но forum measurements не заменяют manufacturer datasheet.
 - `ENxx` — 3.3 В regulator рядом с audio IC. [Nisshinbo part-marking](datasheets/power/Nisshinbo_RP602Z_Part_Marking.pdf) связывает top-mark `EN` с `RP602Z330C`, но не доказывает отдельную exact-модель для всех вариантов.
 
 ## Уже покрытые узлы
