@@ -27,7 +27,7 @@
 
 В найденных family-документах суффиксы не взаимозаменяемы. Новый документ прямо показывает для `H9HCNNNBPUMLHR`: `-NLE` — LPDDR4 3200, 200-ball, −25…85 °C; `-NME` — LPDDR4 3733 при том же температурном диапазоне; `-NLI` и `-NMI` — варианты −40…95 °C. Для LPDDR4X `H9HCNNNCPMMLHR-NME` означает 32 Gb, 3733, −25…85 °C, а `-NMI` — тот же speed grade и диапазон −40…95 °C. Суффиксы нужно считать отдельными вариантами, даже когда они присутствуют в одном family PDF.
 
-Точный официальный PDF для `K4F6E304HB-MGCH` и `K4U6E3S4AM-MGCJ` по-прежнему не подтверждён. Для `H9HCNNNBPUMLHR-NLE` теперь есть exact-строка в SK hynix family datasheet; это не NLE-only документ, но он прямо содержит ordering row с его speed и температурой. INMYS reference остаётся отдельным каталогом/справочником и не заменяет технический PDF.
+Exact Switch marking `K4F6E304HB-MGCH` подтверждена TechInsights, iFixit и Switchbrew Hardware как ранняя HAC-память: две микросхемы по 2 GB LPDDR4. Публичный краткий Samsung product sheet с exact part number найден, но его Arrow-hosted PDF не удалось получить валидным файлом в текущей проверке, поэтому он не добавлен в каталог; seller-card не используется как замена. Для `K4U6E3S4AM-MGCJ` точный документ по-прежнему не подтверждён. Для `H9HCNNNBPUMLHR-NLE` есть exact-строка в SK hynix family datasheet; это не NLE-only документ, но он прямо содержит ordering row с его speed и температурой. INMYS reference остаётся отдельным каталогом/справочником и не заменяет технический PDF.
 
 ## Варианты Micron WT/IT и package suffix
 
