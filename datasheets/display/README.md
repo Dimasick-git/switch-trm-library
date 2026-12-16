@@ -8,7 +8,6 @@
 | [`Kinetic_STDP2550_Rev03b_Datasheet.pdf`](Kinetic_STDP2550_Rev03b_Datasheet.pdf) | Datasheet или TRM | 1,8 MB |
 | [`Realtek_RTD2171U_C2HDMI_Reference_Design.pdf`](Realtek_RTD2171U_C2HDMI_Reference_Design.pdf) | Семейный или кандидата | 0,3 MB |
 | [`ROHM_BD8316GWL_Datasheet.pdf`](ROHM_BD8316GWL_Datasheet.pdf) | Datasheet или TRM | 1,2 MB |
-| [`Raydium_RM67295_AMOLED_Driver_Datasheet.pdf`](Raydium_RM67295_AMOLED_Driver_Datasheet.pdf) | Справочник / generic DDIC | 1,7 MB |
 | [`Samsung_SM-A520F_S2DOS04_OLED_Display_Service_Schematic.pdf`](Samsung_SM-A520F_S2DOS04_OLED_Display_Service_Schematic.pdf) | Справочник | 2,8 MB |
 | [`Samsung_SM-A530F_S2DOS04_OLED_Display_Service_Schematic.pdf`](Samsung_SM-A530F_S2DOS04_OLED_Display_Service_Schematic.pdf) | Справочник | 1,1 MB |
 | [`SH8601A_AMOLED_MIPI_DSI_Driver_Preliminary_Datasheet.pdf`](SH8601A_AMOLED_MIPI_DSI_Driver_Preliminary_Datasheet.pdf) | Datasheet или TRM | 7,0 MB |
@@ -23,5 +22,4 @@
 
 - Файлы в этом разделе сопоставлены с публичными маркировками и rev-источниками только на основании имени и технического каталога.
 - Семейный datasheet, data brief, candidate или family reference не должен считаться точным документом конкретной ревизии консоли.
-- `Raydium_RM67295_AMOLED_Driver_Datasheet.pdf` относится к generic RM67295 и используется для сравнения MIPI/OLED command architecture со сторонней 5-дюймовой Startek-панелью `KD050HDOIN116-C000-a`; он не подтверждает наличие RM67295 в Nintendo Switch OLED и не заменяет datasheet Samsung `AMS699VC01`.
 - Перед цитированием номера деталей сверяйте маркировку микросхемы на конкретной плате и статус подтверждения в `../../SOURCES.md`.

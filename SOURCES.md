@@ -7,7 +7,6 @@
 ## Недавно добавленные PDF
 - [SH8601A AMOLED MIPI DSI driver](datasheets/display/SH8601A_AMOLED_MIPI_DSI_Driver_Preliminary_Datasheet.pdf) — открытый 157-страничный preliminary user-command datasheet для сравнительного анализа DSI/DCS и AMOLED init; не выдаётся за документацию `AMS699VC01`. [Source PDF](https://dl.espressif.com/AE/esp-iot-solution/SH8601A0_DataSheet_Preliminary_V0.0_UCS__191107_1_.pdf).
 
-- [Raydium RM67295 AMOLED driver](datasheets/display/Raydium_RM67295_AMOLED_Driver_Datasheet.pdf) — 119-страничный generic datasheet драйвера LTPS AMOLED с MIPI command set; SHA-256 `dba273d5fdb8a84c14cb1388302a10b74bac66f486a62a734e29e2e6db290fcf`. Найден как открытая PDF-копия на Focus LCD и сопоставлен со сторонней Startek `KD050HDOIN116-C000-a` (5-inch, 720×1280, MIPI 4-lane, RM67295). Это сравнительный reference, не exact Nintendo Switch OLED document: штатный OLED Switch идентифицирован отдельно как Samsung `AMS699VC01-0`, для которого exact public datasheet по-прежнему не подтверждён. [Source PDF](https://focuslcds.com/wp-content/uploads/Drivers/RM67295.pdf); [Startek panel page](https://www.startek-lcd.com/product/1930-KD050HDOIN116-C000-a-5.0-inch-AMOLED-display-720x1280-MIPI-interface-LTPS-OLED-with-On-Cell-touch.html).
 
 - [TI TPD2E1B06 USB ESD protection](datasheets/protection/TI_TPD2E1B06_USB_ESD_Protection_Datasheet.pdf) — официальный 18-страничный Rev. D, exact model `TPD2E1B06DRLR` в SOT-5X3/DRL; добавлен как USB 2.0/сигнальная protection part из Switch parts list. [TI product page](https://www.ti.com/product/TPD2E1B06).
 
