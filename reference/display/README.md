@@ -23,6 +23,7 @@
 - [Repair Wiki, OLED](https://repair.wiki/w/Nintendo_Switch_OLED) — test points, FPC и diode maps.
 - [TronicsFix OLED FPC connector](https://www.tronicsfixforum.com/t/oled-switch-fpc-display-connector/9180) — lead по connector family Molex 503300-4310.
 - [Официальная карточка Molex 5033004310](https://www.molex.com/en-us/products/part-detail/5033004310) — 43 contacts, pitch 0.25 мм. Официальный drawing endpoint временно недоступен, поэтому локального drawing нет.
+- [GBAtemp: напряжения OLED display connector](https://gbatemp.net/threads/switch-oled-heg-cpu-01-voltages-on-the-display-connector.687538/) — repair evidence по S2DOS04 и pin mapping. Не является datasheet или official Samsung document.
 
 ## Сопоставление OLED-панелей
 

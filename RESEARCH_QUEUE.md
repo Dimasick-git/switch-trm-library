@@ -44,6 +44,7 @@
 - Повторные exact-PDF поиска для M92T36, BM92T17, BM92T55, MAX77620AEWJ, MAX77621AEWI, BD92B17, RTD2172N, RTL8154B, S2DOS04, AMS699VC01 и FT9CJ не дали проверяемого vendor PDF.
 - Дополнительно проверены Common Crawl, Wayback CDX, Yandex/Bing/Yahoo/Brave, GitLab и новые GitHub repository-каталоги. Новых exact-текстовых PDF-captures не найдено.
 - Репозиторий `DavidWise01/the-switch` является live teardown/spec edition и не содержит локальных PDF-документов или ссылок на missing exact datasheets.
+- GBAtemp найден как independent repair evidence по M92T36 и S2DOS04. Он подтверждает public маркировку и board-context, но не является source для exact manufacturer datasheet.
 - Проверены публичные GitHub-поиски для M92T36, MAX77620AEWJ, BD92B17, AMS699VC01 и S2DOS04. Exact vendor PDF не обнаружен.
 - Найден [публичный inventory Switchbrew](https://github.com/backupbrew/switchbrew): подтверждены ODNX02-A2, ODNX10-A1, Samsung memory, MAX77620AEWJ, ALC5639 и game-card markings B1633/B1834/B1921.
 - Найден [публичный repair schematic M92T36](https://github.com/shinyquagsire23/switch-repair-docs): файл содержит компонент на USB-C/controller участке и детальную KiCad-схему, но не является datasheet.

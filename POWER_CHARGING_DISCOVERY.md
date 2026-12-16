@@ -25,6 +25,7 @@ Repair Wiki включает `TPD2E1B06DRLR` в Switch parts list. Это реа
 ## Exact datasheet ещё не найден
 
 - `M92T36/BM92T36` — USB-C PD/power controller ранних плат. Exact PDF отсутствует. [BM92Txx family outline](datasheets/interfaces/ROHM_BM92Txx_USB-PD_Controller_Family_Outline.pdf) не является exact-документом.
+- Forum evidence: GBAtemp [missing components around M92](https://gbatemp.net/threads/missing-components-around-the-m92.681205/post-10847753) уточняет различие M92T17 original и M92T36 OLED-era; это repair identification, не vendor datasheet.
 - `BM92T17` и `BM92T55` — USB-PD контроллеры original и обновлённого дока. Exact PDF отсутствует.
 - `BD92B17` — USB-C controller OLED Dock. Маркировка подтверждена только repair/evidence sources.
 - `MAX77620AEWJ/HEWJ` и `MAX77621AEWI` — primary/sub-PMIC. Hardware inventory подтверждает маркировки, но публичный exact datasheet не найден.
