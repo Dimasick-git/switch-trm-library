@@ -18,7 +18,7 @@
 
 ## Следующий поиск
 
-- [ ] Официальный TRM Tegra X1 DP-07225-001 для всех известных revisions.
+- [ ] Отсутствующая официальная ревизия Tegra X1 TRM DP-07225-001 v1.0: v1.3p и черновик Alpha/Beta уже сохранены в `trm/tegra-x1/`; ссылка NVIDIA на v1.0 возвращает 404. Искать только заново опубликованную или разрешённую к использованию копию.
 - [ ] Nintendo-specific SoC ODNX02-A2 / ODNX10-A1 family documents.
 - [ ] Exact LPDDR4: K4F6E304HB-MGCH и K4U6E3S4AM-MGCJ.
 - [ ] Exact LPDDR4X: K4U6E3S4AA-MGCL/MGCR и Micron/Hynix связанные suffixes.
