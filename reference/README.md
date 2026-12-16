@@ -7,6 +7,7 @@
 - [JoyCon_PCB_Layout_and_Test_Points.pdf](JoyCon_PCB_Layout_and_Test_Points.pdf) — layout/test points и pinout левой и правой Joy-Con платы. SHA-256: `2fc876066421f6045c914f46a2adfe1c0ad9b1ffd20833c0379fd9993e437350`.
 - [`firmware/dock/`](firmware/dock/) — три Switchbrew dump-файла оригинального дока. Размеры и SHA-256 указаны в [firmware README](firmware/dock/README.md).
 - [`boardviews/`](boardviews/) — PCB/boardview-файлы для ревизий HAC, HAD, HDH и HEG с хешами и индексом моделей.
+- [`memory/Micron_PCN_33294_MT53E512M32D2NP_046_WTE_Replacement.pdf`](memory/Micron_PCN_33294_MT53E512M32D2NP_046_WTE_Replacement.pdf) — Micron PCN-33294, reference evidence для exact OLED LPDDR4 ordering part `MT53E512M32D2NP-046 WT:E`; это PCN, а не datasheet.
 
 ## Заявки FCC по моделям
 

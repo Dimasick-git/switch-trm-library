@@ -12,6 +12,7 @@
 - [Micron MT53D512M32D2DS-053 WT:D](Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf) — 304-страничный Micron LPDDR4/LPDDR4X family PDF с 8/16/32 Gb вариантами; document family reference, не exact Switch part.
 - [Micron MT53E512M32D1 / z42m](Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf) — 296-страничный family PDF с WT/IT и package/speed variant tables; не exact Switch part.
 - [Micron MT53D1024M32D4DT-046-WT:D](Micron_MT53D1024M32D4DT_046_WT_LPDDR4X_Datasheet.pdf) — 300-страничный 200-ball x32 LPDDR4/LPDDR4X family PDF, package `DT`, speed `-046`, temperature/revision `WT:D`; отдельный документ от DS/NP family, не exact Switch marking.
+- [Micron PCN-33294 exact WT:E evidence](../../reference/memory/Micron_PCN_33294_MT53E512M32D2NP_046_WTE_Replacement.pdf) — 1-страничный Micron Product Change Notification от 25.06.2019. В таблице прямо указано `MT53B512M32D2NP-062 WT:C` → `MT53E512M32D2NP-046 WT:E`. Это evidence для exact ordering part и replacement relation, а не datasheet или доказательство полного Z11N technical identity.
 
 Полная сверка новых файлов, хешей, дубликатов и статусов находится в [COMPARISON.md](COMPARISON.md).
 

@@ -122,6 +122,7 @@
 - [`reference/boardviews/SWITCH_Endurance-HAD-CPU-10_PCB_Layer.pcb`](./reference/boardviews/SWITCH_Endurance-HAD-CPU-10_PCB_Layer.pcb)
 - [`reference/boardviews/SWITCH_Lite-HDH-CPU-02_PCB_Layer.pcb`](./reference/boardviews/SWITCH_Lite-HDH-CPU-02_PCB_Layer.pcb)
 - [`reference/boardviews/SWITCH_OLED-HEG-CPU-01_PCB_Layer.pcb`](./reference/boardviews/SWITCH_OLED-HEG-CPU-01_PCB_Layer.pcb)
+- [`reference/memory/Micron_PCN_33294_MT53E512M32D2NP_046_WTE_Replacement.pdf`](./reference/memory/Micron_PCN_33294_MT53E512M32D2NP_046_WTE_Replacement.pdf)
 - [`reference/display/FCC_BKEHEG001_Internal_Photos_5337295.pdf`](./reference/display/FCC_BKEHEG001_Internal_Photos_5337295.pdf)
 - [`reference/firmware/dock/Dock.2M.bin`](./reference/firmware/dock/Dock.2M.bin)
 - [`reference/firmware/dock/Dock.512K.bin`](./reference/firmware/dock/Dock.512K.bin)
