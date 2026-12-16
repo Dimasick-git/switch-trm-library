@@ -18,11 +18,13 @@
 
 - **Samsung KLMxGxJENB-B041 eMMC.** [Сохранённая копия](datasheets/storage/Samsung_KLMxGxJENB_B041_eMMC_Datasheet.pdf), 28 страниц, eMMC 5.1 family document; в документе прямо указаны `KLMxGxJENB-B041` и `Samsung document`. Добавлен как локальная PDF-копия, не как открытый vendor PDF.
 
-- **Samsung K4U6E3S4AA-MGCL — 16 Gb LPDDR4X SDRAM.** [Сохранённый exact suffix-specific datasheet](datasheets/memory/Samsung_K4U6E3S4AA_MGCL_LPDDR4X_Datasheet.pdf), `Rev. 1.0, Oct. 2018`, 107 страниц, 200-FBGA 10×15; документ прямо содержит `K4U6E3S4AA-MGCL` и revision history Samsung. SHA-256: `a8bcd7caa00b3b85c49eaaee05dce020427d88d910f490976b969da6f96fb05a`. Это отдельный документ от уже сохранённого `MGCR` (`Rev. 0.0, Oct. 2019`), не byte-identical дубликат.
-
 - **Micron MT53D512M32D2DS-053 WT:D.** [Сохранённая копия](datasheets/memory/Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf), 304 страницы, unified LPDDR4/LPDDR4X family datasheet; содержит `MT53D512M32D2` и пометку `Micron document`. Добавлен как локальная PDF-копия.
 
 - **Micron z42m family.** [Сохранённая копия](datasheets/memory/Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf), 296 страниц, LPDDR4X/LPDDR4 для `MT53E512M32D1`, `MT53E1G32D2`, `MT53E512M64D2`; содержит таблицу `WT:B/IT:B` и пометку `Micron document`. Добавлен как локальная PDF-копия.
+
+## Документ с ограничениями на распространение
+
+- **Samsung K4U6E3S4AA-MGCL.** Exact PDF загружен владельцем репозитория в удалённую ветку `main`, но содержит конфиденциальную оговорку Samsung о передаче и копировании. Он не включён в перечень доступных PDF и не синхронизирован локально; не распространять и не использовать без письменного разрешения.
 
 ## Не удалось подтвердить точный документ
 

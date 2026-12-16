@@ -21,7 +21,7 @@
 - [ ] Отсутствующая официальная ревизия Tegra X1 TRM DP-07225-001 v1.0: v1.3p и черновик Alpha/Beta уже сохранены в `trm/tegra-x1/`; ссылка NVIDIA на v1.0 возвращает 404. Искать только заново опубликованную или разрешённую к использованию копию.
 - [ ] Nintendo-specific SoC ODNX02-A2 / ODNX10-A1 family documents.
 - [ ] Exact LPDDR4: K4F6E304HB-MGCH и K4U6E3S4AM-MGCJ.
-- [ ] Exact LPDDR4X: K4U6E3S4AA-MGCL/MGCR и Micron/Hynix связанные suffixes.
+- [ ] Exact LPDDR4X: `K4U6E3S4AA-MGCL` есть в `origin/main`, но не синхронизирован сюда из-за явной конфиденциальной оговорки Samsung; `MGCR` хранится отдельно и не заменяет его. Продолжать искать только разрешённую к использованию копию; также проверить Micron/Hynix suffixes.
 - [ ] Lotus3 и game-card ASIC: B1633, B1834, B1921, B2049.
 - [ ] eMMC/e-NAND package и revision suffix для всех HAC/HAD/HDH/HEG партий.
 - [ ] Dock MCU, RTD2172N, RTL8154B, USB-PD и Ethernet BOM по revisions.
@@ -51,3 +51,8 @@
 - Найден каталог [Lotus3/MXIC game-card datasheets](https://github.com/RetroReversing/retroReversing/blob/master/pages/leaks/SwitchDataSheets.md). Схема хранит названия Lotus3, MX23J/16/32/64/128/256 и Lapis ROM документов, но публичные файлы не проверены как официальные manufacturer releases и не добавлены.
 - Проверены официальные vendor-направления Analog Devices, ROHM, Realtek и Samsung Display. Для перечисленных exact-позиций документация требует NDA, снята с публикации или не подтверждена публичной карточкой производителя.
 - Дополнительные exact-поиски для P062CCA, H26M62002JPR, KLMBG2JETD-B041 и MX23J32GL0 в индексах GitHub не дали нового проверяемого PDF.
+- Публичный coreboot SPD-манифест перечисляет `K4U6E3S4AA-MGCL` и `K4U6E3S4AA-MGCR` с одним `spd-1.hex`; это конфигурационная кросс-ссылка, а не datasheet и не подтверждение одинакового speed grade или применения в Switch.
+- В поиске OLED-разъёма найден `SebasKitten/SonySwitchUp`, файл `OLED_connector_pinout.md` прямо обозначен как `full/NDA edition` и ссылается на `NDA/T214`-данные. Его схемы и маркировки не используются и не копируются; это не открытая документация для библиотеки.
+- При проверке ROHM BM92T10/17/50 официальный домен вернул HTTP 403 на страницы datasheet; содержимое не получено, поэтому это не подтверждает наличие или отсутствие exact PDF для BM92T17. Ограничение не обходилось.
+- В `origin/main` появился Samsung `K4U6E3S4AA-MGCL` PDF. По опубликованной в изменениях документации его SHA-256 совпадает с ранее проверенной копией, содержащей конфиденциальную оговорку Samsung; PDF не открывался и не материализован в этой рабочей копии. Описания обновлены, файл не считается разрешённым к распространению.
+- Новый GitHub-поиск точных обозначений `K4U6E3S4AM-MGCJ`, `K4F6E304HB-MGCH`, `ODNX02-A2` и `ODNX10-A1` вывел на BOM, прошивочные конфигурации и hardware inventory, но не на технический datasheet производителя; новых PDF не добавлено.
