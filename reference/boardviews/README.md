@@ -1,22 +1,19 @@
-# Boardview и PCB references
+# Boardview и PCB References
 
-Файлы в этом каталоге — внешние boardview/PCB-слои. Они не являются Nintendo service manuals или электрическими схемами. Формат `.pcb` предназначен для сторонних ремонтных просмотрщиков; содержимое не запускается как программа.
+Файлы в этом каталоге — внешние boardview/PCB-слои для локального ремонта и сопоставления компонентов. Это не официальные схемы Nintendo, service manual или выполняемый код.
 
-## Доступные модели
+## Файлы
 
-- `HAC-CPU-10`
-- `HAC-CPU-20`
-- `HAC-EMMC01 SUB`
-- `HAD-CPU-10`
-- `HDH-CPU-02`
-- `HEG-CPU-01`
-
-Для каждого файла указаны модель платы, размер и SHA-256. Совпадающие копии не добавляются.
-
-## Switch Lite
-
-Отдельный reverse-engineered boardview Switch Lite описан на [Internet Archive](https://archive.org/details/switch-lite-logic-board-boardview) и [usoldering.com](https://usoldering.com/switch-lite/). В каталоге он учитывается как внешний reference; неполная загрузка не используется как рабочий архив.
+| Модель | Файл |
+|---|---|
+| HAC-CPU-10 | [`HAC-CPU-10_PCB_Layer.pcb`](HAC-CPU-10_PCB_Layer.pcb) |
+| HAC-CPU-20 | [`HAC-CPU-20_PCB_Layer.pcb`](HAC-CPU-20_PCB_Layer.pcb) |
+| HAC-CPU-20, diode values | [`HAC-CPU-20_YiDianTong_Diode_Value.pcb`](HAC-CPU-20_YiDianTong_Diode_Value.pcb) |
+| HAC-EMMC01 SUB | [`HAC-EMMC01_SUB_PCB_Layer.pcb`](HAC-EMMC01_SUB_PCB_Layer.pcb) |
+| HAD-CPU-10 endurance | [`SWITCH_Endurance-HAD-CPU-10_PCB_Layer.pcb`](SWITCH_Endurance-HAD-CPU-10_PCB_Layer.pcb) |
+| HDH-CPU-02 Lite | [`SWITCH_Lite-HDH-CPU-02_PCB_Layer.pcb`](SWITCH_Lite-HDH-CPU-02_PCB_Layer.pcb) |
+| HEG-CPU-01 OLED | [`SWITCH_OLED-HEG-CPU-01_PCB_Layer.pcb`](SWITCH_OLED-HEG-CPU-01_PCB_Layer.pcb) |
 
 ## Ограничения
 
-Boardview помогает сверять net names, компоненты и расположение элементов, но не заменяет официальную схему, BOM или datasheet. Для точного ремонта необходимо сверять модель платы и ревизию консоли.
+Boardview полезен для сверки расположения, net names и component markings, но не заменяет official schematic, BOM или datasheet. Перед выводами сверяйте фактическую ревизию платы и маркировку установленной детали.

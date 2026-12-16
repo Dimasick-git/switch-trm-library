@@ -1,5 +1,7 @@
-# SPI-NOR flash references
+# SPI-NOR flash — справочники
 
-- [Winbond W25Q128JW 128-Mbit SPI-NOR datasheet, Rev. B](Winbond_W25Q128JW_128Mbit_SPI_NOR_Datasheet_RevB.pdf) — 78-page `W25Q128JW`, 1.8 V serial flash with standard/dual/quad SPI, publication release 4 November 2019. SHA-256: `7bed5ae6723468d8d390a2726e66ef3e5a00b3571c091ce5c00bb91199ac9fdc`.
+- [Winbond W25Q128JW, 128 Мбит, SPI-NOR, редакция B](Winbond_W25Q128JW_128Mbit_SPI_NOR_Datasheet_RevB.pdf) — 78 страниц, серия 1.8 В с standard/dual/quad SPI, дата публикации 4 ноября 2019 года. SHA-256: `7bed5ae6723468d8d390a2726e66ef3e5a00b3571c091ce5c00bb91199ac9fdc`.
 
-The PDF metadata title incorrectly says `W25Q32JW`, but the document cover, body and ordering information identify `W25Q128JW`; this catalog follows the technical content. The file is a generic family reference only. No Switch board marking or production mapping to this Winbond part has been established, so it must not be cited as an exact Switch flash device. Existing Macronix and Winbond references for known/near Switch parts remain separate.
+Метаданные PDF ошибочно содержат название `W25Q32JW`, но обложка и технический текст однозначно идентифицируют `W25Q128JW`. Файл является generic family reference. Не установлено сопоставление этого Winbond-чипа с конкретной маркировкой платы Switch, поэтому он не публикуется как exact Switch flash device.
+
+Macronix и другие Winbond-материалы в соседнем каталоге остаются отдельными документами до подтверждения конкретной ревизии платы.

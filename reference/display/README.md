@@ -1,48 +1,47 @@
-# Display, touch and video-path source index
+# Дисплеи, touchscreen и video-path — справочник
 
-Этот раздел собирает именно внешние материалы по дисплеям и не копирует связанные внешние проекты. В частности, публичные `switch-oled-panel-lvl3` и `switch-oled-refresh-rate` принадлежат автору репозитория и не входят в этот каталог.
+Этот раздел содержит только внешние справочные материалы и не копирует сторонние проекты с дампами панели, прошивками DDIC или служебными таблицами.
 
-## Добавленные внешние документы
+## Локальные документы
 
-- [AUO A062EAN01.0 customer approval sheet](../../datasheets/display/AUO_A062EAN01.0_Customer_Approval_Sheet_Candidate.pdf) — 24 страницы, 6.2-inch, 1280×720, 4-lane MIPI DSI, connector/mechanical data. Это reseller-hosted candidate, связанный с [dekuNukem LCD Pinout issue #71](https://github.com/dekuNukem/Nintendo_Switch_Reverse_Engineering/issues/71); не доказано, что он соответствует каждой серийной панели HAC-001. SHA-256: `216c7b1c30c3539d38d4c5ba7b0ca25fb90c4216b19a86bf9f3e03eb94e0ba24`.
-- [FocalTech FT5x06 context datasheet](../../datasheets/touch/FocalTech_FT5x06_Touch_Controller_Context_Datasheet.pdf) — 21 страница, generic FT5206/FT5306/FT5406 family. Это не FT9CJ datasheet и не доказательство, что Switch FT9CJ совместим с FT5x06; добавлен только для I²C/touch-controller сравнения. SHA-256: `729cbb55abbe13faf4456ea5a73c6200b9bd1b35807cd29ba8c887b99af829ad`.
+- [Спецификация AUO A062EAN01.0](../../datasheets/display/AUO_A062EAN01.0_Customer_Approval_Sheet_Candidate.pdf) — 24 страницы, LCD 6.2 дюйма, 1280×720, 4-lane MIPI DSI. Розничная копия candidate-соглашения; не подтверждено, что она покрывает все серийные панели HAC-001. SHA-256: `216c7b1c30c3539d38d4c5ba7b0ca25fb90c4216b19a86bf9f3e03eb94e0ba24`.
+- [Контекст FocalTech FT5x06](../../datasheets/touch/FocalTech_FT5x06_Touch_Controller_Context_Datasheet.pdf) — 21 страница, generic FT5206/FT5306/FT5406. Это не datasheet FT9CJ и не доказательство совместимости конкретной панели Switch.
+- [FCC HEG001, внутренние фото](FCC_BKEHEG001_Internal_Photos_5337295.pdf) — четыре страницы, публичный exhibit с компонентным расположением OLED-модели. SHA-256: `d09803ff083b25ed82da33ac8427b5af483ecdee35f3156e1ee6b3dda93b1936`. Документ не является схемой или datasheet панели.
 
-## Сильные внешние источники
+## Поддерживающие OLED-ссылки
 
-- [TechInsights Switch teardown](https://www.techinsights.com/blog/nintendo-switch-teardown) — FT9CJ на отдельной display/touch board; ST FingerTip family, custom/Nintendo-specific status.
-- [dekuNukem reverse-engineering notes](https://github.com/dekuNukem/Nintendo_Switch_Reverse_Engineering) — FT9CJ I²C address `0x49`, power-on capture и touchscreen protocol notes. Это внешний проект; raw logic capture не добавлялся автоматически.
-- [Repair Wiki: Nintendo Switch No Backlight](https://repair.wiki/w/Nintendo_Switch_No_Backlight) — LCD/backlight test points, diode-mode procedure, connector-side diagnostics.
-- [Repair Wiki: Switch Lite No Backlight](https://repair.wiki/w/Nintendo_Switch_Lite_No_Backlight) — TPS61163-specific checks: approximately 3.6 V VIN, 1.8 V enable, ~17 V boost with display connected.
-- [Repair Wiki: Switch OLED](https://repair.wiki/w/Nintendo_Switch_OLED) — OLED display/game-card connector diode-reading images and an external FlexBV lead; linked Sendspace files remain unverified.
-- [TronicsFix OLED FPC connector](https://www.tronicsfixforum.com/t/oled-switch-fpc-display-connector/9180) — community lead for the 43-position Molex 503300-4310 family; manufacturer drawing verification still required.
-- [GBAtemp OLED touch measurements](https://gbatemp.net/threads/oled-touchscreen-broken-need-pinout-of-43-pin-lvds-connector.673953/) — touch test pads and voltage/diode observations; terminology alternates 41/43 pins, so not a canonical pinout.
-- [TronicsFix Switch/Lite diode maps](https://www.tronicsfixforum.com/t/nintendo-switch-and-nintendo-switch-lite-diode-measurements/1951) — external FPC/board measurement image set by Steve Ybarra and Jeremy Miller; image orientation and revision must be checked before diagnostic use.
+- [TI TPS65632](../../datasheets/display/TI_TPS65632_AMOLED_Power_Supply_Reference.pdf) — generic triple-output AMOLED reference с VPOS/VNEG/AVDD. Не подтверждён как эквивалент S2DOS04.
+- [TI TPS65137A](../../datasheets/display/TI_TPS65137A_AMOLED_EVM_Reference.pdf) — generic positive/negative rail и ripple reference. Значения не следует считать целевыми параметрами OLED-панели Switch.
+- [TI TPS65633, SLVA774](../../datasheets/display/TI_SLVA774_TPS65633_AMOLED_Current_Application_Report.pdf) — 2-страничная семейная application note. Не заменяет restricted datasheet TPS65633B/BK и не доказывает эквивалентность S2DOS04.
+- [Toshiba TCR2EE48](../../datasheets/power/Toshiba_TCR2EE48_4N8_OLED_JoyCon_Rail_LDO_Datasheet.pdf) — fixed 4.8 В/200 мА, корпус ESV/SOT-553, marking `4N8`. Сопоставление с OLED left-Joy-Con rail основано на repair-источниках.
+- [ST FingerTip family brief](../../datasheets/display/ST_FingerTip_Family_Data_Brief_Candidate_for_FT9CJ.pdf) — общий family reference, но не datasheet маркировки FT9CJ или FTM3BD56.
 
-## OLED-specific additions from the external-only pass
+## Экстернал-сервисы и community-ссылки
 
-- [FCC HEG001 internal photos, exhibit 5337295](FCC_BKEHEG001_Internal_Photos_5337295.pdf) — public four-page FCC exhibit for Nintendo `HEG001`, filed 2021-07-13 and released 2022-01-10. SHA-256: `d09803ff083b25ed82da33ac8427b5af483ecdee35f3156e1ee6b3dda93b1936`. [FCC exhibit record](https://fccid.io/ViewExhibitReport.cfm?id=5337295). This is internal photography, not a schematic or Samsung panel datasheet.
-- [TI TPS65632 AMOLED power-supply reference](../../datasheets/display/TI_TPS65632_AMOLED_Power_Supply_Reference.pdf) — official generic triple-output AMOLED PMIC reference for VPOS/VNEG/AVDD architecture; not a confirmed S2DOS04 equivalent. SHA-256: `2a82269c5cdc369547d8e2f9d6bb99376c3eaeddaf56b7f87c49bb795b32603b`.
-- [TI TPS65137A AMOLED EVM reference](../../datasheets/display/TI_TPS65137A_AMOLED_EVM_Reference.pdf) — official generic positive/negative AMOLED rail measurement and ripple reference; values must not be treated as Switch OLED targets. SHA-256: `4f80d75764b0e3a3789e47a86ace2a0e3234bf5a150d5eb743fb283a2ccab5cc`.
-- [TI TPS65633 family current application report](../../datasheets/display/TI_SLVA774_TPS65633_AMOLED_Current_Application_Report.pdf) — official 2-page family note covering VELVDD/VELVSS and increased-current conditions. It is not the restricted `TPS65633B/BK` datasheet and does not prove S2DOS04 equivalence. SHA-256: `57430978ae069310ca51b347f10a869a45a9c93d19c5c0752e940b57957b4f36`.
-- [Toshiba TCR2EE48 family datasheet](../../datasheets/power/Toshiba_TCR2EE48_4N8_OLED_JoyCon_Rail_LDO_Datasheet.pdf) — official-family PDF mirrored by Farnell; `TCR2EE48` is fixed 4.8 V/200 mA, ESV/SOT-553, top marking `4N8`. The public repair identification is on the OLED left-Joy-Con rail area, not proven panel power. SHA-256: `892091217fce5cfee6480875181ff9d5fd6c53cac6aa2430092249bf8e843436`.
-- Official [Molex 5033004310 page and drawing link](https://www.molex.com/en-us/products/part-detail/5033004310) — 43 circuits, 0.25 mm pitch, top-contact FPC socket, 50 V/0.3 A product limits. The drawing host returned a transient download failure in this session, so the connector is indexed by official URL rather than mirrored locally.
-- Chinese repair-market [Taobao listing for Switch OLED markings `SOD04`, `PF3I` and `ZBL`](https://guangtao.taobao.com/product-de3b606a498ae2f245ee250b988a6b155dc6584b0b5975f9e95be46d7020d4cc.html) — public listing text treats these as Switch OLED replacement IC markings, corroborating repair-channel vocabulary. It provides no manufacturer, datasheet, pinout, package, or proof that `SOD04` equals Samsung `S2DOS04`; classify as low-confidence market evidence only.
-- Chinese-language [Partob Switch OLED repair-parts index](https://partob.com/zh-cn/model/nintendo-switch-oled) — public repair inventory lists a `PF3I Light Control IC` and separately lists `MAX77812`/`M92T36` parts. It is a parts-market catalog, not a technical document; useful only for search aliases and marking source reference.
-- Japanese public [AMS699VC01-0 used OLED assembly listing](https://paypayfleamarket.yahoo.co.jp/item/q1244659315) — the seller transcribes `AMS699VC01-0`, says the flex has Samsung markings, and explicitly disclaims Nintendo-original status and functional testing. This is physical-marking evidence, not a panel datasheet.
+- [TechInsights Switch teardown](https://www.techinsights.com/blog/nintendo-switch-teardown) — FT9CJ на отдельной display/touch board.
+- [dekuNukem reverse-engineering notes](https://github.com/dekuNukem/Nintendo_Switch_Reverse_Engineering) — I²C-адрес FT9CJ `0x49`, тестовые захваты и touch notes.
+- [Repair Wiki, OLED](https://repair.wiki/w/Nintendo_Switch_OLED) — test points, FPC и diode maps.
+- [TronicsFix OLED FPC connector](https://www.tronicsfixforum.com/t/oled-switch-fpc-display-connector/9180) — lead по connector family Molex 503300-4310.
+- [Официальная карточка Molex 5033004310](https://www.molex.com/en-us/products/part-detail/5033004310) — 43 contacts, pitch 0.25 мм. Официальный drawing endpoint временно недоступен, поэтому локального drawing нет.
 
-## Similar-panel analysis
+## Сопоставление OLED-панелей
 
-- The strongest external identifier is the [CTCaer/hekate panel table](https://github.com/CTCaer/hekate/pull/1071/files): `[50] 9B [20]` maps to Samsung `AMS699VC01-0 (Rev 2.5)`, decoded as `0x2050`. No second Samsung 7-inch OLED model is listed in the same Switch panel table.
-- The same external table lists two 7-inch OLED replacement-class panels in the same `Aula` size bucket: `[E0] 01 [20]` = Retro Remake `SUPER7 OLED` and `[E1] 01 [20]` = `SUPER7 OLED HD`. This is the closest public similarity by size/class, but the vendor bytes differ from Samsung `[50] 9B [20]`; no drop-in electrical, DSI-init, touch, or connector compatibility should be inferred.
-- A public Samsung OLED model-number compilation lists `AMS699VC01` only as Nintendo Switch, with no public size/resolution data, while nearby Samsung models are materially different: `AMS692YT01` is a 6.92-inch 2460×1080 Lenovo Legion 2 Pro panel, `AMS667XX01` is a 6.67-inch 2400×1080 family, and `AMSA26ZP01` is a tablet-class 2560×1600 panel. The shared `AMS` prefix is a Samsung Display model-family convention, not evidence of a common DDIC, timing table, pinout, or mechanical fit.
-- The external [GBAtemp panel-list discussion](https://gbatemp.net/threads/found-1080p-switch-internal-lcd-upgrade-on-amazon/613982/) reproduces the same conclusion: the 7-inch OLED entry is only `AMS699VC01-0 (Rev 2.5)`, while the many 6.2/5.5-inch LCD entries are unrelated size/vendor groups. The alleged 1080p replacement in that thread was treated as an unverified reseller claim, not a comparable panel.
+Сильнейший открытый идентификатор — таблица panel table проекта hekate: `[50] 9B [20]` сопоставляется с Samsung `AMS699VC01-0 Rev. 2.5`, decoded value `0x2050`. Другой Samsung 7-дюймовый OLED-модель в той таблице не указан.
 
-The practical similarity map is therefore: **same 7-inch OLED class** → Retro Remake `SUPER7 OLED` IDs `[E0] 01 20` / `[E1] 01 20`; **same Samsung naming family only** → `AMS692YT01`, `AMS667XX01`, `AMSA26ZP01` and other mobile/tablet panels; **same confirmed original panel** → only Samsung `AMS699VC01-0 Rev 2.5`, ID `50 9B 20`. None of the first two groups supplies a unverified `AMS699VC01` datasheet or a verified substitute.
+Таблица также содержит идентификаторы replacement-класса `[E0] 01 [20]` и `[E1] 01 [20]` для Retro Remake `SUPER7 OLED` и `SUPER7 OLED HD`. Они находятся в том же 7-дюймовом классе, но не являются доказательством DSI/connector/электрической совместимости.
 
-## Additional display references
+Модели `AMS692YT01`, `AMS667XX01` и `AMSA26ZP01` принадлежат другому размеру или классу. Общий prefix `AMS` не доказывает общий DDIC, pinout или timing table.
 
-Public repair and service references for Samsung OLED power blocks show labels such as `LX1`, `VO1`, `FBS`, `EN_VO3`, `AVIN`, `PVIN`, `VO2` and `VO3`. They are useful for terminology and signal cross-checking, but they are not Switch-specific component datasheets.
+## Текущий статус
 
-## Current negative results
+Exact public datasheet не подтверждён для:
 
-No exact public datasheet was verified for Innolux `P062CCA-AZ1/AZ2`, Samsung `AMS699VC01`, `FT9CJ`, the complete OLED 43-pin assembly, the final original-Switch LCD pinout or `RTD2172N`. Similar `AMS` model numbers and replacement panel IDs do not establish a shared DDIC, DSI initialization sequence, connector pinout or electrical substitute relationship with `AMS699VC01`. Generic AMOLED PMIC references remain useful context, but they do not replace the missing panel/DDIC documentation.
+- Samsung `AMS699VC01`;
+- Innolux `P062CCA-AZ1/AZ2`;
+- FT9CJ и FTM3BD56;
+- полной 43-pin OLED assembly;
+- окончательного LCD pinout Switch;
+- RTD2172N;
+- S2DOS04 как exact manufacturer datasheet.
+
+Найденные phone-board service schematics S2DOS04 полезны как pin/function context, но не заменяют оригинальный datasheet производителя.

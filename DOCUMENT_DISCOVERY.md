@@ -32,7 +32,7 @@
 
 ## 7. Audio
 
-Hardware inventory указывает Realtek `ALC5639`. Публичный exact datasheet для этой маркировки не подтверждён; найденные ALC5640/ALC5639 references считаются family/context material и не выдаются за точную спецификацию `ALC5639`.
+Hardware inventory указывает Realtek `ALC5639`. Exact datasheet Rev. 0.9961 найден и добавлен в [`datasheets/audio/`](datasheets/audio/). Близкие файлы ALC5640/ALC5645 не выдаются за другую модель и не используются как точная спецификация ALC5639.
 
 ## 8. Game card
 
@@ -62,4 +62,4 @@ Hardware inventory указывает Realtek `ALC5639`. Публичный exac
 
 ## Итог
 
-Каталог покрывает Erista, Mariko, Lite и OLED, а также Joy-Con, Pro Controller и dock-related components. Основные оставшиеся пробелы: Nintendo-specific Tegra variants, `M92T36`, `ALC5639`, `FT9CJ`, `S2DOS04`, точные OLED/Lite display modules, revision-specific LPDDR mappings и официальные game-card ASIC documents.
+Каталог покрывает Erista, Mariko, Lite и OLED, а также Joy-Con, Pro Controller и dock-related components. Основные оставшиеся пробелы: Nintendo-specific Tegra variants, `M92T36`, `FT9CJ`, `S2DOS04`, точные OLED/Lite display modules, revision-specific LPDDR mappings и официальные game-card ASIC documents.

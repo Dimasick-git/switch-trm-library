@@ -1,0 +1,52 @@
+# Очередь поиска Switch-документации
+
+Дата обновления: 16 декабря 2026 года.
+
+## Первый приоритет
+
+| Позиция | Платформы | Текущий статус | Следующая проверка |
+|---|---|---|---|
+| MAX77620AEWJ/HEWJ, MAX77621AEWI | HAC, HAD | Exact datasheet закрыт производителем или не найден публично | NVIDIA Jetson, Analog Devices, дата-код и package suffix |
+| M92T36/BM92T36 | HAC и связанные ревизии | Exact PDF не найден | Ревизии BM92Txx, ROHM product archive, repair evidence |
+| BM92T17, BM92T55, BD92B17 | Original Dock и OLED Dock | Exact PDF не найден | ROHM и старые каталоги, HDK/EVB application notes |
+| ALC5639 | HAC/HAD | Exact datasheet найден: Rev. 0.9961, 133 страницы | Добавлена точная PDF-копия; сверить package/date-code конкретной партии |
+| FT9CJ/FTM3BD56 | HAC/HAD/HDH/HEG | Exact vendor PDF не найден | TechInsights, FocalTech archive, 43-pin assembly |
+| AMS699VC01 | HEG | Exact panel datasheet не найден | Samsung Display, panel EDID/DDIC и FPC/connector evidence |
+| S2DOS04 | HEG-сопоставление | Есть только service-schematic context | Samsung exact electrical datasheet и package marking |
+| RTD2172N, RTL8154B | HEG Dock | Exact PDF не найден | Realtek и repair/manual catalog |
+| STM32P411/STM32P411-like marking | Платы контроллеров | Exact ST part number не подтверждён | Сверка top marking и ST family archives |
+
+## Следующий поиск
+
+- [ ] Официальный TRM Tegra X1 DP-07225-001 для всех известных revisions.
+- [ ] Nintendo-specific SoC ODNX02-A2 / ODNX10-A1 family documents.
+- [ ] Exact LPDDR4: K4F6E304HB-MGCH и K4U6E3S4AM-MGCJ.
+- [ ] Exact LPDDR4X: K4U6E3S4AA-MGCL/MGCR и Micron/Hynix связанные suffixes.
+- [ ] Lotus3 и game-card ASIC: B1633, B1834, B1921, B2049.
+- [ ] eMMC/e-NAND package и revision suffix для всех HAC/HAD/HDH/HEG партий.
+- [ ] Dock MCU, RTD2172N, RTL8154B, USB-PD и Ethernet BOM по revisions.
+- [ ] Joy-Con и Pro Controller MCU/sensor/charging documents.
+
+## Правила добавления файла
+
+1. Источник должен иметь техническое содержимое и проверяемый origin.
+2. Exact и family/candidate/reference должны храниться отдельно.
+3. Перед переименованием сверяются PDF metadata, cover text, SHA-256 и номер редакции.
+4. Повторный документ в другой редакции сохраняется только если revision влияет на электрические параметры.
+5. Карточки продавцов, изображения и неполные HTML не считаются datasheet.
+
+## Результаты продолженного поиска от 16 декабря 2026 года
+
+- Найден exact datasheet `Realtek ALC5639` Rev. 0.9961, 133 страницы. Добавлен локально и проверен визуально по титульной странице и SHA-256.
+- Найденные CYW4356/CG8674 и PI3USB30532 кандидаты имеют байт-в-байт совпадение с уже сохранёнными PDF в библиотеке и не добавляются повторно.
+- Проверены Ariat-Tech и Y-IC кандидаты для MAX77620AEWJ/MAX77621AEWI. Это распечатанные товарные карточки без vendor datasheet, поэтому они не добавлены в библиотеку.
+- Repair-архив `shinyquagsire23/switch-repair-docs` подтверждает M92T36 в KiCad-схеме, но не содержит его manufacturer datasheet.
+- Повторные exact-PDF поиска для M92T36, BM92T17, BM92T55, MAX77620AEWJ, MAX77621AEWI, BD92B17, RTD2172N, RTL8154B, S2DOS04, AMS699VC01 и FT9CJ не дали проверяемого vendor PDF.
+- Дополнительно проверены Common Crawl, Wayback CDX, Yandex/Bing/Yahoo/Brave, GitLab и новые GitHub repository-каталоги. Новых exact-текстовых PDF-captures не найдено.
+- Репозиторий `DavidWise01/the-switch` является live teardown/spec edition и не содержит локальных PDF-документов или ссылок на missing exact datasheets.
+- Проверены публичные GitHub-поиски для M92T36, MAX77620AEWJ, BD92B17, AMS699VC01 и S2DOS04. Exact vendor PDF не обнаружен.
+- Найден [публичный inventory Switchbrew](https://github.com/backupbrew/switchbrew): подтверждены ODNX02-A2, ODNX10-A1, Samsung memory, MAX77620AEWJ, ALC5639 и game-card markings B1633/B1834/B1921.
+- Найден [публичный repair schematic M92T36](https://github.com/shinyquagsire23/switch-repair-docs): файл содержит компонент на USB-C/controller участке и детальную KiCad-схему, но не является datasheet.
+- Найден каталог [Lotus3/MXIC game-card datasheets](https://github.com/RetroReversing/retroReversing/blob/master/pages/leaks/SwitchDataSheets.md). Схема хранит названия Lotus3, MX23J/16/32/64/128/256 и Lapis ROM документов, но публичные файлы не проверены как официальные manufacturer releases и не добавлены.
+- Проверены официальные vendor-направления Analog Devices, ROHM, Realtek и Samsung Display. Для перечисленных exact-позиций документация требует NDA, снята с публикации или не подтверждена публичной карточкой производителя.
+- Дополнительные exact-поиски для P062CCA, H26M62002JPR, KLMBG2JETD-B041 и MX23J32GL0 в индексах GitHub не дали нового проверяемого PDF.
