@@ -58,6 +58,7 @@
 - [`datasheets/interfaces/VIA_Labs_VL210_USB_3_Hub_Datasheet.pdf`](./datasheets/interfaces/VIA_Labs_VL210_USB_3_Hub_Datasheet.pdf)
 - [`datasheets/mcu/ST_STM32F038C6_Switch_Lite_MCU_Datasheet.pdf`](./datasheets/mcu/ST_STM32F038C6_Switch_Lite_MCU_Datasheet.pdf)
 - [`datasheets/mcu/ST_STM32F070RB_OLED_Dock_MCU_Datasheet.pdf`](./datasheets/mcu/ST_STM32F070RB_OLED_Dock_MCU_Datasheet.pdf)
+- [`datasheets/mcu/ST_STM32F048C6_MCU_Datasheet.pdf`](./datasheets/mcu/ST_STM32F048C6_MCU_Datasheet.pdf)
 - [`datasheets/mcu/ST_STM32L052C6_Pro_Controller_MCU_Datasheet.pdf`](./datasheets/mcu/ST_STM32L052C6_Pro_Controller_MCU_Datasheet.pdf)
 - [`datasheets/memory/INMYS_LPDDR4_Part_Number_Reference_2026.pdf`](./datasheets/memory/INMYS_LPDDR4_Part_Number_Reference_2026.pdf)
 - [`datasheets/memory/Micron_MT53B512M32D2NP_062_WTC_LPDDR4_Datasheet.pdf`](./datasheets/memory/Micron_MT53B512M32D2NP_062_WTC_LPDDR4_Datasheet.pdf)
@@ -72,6 +73,7 @@
 - [`datasheets/power/ADI_MAX8969_Mariko_5V_Boost_Datasheet.pdf`](./datasheets/power/ADI_MAX8969_Mariko_5V_Boost_Datasheet.pdf)
 - [`datasheets/power/Analog_MAX17047_MAX17050_Fuel_Gauge_Datasheet.pdf`](./datasheets/power/Analog_MAX17047_MAX17050_Fuel_Gauge_Datasheet.pdf)
 - [`datasheets/power/Analog_MAX77812_Datasheet.pdf`](./datasheets/power/Analog_MAX77812_Datasheet.pdf)
+- [`datasheets/power/Fairchild_ILC7082_ENXX_LDO_Datasheet_Candidate.pdf`](./datasheets/power/Fairchild_ILC7082_ENXX_LDO_Datasheet_Candidate.pdf)
 - [`datasheets/power/Nisshinbo_RP602Z_Part_Marking.pdf`](./datasheets/power/Nisshinbo_RP602Z_Part_Marking.pdf)
 - [`datasheets/power/Nisshinbo_RP602Z330C_Buck-Boost_Lite_Datasheet.pdf`](./datasheets/power/Nisshinbo_RP602Z330C_Buck-Boost_Lite_Datasheet.pdf)
 - [`datasheets/power/onsemi_FAN53528_RAM_Buck_Regulator_Datasheet.pdf`](./datasheets/power/onsemi_FAN53528_RAM_Buck_Regulator_Datasheet.pdf)
@@ -128,4 +130,3 @@
 - [`reference/Nintendo_Switch_HAC-001_FCC_Internal_Photos_2016.pdf`](./reference/Nintendo_Switch_HAC-001_FCC_Internal_Photos_2016.pdf)
 - [`reference/nvidia/NVIDIA_TK1_Compact_Development_Module_Schematic_602-7R375_Rev4.04.pdf`](./reference/nvidia/NVIDIA_TK1_Compact_Development_Module_Schematic_602-7R375_Rev4.04.pdf)
 - [`reference/Synacktiv_Fixing_Nintendo_Switch_for_Fun_and_Profit.pdf`](./reference/Synacktiv_Fixing_Nintendo_Switch_for_Fun_and_Profit.pdf)
-
