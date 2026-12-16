@@ -31,7 +31,7 @@
 | `MX23J32GL0ver16(B)_Apr22.pdf` | 435.70 KB | `ad3b8b7589ceb42e1a6bfec850692dac29786896578a306f39d52a431a0b3b2b` |
 | `MX23K64GL0ver14(B)_Apr27.pdf` | 359.86 KB | `2d19d8c02791f7753e772f0f5a4ef7a3afaf8fe2a2b749e18d8793b15ff4b829` |
 | `MX23K128GL0ver13(B)_Apr27.pdf` | 359.86 KB | `fecdb075d9bdba918fb39b0f21f5d04ae7678a3cdf9c9e10afed4dd35dbefac4` |
-| `MX23K256GL0ver11(B)_Apr27.pdf` | 359.99 KB | `1d4e9b2fc20105a7604de9ca26f028a9b6711b3da1645d1628f36adf9fdb2e9` |
+| `MX23K256GL0ver11(B)_Apr27.pdf` | 359.99 KB | `4c1d9eb2fc20105a7604de7ca26f028a9b6711b3da1645d1628f36adf9fdb2e9` |
 
 ## Lapis cards
 
