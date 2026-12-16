@@ -16,15 +16,15 @@
 
 - **LSM6DS3H — кандидат для IMU с top-mark SH641.** [Сохранённый кандидатный PDF](datasheets/sensors/LSM6DS3H_Candidate_for_SH641.pdf), Rev. 4, Feb. 2016. iFixit предлагает LSM6DS3H как вероятную идентификацию узла, а TechInsights указывает top-mark SH641; сам datasheet не связывает SH641 с LSM6DS3H. Не считать подтверждённым точным совпадением. [Архивная копия datasheet](https://www.alldatasheet.com/html-pdf/796180/STMICROELECTRONICS/LSM6DS3H/1945/1/LSM6DS3H.html).
 
-- **Samsung KLMxGxJENB-B041 eMMC.** [Сохранённая копия](datasheets/storage/Samsung_KLMxGxJENB_B041_eMMC_Datasheet.pdf), 28 страниц, eMMC 5.1 family document; в документе прямо указаны `KLMxGxJENB-B041` и `Samsung document`. Добавлен как локальная PDF-копия, не как открытый vendor PDF.
+- **Samsung KLMxGxJENB-B041 eMMC.** [PDF в репозитории](datasheets/storage/Samsung_KLMxGxJENB_B041_eMMC_Datasheet.pdf), 28 страниц, eMMC 5.1 family document; в документе прямо указаны `KLMxGxJENB-B041` и `Samsung document`. Это не открытый vendor PDF.
 
-- **Micron MT53D512M32D2DS-053 WT:D.** [Сохранённая копия](datasheets/memory/Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf), 304 страницы, unified LPDDR4/LPDDR4X family datasheet; содержит `MT53D512M32D2` и пометку `Micron document`. Добавлен как локальная PDF-копия.
+- **Micron MT53D512M32D2DS-053 WT:D.** [PDF в репозитории](datasheets/memory/Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf), 304 страницы, unified LPDDR4/LPDDR4X family datasheet; содержит `MT53D512M32D2` и пометку `Micron document`.
 
-- **Micron z42m family.** [Сохранённая копия](datasheets/memory/Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf), 296 страниц, LPDDR4X/LPDDR4 для `MT53E512M32D1`, `MT53E1G32D2`, `MT53E512M64D2`; содержит таблицу `WT:B/IT:B` и пометку `Micron document`. Добавлен как локальная PDF-копия.
+- **Micron z42m family.** [PDF в репозитории](datasheets/memory/Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf), 296 страниц, LPDDR4X/LPDDR4 для `MT53E512M32D1`, `MT53E1G32D2`, `MT53E512M64D2`; содержит таблицу `WT:B/IT:B` и пометку `Micron document`.
 
 ## Документ с ограничениями на распространение
 
-- **Samsung K4U6E3S4AA-MGCL.** Обнаружен exact suffix документ с конфиденциальной оговоркой Samsung о передаче и копировании. Он не включён в перечень доступных PDF; не распространять и не использовать без письменного разрешения.
+- **Samsung K4U6E3S4AA-MGCL.** Exact suffix PDF присутствует в репозитории и содержит конфиденциальную оговорку Samsung о передаче и копировании. Он помечен как **Restricted**; не распространять без письменного разрешения.
 
 ## Не удалось подтвердить точный документ
 

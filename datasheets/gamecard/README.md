@@ -43,4 +43,4 @@
 - `Lotus3_Riliability_ITEM_160201.pdf`
 - `Lotus3_Reliablility_Report_Tentative.pdf`
 
-Названия и inventory-хеши сохранены как audit trail gigaleak. Это не означает наличие PDF в локальном каталоге.
+Названия и inventory-хеши сохранены как audit trail gigaleak. Это не означает, что соответствующие PDF входят в репозиторий.
