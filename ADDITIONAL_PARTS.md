@@ -22,6 +22,8 @@
 
 - **Micron z42m family.** [PDF в репозитории](datasheets/memory/Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf), 296 страниц, LPDDR4X/LPDDR4 для `MT53E512M32D1`, `MT53E1G32D2`, `MT53E512M64D2`; содержит таблицу `WT:B/IT:B` и пометку `Micron document`.
 
+- **SK hynix H9HCNNNBPUMLHR-NLE/NME/NLI/NMI.** [Family PDF в репозитории](datasheets/memory/SK_hynix_H9HCNNNBPUMLHR_NxE_NxI_LPDDR4_Datasheet.pdf), 215 страниц, `Rev. 1.1 / Sep. 2016`, 16 Gb LPDDR4, 200-ball FBGA. Ordering table прямо содержит `-NLE` (DDR4-3200, −25…85 °C), `-NME` (DDR4-3733, −25…85 °C), `-NLI` и `-NMI` (−40…95 °C). Это exact identification reference для NLE, но общий `NxE/NxI` документ с пометкой `SK hynix Confidential`, а не NLE-only datasheet.
+
 ## Документ с ограничениями на распространение
 
 - **Samsung K4U6E3S4AA-MGCL.** Exact suffix PDF присутствует в репозитории и содержит конфиденциальную оговорку Samsung о передаче и копировании. Он помечен как **Restricted**; не распространять без письменного разрешения.
