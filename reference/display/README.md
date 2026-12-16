@@ -15,6 +15,7 @@
 - [TI TPS65633, SLVA774](../../datasheets/display/TI_SLVA774_TPS65633_AMOLED_Current_Application_Report.pdf) — 2-страничная семейная application note. Не заменяет restricted datasheet TPS65633B/BK и не доказывает эквивалентность S2DOS04.
 - [Toshiba TCR2EE48](../../datasheets/power/Toshiba_TCR2EE48_4N8_OLED_JoyCon_Rail_LDO_Datasheet.pdf) — fixed 4.8 В/200 мА, корпус ESV/SOT-553, marking `4N8`. Сопоставление с OLED left-Joy-Con rail основано на repair-источниках.
 - [ST FingerTip family brief](../../datasheets/display/ST_FingerTip_Family_Data_Brief_Candidate_for_FT9CJ.pdf) — общий family reference, но не datasheet маркировки FT9CJ или FTM3BD56.
+- [Raydium RM67295 AMOLED driver](../../datasheets/display/Raydium_RM67295_AMOLED_Driver_Datasheet.pdf) — 119-страничный generic DDIC datasheet с MIPI/OLED command set, manufacture command pages и `FE00h` page switch. Он относится к сторонней 5-дюймовой Startek-панели `KD050HDOIN116-C000-a` (`RM67295`), а не к штатному 7-дюймовому Switch OLED; для `AMS699VC01` это только сравнительный reference.
 
 ## Экстернал-сервисы и community-ссылки
 
