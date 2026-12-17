@@ -5,7 +5,7 @@
 | Раздел | Файлы в разделе |
 |---|---:|
 | [`trm/`](./trm/) | 13 |
-| [`datasheets/`](./datasheets/) | 90 |
+| [`datasheets/`](./datasheets/) | 92 |
 | [`reference/`](./reference/) | 16 |
 
 ## trm
@@ -71,6 +71,8 @@
 - [`datasheets/memory/Samsung_K4UBE3D4AA_MGCL_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Samsung_K4UBE3D4AA_MGCL_LPDDR4X_Datasheet.pdf)
 - [`datasheets/memory/Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf)
 - [`datasheets/memory/Samsung_K4U6E3S4AB_MGCL_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Samsung_K4U6E3S4AB_MGCL_LPDDR4X_Datasheet.pdf)
+- [`datasheets/memory/SK_hynix_H9HCNNNBKUMLXR_NEE_NEI_LPDDR4_Datasheet.pdf`](./datasheets/memory/SK_hynix_H9HCNNNBKUMLXR_NEE_NEI_LPDDR4_Datasheet.pdf)
+- [`datasheets/memory/SK_hynix_H54G56CYRBX247_LPDDR4_LPDDR4X_Datasheet.pdf`](./datasheets/memory/SK_hynix_H54G56CYRBX247_LPDDR4_LPDDR4X_Datasheet.pdf)
 - [`datasheets/memory/SK_hynix_H9HCNNN8KUMLHR_NxE_LPDDR4_Datasheet.pdf`](./datasheets/memory/SK_hynix_H9HCNNN8KUMLHR_NxE_LPDDR4_Datasheet.pdf)
 - [`datasheets/memory/SK_hynix_LPDDR_Products_List_2021.pdf`](./datasheets/memory/SK_hynix_LPDDR_Products_List_2021.pdf)
 - [`datasheets/memory/SK_hynix_H54G46CYRBX267_LPDDR4_LPDDR4X_Datasheet.pdf`](./datasheets/memory/SK_hynix_H54G46CYRBX267_LPDDR4_LPDDR4X_Datasheet.pdf)
