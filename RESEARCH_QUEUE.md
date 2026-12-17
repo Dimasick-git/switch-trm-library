@@ -20,12 +20,15 @@
 
 - [ ] Отсутствующая официальная ревизия Tegra X1 TRM DP-07225-001 v1.0: v1.3p и черновик Alpha/Beta уже сохранены в `trm/tegra-x1/`; ссылка NVIDIA на v1.0 возвращает 404. Искать только заново опубликованную или разрешённую к использованию копию.
 - [ ] Nintendo-specific SoC ODNX02-A2 / ODNX10-A1 family documents.
-- [ ] Exact LPDDR4: K4F6E304HB-MGCH и K4U6E3S4AM-MGCJ.
+- [x] Exact Switch marking и product specification `K4F6E304HB-MGCH`: PDF добавлен в `datasheets/memory/`; полный electrical/timing datasheet отдельно не найден.
+- [ ] Exact LPDDR4X: K4U6E3S4AM-MGCJ.
 - [ ] Exact LPDDR4X: найден документ `K4U6E3S4AA-MGCL` с явной конфиденциальной оговоркой Samsung; не копировать и не распространять без письменного разрешения. `MGCR` хранится отдельно и не заменяет его. Также проверить Micron/Hynix suffixes.
 - [ ] Lotus3 и game-card ASIC: B1633, B1834, B1921, B2049.
 - [ ] eMMC/e-NAND package и revision suffix для всех HAC/HAD/HDH/HEG партий.
 - [ ] Dock MCU, RTD2172N, RTL8154B, USB-PD и Ethernet BOM по revisions.
 - [ ] Joy-Con и Pro Controller MCU/sensor/charging documents.
+
+Для SK hynix `H9HCNNNBPUMLHR` suffix-поиск ведётся раздельно: `-NLE` — LPDDR4-3200, `-NME` — LPDDR4-3733, `-NLI/-NMI` — industrial −40…95 °C. `-NME` пока не подтверждён как заводская память Nintendo Switch; repair replacement и aftermarket upgrade не смешиваются с OEM factory parts.
 
 ## Правила добавления файла
 
@@ -38,6 +41,7 @@
 ## Результаты продолженного поиска от 16 декабря 2026 года
 
 - Найден exact datasheet `Realtek ALC5639` Rev. 0.9961, 133 страницы. Добавлен в репозиторий; титульная страница и SHA-256 проверены.
+- Найдена и скачана проверенная 2-страничная Samsung product specification `K4F6E304HB-MGCH`: exact part number, 16 Gb LPDDR4, x32, 3200 Mbps, 200FBGA, 1.1 V. Файл добавлен в `datasheets/memory/`, SHA-256 `cf32afa05282332789ee931ea0cbcf6b99451e63d408f94ee3d10c0e8a25e9e1`; TechInsights, iFixit и Switchbrew независимо подтверждают применение в ранней HAC.
 - Найденные CYW4356/CG8674 и PI3USB30532 кандидаты имеют байт-в-байт совпадение с уже сохранёнными PDF в библиотеке и не добавляются повторно.
 - Проверены Ariat-Tech и Y-IC кандидаты для MAX77620AEWJ/MAX77621AEWI. Это распечатанные товарные карточки без vendor datasheet, поэтому они не добавлены в библиотеку.
 - Repair-архив `shinyquagsire23/switch-repair-docs` подтверждает M92T36 в KiCad-схеме, но не содержит его manufacturer datasheet.
