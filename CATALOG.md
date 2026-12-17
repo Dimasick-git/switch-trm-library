@@ -5,8 +5,8 @@
 | Раздел | Файлы в разделе |
 |---|---:|
 | [`trm/`](./trm/) | 13 |
-| [`datasheets/`](./datasheets/) | 88 |
-| [`reference/`](./reference/) | 16 |
+| [`datasheets/`](./datasheets/) | 92 |
+| [`reference/`](./reference/) | 17 |
 
 ## trm
 
@@ -67,7 +67,6 @@
 - [`datasheets/memory/Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf)
 - [`datasheets/memory/Micron_200b_Z11M_Automotive_LPDDR4_LPDDR4X_Family_Datasheet.pdf`](./datasheets/memory/Micron_200b_Z11M_Automotive_LPDDR4_LPDDR4X_Family_Datasheet.pdf)
 - [`datasheets/memory/Samsung_K4F6E3S4HM_MGCJ_LPDDR4_Datasheet.pdf`](./datasheets/memory/Samsung_K4F6E3S4HM_MGCJ_LPDDR4_Datasheet.pdf)
-- [`datasheets/memory/Samsung_K4F6E304HB_MGCH_LPDDR4_Product_Spec.pdf`](./datasheets/memory/Samsung_K4F6E304HB_MGCH_LPDDR4_Product_Spec.pdf)
 - [`datasheets/memory/Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf)
 - [`datasheets/memory/Samsung_K4U6E3S4AB_MGCL_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Samsung_K4U6E3S4AB_MGCL_LPDDR4X_Datasheet.pdf)
 - [`datasheets/memory/SK_hynix_LPDDR_Products_List_2021.pdf`](./datasheets/memory/SK_hynix_LPDDR_Products_List_2021.pdf)
