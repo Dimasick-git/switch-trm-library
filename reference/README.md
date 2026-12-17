@@ -8,6 +8,7 @@
 - [`firmware/dock/`](firmware/dock/) — три Switchbrew dump-файла оригинального дока. Размеры и SHA-256 указаны в [firmware README](firmware/dock/README.md).
 - [`boardviews/`](boardviews/) — PCB/boardview-файлы для ревизий HAC, HAD, HDH и HEG с хешами и индексом моделей.
 - [`memory/Micron_PCN_33294_MT53E512M32D2NP_046_WTE_Replacement.pdf`](memory/Micron_PCN_33294_MT53E512M32D2NP_046_WTE_Replacement.pdf) — Micron PCN-33294, reference evidence для exact OLED LPDDR4 ordering part `MT53E512M32D2NP-046 WT:E`; это PCN, а не datasheet.
+- [`memory/Micron_PCN_34164_Z11N_LPDDR4_EOL.pdf`](memory/Micron_PCN_34164_Z11N_LPDDR4_EOL.pdf) — Micron PCN-34164 от 06.05.2021. Документ прямо идентифицирует affected family как LPDDR4 `Z11N` 556b/432b/200b и содержит exact `MT53E512M32D2NP-046 WT:E` в таблице affected parts; это lifecycle/reference evidence, а не datasheet. SHA-256: `e43214b417815c2878e6e622ed5fdaf75da4c945ceea37fc3d72aac356d33864`.
 
 ## Заявки FCC по моделям
 

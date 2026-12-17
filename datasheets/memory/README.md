@@ -13,6 +13,8 @@
 - [Micron MT53E512M32D1 / z42m](Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf) — 296-страничный family PDF с WT/IT и package/speed variant tables; не exact Switch part.
 - [Micron MT53D1024M32D4DT-046-WT:D](Micron_MT53D1024M32D4DT_046_WT_LPDDR4X_Datasheet.pdf) — 300-страничный 200-ball x32 LPDDR4/LPDDR4X family PDF, package `DT`, speed `-046`, temperature/revision `WT:D`; отдельный документ от DS/NP family, не exact Switch marking.
 - [Micron PCN-33294 exact WT:E evidence](../../reference/memory/Micron_PCN_33294_MT53E512M32D2NP_046_WTE_Replacement.pdf) — 1-страничный Micron Product Change Notification от 25.06.2019. В таблице прямо указано `MT53B512M32D2NP-062 WT:C` → `MT53E512M32D2NP-046 WT:E`. Это evidence для exact ordering part и replacement relation, а не datasheet или доказательство полного Z11N technical identity.
+- [Micron 200b Z11M automotive LPDDR4/LPDDR4X family](Micron_200b_Z11M_Automotive_LPDDR4_LPDDR4X_Family_Datasheet.pdf) — настоящий 306-страничный Micron family datasheet, Rev. H, 01/2021. Он покрывает `MT53D512M16D1`, `MT53D512M32D2` и `MT53D1024M32D4` в корпусах `DS`, а также их pinout, timing, electrical characteristics и ordering table. Это Z11M/`MT53D` family reference, не exact OLED `MT53E512M32D2NP-046 WT:E`.
+- [Micron PCN-34164 Z11N EOL evidence](../../reference/memory/Micron_PCN_34164_Z11N_LPDDR4_EOL.pdf) — настоящий 1-страничный PCN от 06.05.2021. Он прямо называет затронутое семейство `LPDDR4 (Z11N) 556b, 432b, and 200b`, перечисляет `MT53E512M32D2NP-046 WT:E` и соседние NP/WT:E позиции. Это manufacturer reference для Z11N identity и lifecycle, не technical datasheet.
 
 Полная сверка новых файлов, хешей, дубликатов и статусов находится в [COMPARISON.md](COMPARISON.md).
 

@@ -5,8 +5,8 @@
 | Раздел | Файлы в разделе |
 |---|---:|
 | [`trm/`](./trm/) | 13 |
-| [`datasheets/`](./datasheets/) | 84 |
-| [`reference/`](./reference/) | 15 |
+| [`datasheets/`](./datasheets/) | 85 |
+| [`reference/`](./reference/) | 16 |
 
 ## trm
 
@@ -65,6 +65,7 @@
 - [`datasheets/memory/Micron_MT53D1024M32D4DT_046_WT_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Micron_MT53D1024M32D4DT_046_WT_LPDDR4X_Datasheet.pdf)
 - [`datasheets/memory/Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf)
 - [`datasheets/memory/Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Micron_MT53E512M32D1_Z42M_LPDDR4X_Datasheet.pdf)
+- [`datasheets/memory/Micron_200b_Z11M_Automotive_LPDDR4_LPDDR4X_Family_Datasheet.pdf`](./datasheets/memory/Micron_200b_Z11M_Automotive_LPDDR4_LPDDR4X_Family_Datasheet.pdf)
 - [`datasheets/memory/Samsung_K4F6E3S4HM_MGCJ_LPDDR4_Datasheet.pdf`](./datasheets/memory/Samsung_K4F6E3S4HM_MGCJ_LPDDR4_Datasheet.pdf)
 - [`datasheets/memory/Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf)
 - [`datasheets/memory/SK_hynix_LPDDR_Products_List_2021.pdf`](./datasheets/memory/SK_hynix_LPDDR_Products_List_2021.pdf)
@@ -123,6 +124,7 @@
 - [`reference/boardviews/SWITCH_Lite-HDH-CPU-02_PCB_Layer.pcb`](./reference/boardviews/SWITCH_Lite-HDH-CPU-02_PCB_Layer.pcb)
 - [`reference/boardviews/SWITCH_OLED-HEG-CPU-01_PCB_Layer.pcb`](./reference/boardviews/SWITCH_OLED-HEG-CPU-01_PCB_Layer.pcb)
 - [`reference/memory/Micron_PCN_33294_MT53E512M32D2NP_046_WTE_Replacement.pdf`](./reference/memory/Micron_PCN_33294_MT53E512M32D2NP_046_WTE_Replacement.pdf)
+- [`reference/memory/Micron_PCN_34164_Z11N_LPDDR4_EOL.pdf`](./reference/memory/Micron_PCN_34164_Z11N_LPDDR4_EOL.pdf)
 - [`reference/display/FCC_BKEHEG001_Internal_Photos_5337295.pdf`](./reference/display/FCC_BKEHEG001_Internal_Photos_5337295.pdf)
 - [`reference/firmware/dock/Dock.2M.bin`](./reference/firmware/dock/Dock.2M.bin)
 - [`reference/firmware/dock/Dock.512K.bin`](./reference/firmware/dock/Dock.512K.bin)
