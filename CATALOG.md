@@ -5,7 +5,7 @@
 | Раздел | Файлы в разделе |
 |---|---:|
 | [`trm/`](./trm/) | 13 |
-| [`datasheets/`](./datasheets/) | 86 |
+| [`datasheets/`](./datasheets/) | 87 |
 | [`reference/`](./reference/) | 16 |
 
 ## trm
@@ -68,6 +68,7 @@
 - [`datasheets/memory/Micron_200b_Z11M_Automotive_LPDDR4_LPDDR4X_Family_Datasheet.pdf`](./datasheets/memory/Micron_200b_Z11M_Automotive_LPDDR4_LPDDR4X_Family_Datasheet.pdf)
 - [`datasheets/memory/Samsung_K4F6E3S4HM_MGCJ_LPDDR4_Datasheet.pdf`](./datasheets/memory/Samsung_K4F6E3S4HM_MGCJ_LPDDR4_Datasheet.pdf)
 - [`datasheets/memory/Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf)
+- [`datasheets/memory/Samsung_K4U6E3S4AB_MGCL_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Samsung_K4U6E3S4AB_MGCL_LPDDR4X_Datasheet.pdf)
 - [`datasheets/memory/SK_hynix_LPDDR_Products_List_2021.pdf`](./datasheets/memory/SK_hynix_LPDDR_Products_List_2021.pdf)
 - [`datasheets/memory/SK_hynix_H54G46CYRBX267_LPDDR4_LPDDR4X_Datasheet.pdf`](./datasheets/memory/SK_hynix_H54G46CYRBX267_LPDDR4_LPDDR4X_Datasheet.pdf)
 - [`datasheets/power/ABLIC_S-1318_Pro_Controller_LDO_Datasheet.pdf`](./datasheets/power/ABLIC_S-1318_Pro_Controller_LDO_Datasheet.pdf)
