@@ -15,17 +15,17 @@
 | `SK_hynix_H9HCNNNBPUMLHR_NxE_NxI_LPDDR4_Datasheet.pdf` | `H9HCNNNBPUMLHR-NxE/NxI`, включая exact `-NLE` | 16 Gb LPDDR4, 200-ball FBGA; `-NLE` = DDR4-3200, −25…85 °C; `-NME` = DDR4-3733, −25…85 °C; `-NLI/-NMI` = −40…95 °C | Exact NLE ordering row прямо напечатана в SK hynix family document; это reference для Switch DRAM identification, но не доказательство конкретной платы | **exact marking / family datasheet**, `SK hynix Confidential`; SHA-256 `1b44d335515a4a1fe92e69206960ebb5a3678b6c4290961dabd7064f09470f9c` |
 | `SK_hynix_H54G46CYRBX267_LPDDR4_LPDDR4X_Datasheet.pdf` | Exact `H54G46CYRBX267` | 2 GB, 2CH 1CS, LPDDR4/LPDDR4X, 4266 Mbps, 200-ball FBGA, −25…85 °C | Exact ordering row и полный register/timing/electrical/ballout материал; Switch-board placement не заявляется | **exact vendor datasheet**, `SK hynix Confidential`; SHA-256 `160b0853e603944c88d6044360fef2530dd60ed45aa1810d51286cc0d1cd2ea6` |
 | `Samsung_K4F6E3S4HM_MGCJ_LPDDR4_Datasheet.pdf` | `K4F6E3S4HM-MGCJ` | 16 Gb LPDDR4 | Samsung LPDDR4 family reference; не exact ранний `K4F6E304HB-MGCH` | **family/near** |
-| `Micron_MT53B512M32D2NP_062_WTC_LPDDR4_Datasheet.pdf` | `MT53B512M32D2NP-062:WT:C` | 16 Gb LPDDR4, 200-WFBGA | Exact part number из одного из публичных Switch hardware inventories | **exact marking / distributor PDF** |
+| `Micron_MT53B512M32D2NP_062_WTC_LPDDR4_Datasheet.pdf` | `MT53B512M32D2NP-062 WT:C` | 16 Gb LPDDR4, 200-WFBGA; 278 страниц; electrical и AC/CA/DQ timing tables | SwitchBrew Hardware прямо указывает exact part для стандартных retail HAC-CPU плат | **exact ordering / Micron technical family datasheet**; SHA-256 `10c01181f0938fea63374a1da04ed625edae4090cdbb2f58939f3a75758b656b` |
 
 ## Проверка дубликатов
 
 - Удалён байт-в-байт дубликат `Samsung_KLMBG2JENB_B041_eMMC_Datasheet.pdf`; в каталоге оставлен canonical `Samsung_KLMxGxJENB_B041_eMMC_Datasheet.pdf`. SHA-256 сохранённого PDF: `7f70c6a5324b88786a00763ecd19c270c8cd853d6f2225a7d2ddbe802b74804d`.
-- Новые LPDDR-файлы имеют разные SHA-256 и разные содержательные документы.
+- Новые LPDDR-файлы имеют разные SHA-256 и разные содержательные документы. Старый 3-страничный DiGi product sheet для `MT53B512M32D2NP-062 WT:C` заменён 278-страничным Micron technical family datasheet; это содержательная замена, а не добавление дубликата.
 - Exact PDF `K4U6E3S4AA-MGCL` присутствует в репозитории и помечен как **Restricted** из-за ограничений на распространение. Новый SK hynix PDF содержит exact `H9HCNNNBPUMLHR-NLE` в ordering table, но является общим `NxE/NxI` family document с пометкой `SK hynix Confidential`; `MGCR`, `MT53D...`, `MT53E...` и остальные catalog/reference документы остаются отдельными.
 
 ## Практический вывод по ревизиям
 
 - **Erista/HAC-001:** exact официальный PDF для Samsung `K4F6E304HB-MGCH` не включён в репозиторий; найденная Arrow-ссылка не подтверждает доступность самого файла.
 - **Mariko/Lite/OLED:** exact `K4U6E3S4AA-MGCL` PDF присутствует в репозитории, но имеет конфиденциальную оговорку и помечен как **Restricted**. `MGCR` остаётся отдельным near/family документом и не заменяет `MGCL`.
-- **Micron:** `MT53B512M32D2NP-062:WT:C` — exact part document, а `MT53D...`/`MT53E...` — полезные family documents для анализа других DRAM IDs.
+- **Micron:** `MT53B512M32D2NP-062 WT:C` — exact ordering row в настоящем 278-страничном Micron technical family datasheet; `MT53D...`/`MT53E...` — отдельные family documents для анализа других DRAM IDs.
 - **SK hynix:** exact `H9HCNNNBPUMLHR-NLE` подтверждён строкой ordering information в family datasheet `NxE/NxI`; отдельного NLE-only PDF не найдено. `-NLE` нельзя смешивать с `-NME`, `-NLI` или `-NMI`.
