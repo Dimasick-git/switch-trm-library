@@ -127,3 +127,5 @@
 
 
 - [Сервисные схемы Samsung S2DOS04](datasheets/display/Samsung_SM-A520F_S2DOS04_OLED_Display_Service_Schematic.pdf) — две независимые схемы phone-board для SM-A520F и SM-A530F с явным названием `S2DOS04` в OLED/display power section. Второй companion-файл: [SM-A530F](datasheets/display/Samsung_SM-A530F_S2DOS04_OLED_Display_Service_Schematic.pdf). Это родственные service schematics, а не exact datasheet S2DOS04. Источники: [SM-A520F](https://www.tamiraat.com/_static/repository/other/1398/11/07/jaqjlusx.siv.pdf) и [SM-A530F](https://raw.githubusercontent.com/bizoonydb/db/main/SM-A530F_sch.pdf).
+
+- [iFixit Nintendo Switch Lite teardown](reference/teardown/Nintendo_Switch_Lite_iFixit_Teardown.pdf) — public teardown PDF, not a datasheet. Step 8 directly labels `ODNX10-A1`, `K4U6E3S4AM-MGCJ`, `KLMBG2JETD-B041`, `MAX77620HEWJ`, `BM92T10MWV-Z`, `STM32F038C6`, `ST21NFCD`, `ALC5639` and `CYW4356`; it is retained as `teardown/repair/reference` for hardware identity. Source: https://documents.cdn.ifixit.com/pdf/ifixit/guide_126223_en.pdf.

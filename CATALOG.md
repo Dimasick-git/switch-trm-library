@@ -6,7 +6,7 @@
 |---|---:|
 | [`trm/`](./trm/) | 13 |
 | [`datasheets/`](./datasheets/) | 92 |
-| [`reference/`](./reference/) | 17 |
+| [`reference/`](./reference/) | 18 |
 
 ## trm
 
@@ -138,3 +138,4 @@
 - [`reference/Nintendo_Switch_HAC-001_FCC_Internal_Photos_2016.pdf`](./reference/Nintendo_Switch_HAC-001_FCC_Internal_Photos_2016.pdf)
 - [`reference/nvidia/NVIDIA_TK1_Compact_Development_Module_Schematic_602-7R375_Rev4.04.pdf`](./reference/nvidia/NVIDIA_TK1_Compact_Development_Module_Schematic_602-7R375_Rev4.04.pdf)
 - [`reference/Synacktiv_Fixing_Nintendo_Switch_for_Fun_and_Profit.pdf`](./reference/Synacktiv_Fixing_Nintendo_Switch_for_Fun_and_Profit.pdf)
+- [`reference/teardown/Nintendo_Switch_Lite_iFixit_Teardown.pdf`](./reference/teardown/Nintendo_Switch_Lite_iFixit_Teardown.pdf)
