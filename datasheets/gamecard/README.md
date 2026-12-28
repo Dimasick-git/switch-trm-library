@@ -2,6 +2,10 @@
 
 Этот раздел фиксирует документы, связанные с Nintendo Switch Game Card. Основной каталог gigaleak-содержимого описан в [RetroReversing archive index](https://www.retroreversing.com/switch-game-card-data-sheets), а машинный inventory доступен в публичном [N repository](https://github.com/bowsersbigbeanburrito/N).
 
+## Switch Lite candidate marking
+
+`B1913 GCBRG HAC STD T1056719A1` отмечена в публичном iFixit teardown Switch Lite как вероятный secure MCU в game-card-related context. Производитель, точный part number и electrical datasheet не подтверждены; это только board-level candidate/reference, не exact game-card ASIC document. [iFixit Lite teardown](../../reference/teardown/Nintendo_Switch_Lite_iFixit_Teardown.pdf)
+
 ## Lotus3 bridge ASIC
 
 Найдены три версии preliminary bridge-ASIC specification:

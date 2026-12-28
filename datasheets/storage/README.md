@@ -11,6 +11,8 @@
 | [`SKHynix_H26M62002JPR_eMMC_Datasheet.pdf`](SKHynix_H26M62002JPR_eMMC_Datasheet.pdf) | Datasheet или TRM | 2,8 MB |
 | [`Toshiba_FAB_eMMC_Product_List.pdf`](Toshiba_FAB_eMMC_Product_List.pdf) | Семейный или кандидата | 0,1 MB |
 
+`KLMBG2JETD-B041` прямо указана в Switch Lite teardown как 32 GB eMMC. Официальная [Samsung product page](https://www.samsung.com/semiconductor/estorage/emmc/KLMBG2JETD-B041/) подтверждает JETD-B041 eMMC 5.1 family и основные package/interface parameters, но не заменяет exact PDF на конкретный package/revision `-B041`.
+
 ## Правила использования
 
 - Файлы в этом разделе сопоставлены с публичными маркировками и rev-источниками только на основании имени и технического каталога.

@@ -66,6 +66,10 @@
 
 - **ST21NFCD — NFC Switch Lite.** [Сохранённый data brief ST](datasheets/wireless/ST_ST21NFCD_Lite_NFC_Data_Brief.pdf), DocID030297, Rev. 2, Feb. 2017, 3 страницы. Маркировку даёт iFixit; Switchbrew указывает для Lite NFC-чип с маркировкой `NFCDDR A92089 19`, вероятно это тот же компонент. Полного datasheet в открытых источниках нет. [Страница ST](https://www.st.com/en/secure-mcus/st21nfcd.html).
 
+- **MAX77620HEWJ — primary PMIC Switch Lite.** Маркировка `MAX77620HEWJ` прямо указана в iFixit teardown HDH-CPU-02. Общая ссылка Analog Devices на семейство `MAX77620` сохранена в [SOURCES.md](SOURCES.md), но exact electrical datasheet с покрытием Nintendo suffix `HEWJ` публично не подтверждён. Торговые карточки Y-IC/Ariat-Tech не считаются datasheet и в библиотеку не добавляются. [iFixit Lite teardown](reference/teardown/Nintendo_Switch_Lite_iFixit_Teardown.pdf).
+
+- **B1913 GCBRG HAC STD T1056719A1 — candidate secure/game-card MCU marking.** Маркировка видна в iFixit teardown Switch Lite и описана там как вероятный secure MCU. Производитель, точный part number и electrical datasheet не подтверждены; запись хранится только как candidate/reference и не выдаётся за exact ASIC document. [iFixit Lite teardown](reference/teardown/Nintendo_Switch_Lite_iFixit_Teardown.pdf).
+
 - **ABLIC S-1318 — LDO-регулятор Pro Controller (маркировка `D1878`).** [Сохранённый datasheet ABLIC](datasheets/power/ABLIC_S-1318_Pro_Controller_LDO_Datasheet.pdf), Rev. 1.3, 2023, 42 страницы. Серия выпускается в корпусе HSNT-4(1010), который указывает Switchbrew; таблицы маркировок в datasheet нет, поэтому сопоставление `D1878` ↔ S-1318 дано только по Switchbrew. [Официальный PDF](https://www.ablic.com/en/doc/datasheet/voltage_regulator/S1318_E.pdf).
 
 ### PDF для док-станции

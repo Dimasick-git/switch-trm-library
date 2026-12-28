@@ -36,7 +36,7 @@ Hardware inventory указывает Realtek `ALC5639`. Exact datasheet Rev. 0.
 
 ## 8. Game card
 
-Для game-card ASIC встречаются Nintendo markings `B1633`, `B1834`, `B1921` и `B2049`, а также обозначение Lotus3. Публичный exact datasheet/TRM по этим ASIC не подтверждён. В `datasheets/gamecard/README.md` собраны доступные reference links и границы подтверждения.
+Для game-card ASIC встречаются Nintendo markings `B1633`, `B1834`, `B1921` и `B2049`, а также обозначение Lotus3. Публичный exact datasheet/TRM по этим ASIC не подтверждён. В Switch Lite teardown дополнительно указана candidate marking `B1913 GCBRG HAC STD T1056719A1`, но её manufacturer и точный part number не подтверждены. В `datasheets/gamecard/README.md` собраны доступные reference links и границы подтверждения.
 
 ## 10. Boardview и PCB references
 
