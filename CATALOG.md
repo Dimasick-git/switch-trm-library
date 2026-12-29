@@ -6,7 +6,7 @@
 |---|---:|
 | [`trm/`](./trm/) | 13 |
 | [`datasheets/`](./datasheets/) | 93 |
-| [`reference/`](./reference/) | 19 |
+| [`reference/`](./reference/) | 20 |
 
 ## trm
 
@@ -141,3 +141,4 @@
 - [`reference/Synacktiv_Fixing_Nintendo_Switch_for_Fun_and_Profit.pdf`](./reference/Synacktiv_Fixing_Nintendo_Switch_for_Fun_and_Profit.pdf)
 - [`reference/teardown/Nintendo_Switch_Lite_iFixit_Teardown.pdf`](./reference/teardown/Nintendo_Switch_Lite_iFixit_Teardown.pdf)
 - [`reference/gamecard/Lotus3_BridgeASIC_Specification_Reconstructed_Page_Captures.pdf`](./reference/gamecard/Lotus3_BridgeASIC_Specification_Reconstructed_Page_Captures.pdf)
+- [`reference/MAX77620_MAX77621_Switch_I2C_Pinout_Research.md`](./reference/MAX77620_MAX77621_Switch_I2C_Pinout_Research.md)
