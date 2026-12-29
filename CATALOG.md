@@ -5,7 +5,7 @@
 | Раздел | Файлы в разделе |
 |---|---:|
 | [`trm/`](./trm/) | 13 |
-| [`datasheets/`](./datasheets/) | 92 |
+| [`datasheets/`](./datasheets/) | 93 |
 | [`reference/`](./reference/) | 18 |
 
 ## trm
@@ -30,6 +30,7 @@
 - [`datasheets/audio/ROHM_BD27400GUL_Joy-Con_Speaker_Amplifier_Datasheet.pdf`](./datasheets/audio/ROHM_BD27400GUL_Joy-Con_Speaker_Amplifier_Datasheet.pdf)
 - [`datasheets/connectors/Molex_5009130302_eMMC_Connector_Part_Detail.pdf`](./datasheets/connectors/Molex_5009130302_eMMC_Connector_Part_Detail.pdf)
 - [`datasheets/display/AUO_A062EAN01.0_Customer_Approval_Sheet_Candidate.pdf`](./datasheets/display/AUO_A062EAN01.0_Customer_Approval_Sheet_Candidate.pdf)
+- [`datasheets/display/Amelin_E555HBM2_AMOLED_Panel_Reference_Candidate.pdf`](./datasheets/display/Amelin_E555HBM2_AMOLED_Panel_Reference_Candidate.pdf)
 - [`datasheets/display/Kinetic_STDP2550_Rev03b_Datasheet.pdf`](./datasheets/display/Kinetic_STDP2550_Rev03b_Datasheet.pdf)
 - [`datasheets/display/Realtek_RTD2171U_C2HDMI_Reference_Design.pdf`](./datasheets/display/Realtek_RTD2171U_C2HDMI_Reference_Design.pdf)
 - [`datasheets/display/Raydium_RM67295_AMOLED_Driver_Datasheet.pdf`](./datasheets/display/Raydium_RM67295_AMOLED_Driver_Datasheet.pdf)
