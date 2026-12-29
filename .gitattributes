@@ -1,0 +1,13 @@
+# Hardware artifacts are binary and should not be rendered as text diffs.
+*.pdf binary
+*.pcb binary
+*.bin binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+
+# Keep Markdown and GitHub metadata reviewable as text.
+*.md text
+*.yml text
+*.yaml text

@@ -15,6 +15,8 @@
 | [`DOCUMENT_DISCOVERY.md`](DOCUMENT_DISCOVERY.md) | Отчёт расширенного поиска |
 | [`POWER_CHARGING_DISCOVERY.md`](POWER_CHARGING_DISCOVERY.md) | Питание, USB-C и зарядка |
 | [`RESEARCH_QUEUE.md`](RESEARCH_QUEUE.md) | Очередь продолжения поиска и exact-кандидатов |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Правила добавления документов и Pull Request review |
+| [`SECURITY.md`](SECURITY.md) | Секреты, персональные данные и чувствительные материалы |
 
 ## Структура библиотеки
 
@@ -42,7 +44,10 @@ reference/
 ├── boardviews/     PCB/boardview-файлы
 ├── firmware/dock/  оригинальные firmware dumps
 ├── nvidia/         посторонний TK1 reference
-└── display/        внешний LCD/OLED context
+├── display/        внешний LCD/OLED context
+├── power/          PMIC и power reverse engineering
+├── repair/         repair/reverse-engineering documents
+└── ...             FCC, Joy-Con, gamecard, memory и teardown
 ```
 
 ## Статусы документов
@@ -53,6 +58,10 @@ reference/
 - **Reference** — repair, FCC, boardview или schematic-контекст, не являющийся datasheet производителя.
 
 Кандидатные и неподтверждённые позиции перечислены в [SOURCES.md](SOURCES.md) и не смешиваются с exact-документами.
+
+## Публичные contributions
+
+Новые материалы принимаются через Issues и Pull Requests по правилам [CONTRIBUTING.md](CONTRIBUTING.md). Все изменения требуют ревью владельца репозитория; `.github/CODEOWNERS` назначает `Dimasick-git` reviewer для каждого пути. Для защиты `main` в настройках GitHub также включается branch protection с запретом прямого push, force-push и удаления ветки.
 
 ## Покрытие платформ
 
