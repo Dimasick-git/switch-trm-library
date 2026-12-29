@@ -6,7 +6,7 @@
 |---|---:|
 | [`trm/`](./trm/) | 13 |
 | [`datasheets/`](./datasheets/) | 93 |
-| [`reference/`](./reference/) | 18 |
+| [`reference/`](./reference/) | 19 |
 
 ## trm
 
@@ -140,3 +140,4 @@
 - [`reference/nvidia/NVIDIA_TK1_Compact_Development_Module_Schematic_602-7R375_Rev4.04.pdf`](./reference/nvidia/NVIDIA_TK1_Compact_Development_Module_Schematic_602-7R375_Rev4.04.pdf)
 - [`reference/Synacktiv_Fixing_Nintendo_Switch_for_Fun_and_Profit.pdf`](./reference/Synacktiv_Fixing_Nintendo_Switch_for_Fun_and_Profit.pdf)
 - [`reference/teardown/Nintendo_Switch_Lite_iFixit_Teardown.pdf`](./reference/teardown/Nintendo_Switch_Lite_iFixit_Teardown.pdf)
+- [`reference/gamecard/Lotus3_BridgeASIC_Specification_Reconstructed_Page_Captures.pdf`](./reference/gamecard/Lotus3_BridgeASIC_Specification_Reconstructed_Page_Captures.pdf)
