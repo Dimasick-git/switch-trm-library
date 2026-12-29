@@ -8,7 +8,7 @@
 2. Pin Configurations: полная распиновка корпуса CSP48 6×8.
 3. Pin Description и Block Diagram: электрические свойства выводов, eMMC I/F, FIFO, Card Memory I/F, Cortex-M3, ROM, OTP, instruction RAM и random seed generator.
 
-Это **не байтовая копия исходного leaked PDF**: оригинальный файл Lotus3 revision 1.0/1.1/1.2 пока не получен, а 4PDA-зеркала отдают anti-bot HTML вместо `%PDF-`. Поэтому файл назван `Reconstructed_Page_Captures`, а не exact/original datasheet. Его назначение — сохранить техническое содержимое утраченных страниц и сделать его проверяемым внутри приватной библиотеки.
+Это **не байтовая копия исходного leaked PDF**: оригинальный файл Lotus3 revision 1.0/1.1/1.2 пока не получен, а 4PDA-зеркала отдают anti-bot HTML вместо `%PDF-`. Поэтому файл назван `Reconstructed_Page_Captures`, а не exact/original datasheet. Его назначение — сохранить техническое содержимое утраченных страниц и сделать provenance проверяемым в публичной библиотеке. Статус reconstructed не означает подтверждённое право на дальнейшее распространение исходного leaked документа.
 
 ### Проверка
 

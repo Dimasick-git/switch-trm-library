@@ -4,7 +4,7 @@
 
 ## Локальные документы
 
-- [Спецификация AUO A062EAN01.0](../../datasheets/display/AUO_A062EAN01.0_Customer_Approval_Sheet_Candidate.pdf) — 24 страницы, LCD 6.2 дюйма, 1280×720, 4-lane MIPI DSI. Розничная копия candidate-соглашения; не подтверждено, что она покрывает все серийные панели HAC-001. SHA-256: `216c7b1c30c3539d38d4c5ba7b0ca25fb90c4216b19a86bf9f3e03eb94e0ba24`.
+- [Спецификация AUO A062EAN01.0](../../reference/candidates/AUO_A062EAN01.0_Customer_Approval_Sheet_Candidate.pdf) — 24 страницы, LCD 6.2 дюйма, 1280×720, 4-lane MIPI DSI. Розничная копия candidate-соглашения; не подтверждено, что она покрывает все серийные панели HAC-001. SHA-256: `216c7b1c30c3539d38d4c5ba7b0ca25fb90c4216b19a86bf9f3e03eb94e0ba24`.
 - [Контекст FocalTech FT5x06](../../datasheets/touch/FocalTech_FT5x06_Touch_Controller_Context_Datasheet.pdf) — 21 страница, generic FT5206/FT5306/FT5406. Это не datasheet FT9CJ и не доказательство совместимости конкретной панели Switch.
 - [FCC HEG001, внутренние фото](FCC_BKEHEG001_Internal_Photos_5337295.pdf) — четыре страницы, публичный exhibit с компонентным расположением OLED-модели. SHA-256: `d09803ff083b25ed82da33ac8427b5af483ecdee35f3156e1ee6b3dda93b1936`. Документ не является схемой или datasheet панели.
 
@@ -14,7 +14,7 @@
 - [TI TPS65137A](../../datasheets/display/TI_TPS65137A_AMOLED_EVM_Reference.pdf) — generic positive/negative rail и ripple reference. Значения не следует считать целевыми параметрами OLED-панели Switch.
 - [TI TPS65633, SLVA774](../../datasheets/display/TI_SLVA774_TPS65633_AMOLED_Current_Application_Report.pdf) — 2-страничная семейная application note. Не заменяет restricted datasheet TPS65633B/BK и не доказывает эквивалентность S2DOS04.
 - [Toshiba TCR2EE48](../../datasheets/power/Toshiba_TCR2EE48_4N8_OLED_JoyCon_Rail_LDO_Datasheet.pdf) — fixed 4.8 В/200 мА, корпус ESV/SOT-553, marking `4N8`. Сопоставление с OLED left-Joy-Con rail основано на repair-источниках.
-- [ST FingerTip family brief](../../datasheets/display/ST_FingerTip_Family_Data_Brief_Candidate_for_FT9CJ.pdf) — общий family reference, но не datasheet маркировки FT9CJ или FTM3BD56.
+- [ST FingerTip family brief](../../reference/candidates/ST_FingerTip_Family_Data_Brief_Candidate_for_FT9CJ.pdf) — общий family reference, но не datasheet маркировки FT9CJ или FTM3BD56.
 - [Raydium RM67295 AMOLED driver](../../datasheets/display/Raydium_RM67295_AMOLED_Driver_Datasheet.pdf) — 119-страничный generic DDIC datasheet с MIPI/OLED command set, manufacture command pages и `FE00h` page switch. Он относится к сторонней 5-дюймовой Startek-панели `KD050HDOIN116-C000-a` (`RM67295`), а не к штатному 7-дюймовому Switch OLED; для `AMS699VC01` это только сравнительный reference.
 
 ## Экстернал-сервисы и community-ссылки

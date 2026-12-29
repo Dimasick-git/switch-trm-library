@@ -1,6 +1,6 @@
 # Nintendo Switch Hardware Documentation Library
 
-Локальная библиотека технических материалов для аппаратных ревизий Nintendo Switch: Tegra X1, платы HAC/HAD/HDH/HEG, Joy-Con, Pro Controller, док-станции и связанные компоненты.
+Публичная исследовательская библиотека технических материалов для аппаратных ревизий Nintendo Switch: Tegra X1, платы HAC/HAD/HDH/HEG, Joy-Con, Pro Controller, док-станции и связанные компоненты.
 
 ## Быстрый вход
 
@@ -43,6 +43,7 @@ datasheets/
 
 reference/
 ├── boardviews/     PCB/boardview-файлы
+├── candidates/     nearby-part и candidate documents
 ├── firmware/dock/  оригинальные firmware dumps
 ├── nvidia/         посторонний TK1 reference
 ├── display/        внешний LCD/OLED context
