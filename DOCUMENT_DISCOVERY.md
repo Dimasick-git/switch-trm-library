@@ -54,6 +54,8 @@ Hardware inventory указывает Realtek `ALC5639`. Exact datasheet Rev. 0.
 
 В display index собраны `AUO A062EAN01.0`, `FT5x06`, `ST FingerTip`, `AMS699VC01` marking references, OLED PMIC references и FPC connector information. Полные публичные datasheet для `Innolux P062CCA-AZ1/AZ2`, `Samsung AMS699VC01`, exact `FT9CJ` и `S2DOS04` не подтверждены.
 
+Повторная проверка исходников `Metis` обнаружила более точные обозначения touch-контроллера: комментарий драйвера прямо называет `FTM4CD60DA1BE` и `FTM4CD50TA1BE` контроллерами сенсорного экрана Nintendo Switch семейства ST FingerTip. Это board/software evidence для двух order-code-like вариантов и уточнение старой записи `FT9CJ`/`FTM3BD56`, но не заменяет проверенный vendor datasheet: публичного PDF именно для этих двух suffix не найдено. В библиотеке уже есть только семейный ST FingerTip Data Brief, поэтому новый файл не добавлялся.
+
 ## 11. Правило проверки новых файлов
 
 Каждый новый PDF проходит четыре проверки: валидность PDF, part number и технический текст, SHA-256 против всего каталога и проверка на повторяющиеся family/revision documents. HTML-страницы, карточки продавцов и неполные загрузки не добавляются как datasheet.
