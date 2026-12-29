@@ -17,6 +17,7 @@
 | [`RESEARCH_QUEUE.md`](RESEARCH_QUEUE.md) | Очередь продолжения поиска и exact-кандидатов |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Правила добавления документов и Pull Request review |
 | [`SECURITY.md`](SECURITY.md) | Секреты, персональные данные и чувствительные материалы |
+| [`LICENSE.md`](LICENSE.md) | Лицензия собственных notes и права на сторонние artifacts |
 
 ## Структура библиотеки
 
