@@ -87,7 +87,7 @@ I²C-связь для перечисленных PMIC в Switch подтвер�
 
 ## Component / platform mapping
 
-[Switchbrew Hardware](https://switchbrew.org/wiki/Hardware) связывает Erista HAC-001 с `MAX77620AEWJ` и двумя `MAX77621AEWI`, а Mariko HAC-001(-01), Lite и OLED — с `MAX77620HEWJ` и `MAX77812EWB`. [Synacktiv, *Fixing Nintendo Switch for Fun and Profit*](https://github.com/Dimasick-git/switch-trm-library/blob/main/reference/Synacktiv_Fixing_Nintendo_Switch_for_Fun_and_Profit.pdf) также перечисляет `MAX77621AEWI+T` (x2) и `MAX77620AEWJ+T` в component list Erista.
+[Switchbrew Hardware](https://switchbrew.org/wiki/Hardware) связывает Erista HAC-001 с `MAX77620AEWJ` и двумя `MAX77621AEWI`, а Mariko HAC-001(-01), Lite и OLED — с `MAX77620HEWJ` и `MAX77812EWB`. [Synacktiv, *Fixing Nintendo Switch for Fun and Profit*](https://github.com/Dimasick-git/switch-trm-library/blob/main/reference/repair/Synacktiv_Fixing_Nintendo_Switch_for_Fun_and_Profit.pdf) также перечисляет `MAX77621AEWI+T` (x2) и `MAX77620AEWJ+T` в component list Erista.
 
 ## Статус manufacturer datasheet
 
