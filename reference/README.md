@@ -7,6 +7,7 @@
 | Каталог | Содержимое |
 |---|---|
 | [`boardviews/`](./boardviews/) | PCB layers, boardviews и diode-value references для HAC/HAD/HDH/HEG |
+| [`candidates/`](./candidates/) | Candidate PDFs и nearby-part documents, не подтверждающие exact Switch component |
 | [`display/`](./display/) | FCC/internal-photo материалы по дисплейным и OLED-платам |
 | [`fcc/`](./fcc/) | FCC filing photographs для базовой модели HAC-001 |
 | [`firmware/`](./firmware/) | Сохранённые dock firmware dumps и их provenance |

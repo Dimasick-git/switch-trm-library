@@ -9,7 +9,6 @@
 | [`ADI_MAX8969_Mariko_5V_Boost_Datasheet.pdf`](ADI_MAX8969_Mariko_5V_Boost_Datasheet.pdf) | Datasheet или TRM | 1,4 MB |
 | [`Analog_MAX17047_MAX17050_Fuel_Gauge_Datasheet.pdf`](Analog_MAX17047_MAX17050_Fuel_Gauge_Datasheet.pdf) | Datasheet или TRM | 1,7 MB |
 | [`Analog_MAX77812_Datasheet.pdf`](Analog_MAX77812_Datasheet.pdf) | Datasheet или TRM | 3,2 MB |
-| [`Fairchild_ILC7082_ENXX_LDO_Datasheet_Candidate.pdf`](Fairchild_ILC7082_ENXX_LDO_Datasheet_Candidate.pdf) | Candidate datasheet | 0,2 MB |
 | [`Nisshinbo_RP602Z_Part_Marking.pdf`](Nisshinbo_RP602Z_Part_Marking.pdf) | Справочник | 0,2 MB |
 | [`Nisshinbo_RP602Z330C_Buck-Boost_Lite_Datasheet.pdf`](Nisshinbo_RP602Z330C_Buck-Boost_Lite_Datasheet.pdf) | Datasheet или TRM | 1,9 MB |
 | [`onsemi_FAN53528_RAM_Buck_Regulator_Datasheet.pdf`](onsemi_FAN53528_RAM_Buck_Regulator_Datasheet.pdf) | Datasheet или TRM | 1,8 MB |
@@ -27,6 +26,7 @@
 
 ## Правила использования
 
+- Candidate PDFs вынесены в [`../../reference/candidates/`](../../reference/candidates/), чтобы verified datasheets и гипотезы не смешивались в одном каталоге.
 - Файлы в этом разделе сопоставлены с публичными маркировками и rev-источниками только на основании имени и технического каталога.
 - Семейный datasheet, data brief, candidate или family reference не должен считаться точным документом конкретной ревизии консоли.
 - Перед цитированием номера деталей сверяйте маркировку микросхемы на конкретной плате и статус подтверждения в `../../SOURCES.md`.

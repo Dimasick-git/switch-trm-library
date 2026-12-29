@@ -5,8 +5,8 @@
 | Раздел | Файлы в разделе |
 |---|---:|
 | [`trm/`](./trm/) | 13 |
-| [`datasheets/`](./datasheets/) | 93 |
-| [`reference/`](./reference/) | 20 |
+| [`datasheets/`](./datasheets/) | 86 |
+| [`reference/`](./reference/) | 27 |
 
 ## trm
 
@@ -29,8 +29,8 @@
 - [`datasheets/audio/Realtek_ALC5639_Audio_Hub_CODEC_Datasheet_Rev09961.pdf`](./datasheets/audio/Realtek_ALC5639_Audio_Hub_CODEC_Datasheet_Rev09961.pdf)
 - [`datasheets/audio/ROHM_BD27400GUL_Joy-Con_Speaker_Amplifier_Datasheet.pdf`](./datasheets/audio/ROHM_BD27400GUL_Joy-Con_Speaker_Amplifier_Datasheet.pdf)
 - [`datasheets/connectors/Molex_5009130302_eMMC_Connector_Part_Detail.pdf`](./datasheets/connectors/Molex_5009130302_eMMC_Connector_Part_Detail.pdf)
-- [`datasheets/display/AUO_A062EAN01.0_Customer_Approval_Sheet_Candidate.pdf`](./datasheets/display/AUO_A062EAN01.0_Customer_Approval_Sheet_Candidate.pdf)
-- [`datasheets/display/Amelin_E555HBM2_AMOLED_Panel_Reference_Candidate.pdf`](./datasheets/display/Amelin_E555HBM2_AMOLED_Panel_Reference_Candidate.pdf)
+- [`reference/candidates/AUO_A062EAN01.0_Customer_Approval_Sheet_Candidate.pdf`](./reference/candidates/AUO_A062EAN01.0_Customer_Approval_Sheet_Candidate.pdf)
+- [`reference/candidates/Amelin_E555HBM2_AMOLED_Panel_Reference_Candidate.pdf`](./reference/candidates/Amelin_E555HBM2_AMOLED_Panel_Reference_Candidate.pdf)
 - [`datasheets/display/Kinetic_STDP2550_Rev03b_Datasheet.pdf`](./datasheets/display/Kinetic_STDP2550_Rev03b_Datasheet.pdf)
 - [`datasheets/display/Realtek_RTD2171U_C2HDMI_Reference_Design.pdf`](./datasheets/display/Realtek_RTD2171U_C2HDMI_Reference_Design.pdf)
 - [`datasheets/display/Raydium_RM67295_AMOLED_Driver_Datasheet.pdf`](./datasheets/display/Raydium_RM67295_AMOLED_Driver_Datasheet.pdf)
@@ -38,10 +38,10 @@
 - [`datasheets/display/Samsung_SM-A520F_S2DOS04_OLED_Display_Service_Schematic.pdf`](./datasheets/display/Samsung_SM-A520F_S2DOS04_OLED_Display_Service_Schematic.pdf)
 - [`datasheets/display/Samsung_SM-A530F_S2DOS04_OLED_Display_Service_Schematic.pdf`](./datasheets/display/Samsung_SM-A530F_S2DOS04_OLED_Display_Service_Schematic.pdf)
 - [`datasheets/display/SH8601A_AMOLED_MIPI_DSI_Driver_Preliminary_Datasheet.pdf`](./datasheets/display/SH8601A_AMOLED_MIPI_DSI_Driver_Preliminary_Datasheet.pdf)
-- [`datasheets/display/ST_FingerTip_Family_Data_Brief_Candidate_for_FT9CJ.pdf`](./datasheets/display/ST_FingerTip_Family_Data_Brief_Candidate_for_FT9CJ.pdf)
+- [`reference/candidates/ST_FingerTip_Family_Data_Brief_Candidate_for_FT9CJ.pdf`](./reference/candidates/ST_FingerTip_Family_Data_Brief_Candidate_for_FT9CJ.pdf)
 - [`datasheets/display/ST_STDP2550_MyDP_to_HDMI_Data_Brief.pdf`](./datasheets/display/ST_STDP2550_MyDP_to_HDMI_Data_Brief.pdf)
 - [`datasheets/display/TI_SLVA774_TPS65633_AMOLED_Current_Application_Report.pdf`](./datasheets/display/TI_SLVA774_TPS65633_AMOLED_Current_Application_Report.pdf)
-- [`datasheets/display/TI_TPS61162A_TPS61163A_Backlight_Driver_Candidate.pdf`](./datasheets/display/TI_TPS61162A_TPS61163A_Backlight_Driver_Candidate.pdf)
+- [`reference/candidates/TI_TPS61162A_TPS61163A_Backlight_Driver_Candidate.pdf`](./reference/candidates/TI_TPS61162A_TPS61163A_Backlight_Driver_Candidate.pdf)
 - [`datasheets/display/TI_TPS65137A_AMOLED_EVM_Reference.pdf`](./datasheets/display/TI_TPS65137A_AMOLED_EVM_Reference.pdf)
 - [`datasheets/display/TI_TPS65632_AMOLED_Power_Supply_Reference.pdf`](./datasheets/display/TI_TPS65632_AMOLED_Power_Supply_Reference.pdf)
 - [`datasheets/dock/TI_TPS62130A_OLED_Dock_Buck_Reference.pdf`](./datasheets/dock/TI_TPS62130A_OLED_Dock_Buck_Reference.pdf)
@@ -80,7 +80,7 @@
 - [`datasheets/power/ADI_MAX8969_Mariko_5V_Boost_Datasheet.pdf`](./datasheets/power/ADI_MAX8969_Mariko_5V_Boost_Datasheet.pdf)
 - [`datasheets/power/Analog_MAX17047_MAX17050_Fuel_Gauge_Datasheet.pdf`](./datasheets/power/Analog_MAX17047_MAX17050_Fuel_Gauge_Datasheet.pdf)
 - [`datasheets/power/Analog_MAX77812_Datasheet.pdf`](./datasheets/power/Analog_MAX77812_Datasheet.pdf)
-- [`datasheets/power/Fairchild_ILC7082_ENXX_LDO_Datasheet_Candidate.pdf`](./datasheets/power/Fairchild_ILC7082_ENXX_LDO_Datasheet_Candidate.pdf)
+- [`reference/candidates/Fairchild_ILC7082_ENXX_LDO_Datasheet_Candidate.pdf`](./reference/candidates/Fairchild_ILC7082_ENXX_LDO_Datasheet_Candidate.pdf)
 - [`datasheets/power/Nisshinbo_RP602Z_Part_Marking.pdf`](./datasheets/power/Nisshinbo_RP602Z_Part_Marking.pdf)
 - [`datasheets/power/Nisshinbo_RP602Z330C_Buck-Boost_Lite_Datasheet.pdf`](./datasheets/power/Nisshinbo_RP602Z330C_Buck-Boost_Lite_Datasheet.pdf)
 - [`datasheets/power/onsemi_FAN53528_RAM_Buck_Regulator_Datasheet.pdf`](./datasheets/power/onsemi_FAN53528_RAM_Buck_Regulator_Datasheet.pdf)
@@ -97,11 +97,11 @@
 - [`datasheets/power/Toshiba_TCR2EE48_4N8_OLED_JoyCon_Rail_LDO_Datasheet.pdf`](./datasheets/power/Toshiba_TCR2EE48_4N8_OLED_JoyCon_Rail_LDO_Datasheet.pdf)
 - [`datasheets/protection/Onsemi_NSR05F40_Schottky_Diode_Datasheet.pdf`](./datasheets/protection/Onsemi_NSR05F40_Schottky_Diode_Datasheet.pdf)
 - [`datasheets/protection/TI_TPD2E1B06_USB_ESD_Protection_Datasheet.pdf`](./datasheets/protection/TI_TPD2E1B06_USB_ESD_Protection_Datasheet.pdf)
-- [`datasheets/sensors/LSM6DS3H_Candidate_for_SH641.pdf`](./datasheets/sensors/LSM6DS3H_Candidate_for_SH641.pdf)
+- [`reference/candidates/LSM6DS3H_Candidate_for_SH641.pdf`](./reference/candidates/LSM6DS3H_Candidate_for_SH641.pdf)
 - [`datasheets/sensors/onsemi_NCT72_Temperature_Sensor_Datasheet.pdf`](./datasheets/sensors/onsemi_NCT72_Temperature_Sensor_Datasheet.pdf)
 - [`datasheets/sensors/ROHM_BH1603FVC_Ambient_Light_Sensor_Datasheet.pdf`](./datasheets/sensors/ROHM_BH1603FVC_Ambient_Light_Sensor_Datasheet.pdf)
 - [`datasheets/sensors/ROHM_BH1730FVC_Ambient_Light_Sensor_Datasheet.pdf`](./datasheets/sensors/ROHM_BH1730FVC_Ambient_Light_Sensor_Datasheet.pdf)
-- [`datasheets/sensors/TDK_ICM-20600_IMU_Candidate_for_Joy-Con.pdf`](./datasheets/sensors/TDK_ICM-20600_IMU_Candidate_for_Joy-Con.pdf)
+- [`reference/candidates/TDK_ICM-20600_IMU_Candidate_for_Joy-Con.pdf`](./reference/candidates/TDK_ICM-20600_IMU_Candidate_for_Joy-Con.pdf)
 - [`datasheets/sensors/TI_TMP451_Temperature_Sensor_Datasheet.pdf`](./datasheets/sensors/TI_TMP451_Temperature_Sensor_Datasheet.pdf)
 - [`datasheets/storage/Macronix_MX25U4033E_Joy-Con_SPI_Flash_Datasheet.pdf`](./datasheets/storage/Macronix_MX25U4033E_Joy-Con_SPI_Flash_Datasheet.pdf)
 - [`datasheets/storage/Samsung_JETD_B041_eMMC_Family_Datasheet.pdf`](./datasheets/storage/Samsung_JETD_B041_eMMC_Family_Datasheet.pdf)
