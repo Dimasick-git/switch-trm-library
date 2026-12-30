@@ -7,6 +7,7 @@
 | Каталог | Содержимое |
 |---|---|
 | [`boardviews/`](./boardviews/) | PCB layers, boardviews и diode-value references для HAC/HAD/HDH/HEG |
+| [`board-diagrams/`](./board-diagrams/) | Public pinout, repair и Picofly board-level diagrams с provenance |
 | [`candidates/`](./candidates/) | Candidate PDFs и nearby-part documents, не подтверждающие exact Switch component |
 | [`display/`](./display/) | FCC/internal-photo материалы по дисплейным и OLED-платам |
 | [`fcc/`](./fcc/) | FCC filing photographs для базовой модели HAC-001 |

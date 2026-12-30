@@ -6,7 +6,7 @@
 |---|---:|
 | [`trm/`](./trm/) | 13 |
 | [`datasheets/`](./datasheets/) | 86 |
-| [`reference/`](./reference/) | 27 |
+| [`reference/`](./reference/) | 16 |
 
 ## trm
 
@@ -62,7 +62,6 @@
 - [`datasheets/mcu/ST_STM32F070RB_OLED_Dock_MCU_Datasheet.pdf`](./datasheets/mcu/ST_STM32F070RB_OLED_Dock_MCU_Datasheet.pdf)
 - [`datasheets/mcu/ST_STM32F048C6_MCU_Datasheet.pdf`](./datasheets/mcu/ST_STM32F048C6_MCU_Datasheet.pdf)
 - [`datasheets/mcu/ST_STM32L052C6_Pro_Controller_MCU_Datasheet.pdf`](./datasheets/mcu/ST_STM32L052C6_Pro_Controller_MCU_Datasheet.pdf)
-- [`datasheets/memory/INMYS_LPDDR4_Part_Number_Reference_2026.pdf`](./datasheets/memory/INMYS_LPDDR4_Part_Number_Reference_2026.pdf)
 - [`datasheets/memory/Micron_MT53B512M32D2NP_062_WTC_LPDDR4_Datasheet.pdf`](./datasheets/memory/Micron_MT53B512M32D2NP_062_WTC_LPDDR4_Datasheet.pdf)
 - [`datasheets/memory/Micron_MT53D1024M32D4DT_046_WT_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Micron_MT53D1024M32D4DT_046_WT_LPDDR4X_Datasheet.pdf)
 - [`datasheets/memory/Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf)
@@ -72,7 +71,6 @@
 - [`datasheets/memory/Samsung_K4U6E3S4AA_MGCL_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Samsung_K4U6E3S4AA_MGCL_LPDDR4X_Datasheet.pdf)
 - [`datasheets/memory/Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf)
 - [`datasheets/memory/Samsung_K4U6E3S4AB_MGCL_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Samsung_K4U6E3S4AB_MGCL_LPDDR4X_Datasheet.pdf)
-- [`datasheets/memory/SK_hynix_LPDDR_Products_List_2021.pdf`](./datasheets/memory/SK_hynix_LPDDR_Products_List_2021.pdf)
 - [`datasheets/memory/SK_hynix_H9HCNNNBPUMLHR_NxE_NxI_LPDDR4_Datasheet.pdf`](./datasheets/memory/SK_hynix_H9HCNNNBPUMLHR_NxE_NxI_LPDDR4_Datasheet.pdf)
 - [`datasheets/memory/SK_hynix_H54G46CYRBX267_LPDDR4_LPDDR4X_Datasheet.pdf`](./datasheets/memory/SK_hynix_H54G46CYRBX267_LPDDR4_LPDDR4X_Datasheet.pdf)
 - [`datasheets/power/ABLIC_S-1318_Pro_Controller_LDO_Datasheet.pdf`](./datasheets/power/ABLIC_S-1318_Pro_Controller_LDO_Datasheet.pdf)
@@ -98,6 +96,8 @@
 - [`datasheets/protection/Onsemi_NSR05F40_Schottky_Diode_Datasheet.pdf`](./datasheets/protection/Onsemi_NSR05F40_Schottky_Diode_Datasheet.pdf)
 - [`datasheets/protection/TI_TPD2E1B06_USB_ESD_Protection_Datasheet.pdf`](./datasheets/protection/TI_TPD2E1B06_USB_ESD_Protection_Datasheet.pdf)
 - [`reference/candidates/LSM6DS3H_Candidate_for_SH641.pdf`](./reference/candidates/LSM6DS3H_Candidate_for_SH641.pdf)
+- [`datasheets/sensors/ST_AN4650_LSM6DS3_Application_Note.pdf`](./datasheets/sensors/ST_AN4650_LSM6DS3_Application_Note.pdf)
+- [`datasheets/sensors/ST_LSM6DS3_IMU_Datasheet.pdf`](./datasheets/sensors/ST_LSM6DS3_IMU_Datasheet.pdf)
 - [`datasheets/sensors/onsemi_NCT72_Temperature_Sensor_Datasheet.pdf`](./datasheets/sensors/onsemi_NCT72_Temperature_Sensor_Datasheet.pdf)
 - [`datasheets/sensors/ROHM_BH1603FVC_Ambient_Light_Sensor_Datasheet.pdf`](./datasheets/sensors/ROHM_BH1603FVC_Ambient_Light_Sensor_Datasheet.pdf)
 - [`datasheets/sensors/ROHM_BH1730FVC_Ambient_Light_Sensor_Datasheet.pdf`](./datasheets/sensors/ROHM_BH1730FVC_Ambient_Light_Sensor_Datasheet.pdf)
@@ -106,15 +106,15 @@
 - [`datasheets/storage/Macronix_MX25U4033E_Joy-Con_SPI_Flash_Datasheet.pdf`](./datasheets/storage/Macronix_MX25U4033E_Joy-Con_SPI_Flash_Datasheet.pdf)
 - [`datasheets/storage/Samsung_JETD_B041_eMMC_Family_Datasheet.pdf`](./datasheets/storage/Samsung_JETD_B041_eMMC_Family_Datasheet.pdf)
 - [`datasheets/storage/Samsung_KLMxGxJENB_B041_eMMC_Datasheet.pdf`](./datasheets/storage/Samsung_KLMxGxJENB_B041_eMMC_Datasheet.pdf)
-- [`datasheets/storage/SK_hynix_eMMC_5.1_Product_Catalog_2020.pdf`](./datasheets/storage/SK_hynix_eMMC_5.1_Product_Catalog_2020.pdf)
 - [`datasheets/storage/SKHynix_H26M62002JPR_eMMC_Datasheet.pdf`](./datasheets/storage/SKHynix_H26M62002JPR_eMMC_Datasheet.pdf)
-- [`datasheets/storage/Toshiba_FAB_eMMC_Product_List.pdf`](./datasheets/storage/Toshiba_FAB_eMMC_Product_List.pdf)
 - [`datasheets/tegra/NVIDIA_Tegra_X1_Family_Datasheet.pdf`](./datasheets/tegra/NVIDIA_Tegra_X1_Family_Datasheet.pdf)
 - [`datasheets/tegra/NVIDIA_Tegra_X1_Whitepaper_v1.0.pdf`](./datasheets/tegra/NVIDIA_Tegra_X1_Whitepaper_v1.0.pdf)
 - [`datasheets/touch/FocalTech_FT5x06_Touch_Controller_Context_Datasheet.pdf`](./datasheets/touch/FocalTech_FT5x06_Touch_Controller_Context_Datasheet.pdf)
 - [`datasheets/usb/Genesys_GL3510_OSY52_Datasheet.pdf`](./datasheets/usb/Genesys_GL3510_OSY52_Datasheet.pdf)
 - [`datasheets/wireless/Broadcom_BCM4356XKUBG_CYW4356_Datasheet.pdf`](./datasheets/wireless/Broadcom_BCM4356XKUBG_CYW4356_Datasheet.pdf)
 - [`datasheets/wireless/Infineon_AN214872_CYW20734_Failsafe_OTA.pdf`](./datasheets/wireless/Infineon_AN214872_CYW20734_Failsafe_OTA.pdf)
+- [`datasheets/wireless/Infineon_AN214896_CYW20734_OTA_Firmware_Update.pdf`](./datasheets/wireless/Infineon_AN214896_CYW20734_OTA_Firmware_Update.pdf)
+- [`datasheets/wireless/Infineon_CYW2073X_HID_Firmware_Upgrade_Reference.pdf`](./datasheets/wireless/Infineon_CYW2073X_HID_Firmware_Upgrade_Reference.pdf)
 - [`datasheets/wireless/Infineon_CYW20734_Joy-Con_Pro_Controller_Bluetooth_Datasheet.pdf`](./datasheets/wireless/Infineon_CYW20734_Joy-Con_Pro_Controller_Bluetooth_Datasheet.pdf)
 - [`datasheets/wireless/Infineon_CYW4356_CG8674_Datasheet.pdf`](./datasheets/wireless/Infineon_CYW4356_CG8674_Datasheet.pdf)
 - [`datasheets/wireless/ST_ST21NFCB_Joy-Con_NFC_Data_Brief.pdf`](./datasheets/wireless/ST_ST21NFCB_Joy-Con_NFC_Data_Brief.pdf)
@@ -122,10 +122,26 @@
 
 ## reference
 
+- [`reference/board-diagrams/IronMod_SWITCH_GameCard_HAC-TPGC-SUB_Image.pdf`](./reference/board-diagrams/IronMod_SWITCH_GameCard_HAC-TPGC-SUB_Image.pdf)
+- [`reference/board-diagrams/IronMod_SWITCH_Lite_HDH-CPU-02_Board_Image.pdf`](./reference/board-diagrams/IronMod_SWITCH_Lite_HDH-CPU-02_Board_Image.pdf)
+- [`reference/board-diagrams/IronMod_SWITCH_Lite_USB-C_Pinout.pdf`](./reference/board-diagrams/IronMod_SWITCH_Lite_USB-C_Pinout.pdf)
+- [`reference/board-diagrams/README.md`](./reference/board-diagrams/README.md)
+- [`reference/board-diagrams/schema-analyseur.svg`](./reference/board-diagrams/schema-analyseur.svg)
+- [`reference/board-diagrams/schema-cm.svg`](./reference/board-diagrams/schema-cm.svg)
+- [`reference/board-diagrams/schema-connexions.svg`](./reference/board-diagrams/schema-connexions.svg)
+- [`reference/board-diagrams/schema-led.svg`](./reference/board-diagrams/schema-led.svg)
 - [`reference/boardviews/HAC-CPU-10_PCB_Layer.pcb`](./reference/boardviews/HAC-CPU-10_PCB_Layer.pcb)
 - [`reference/boardviews/HAC-CPU-20_PCB_Layer.pcb`](./reference/boardviews/HAC-CPU-20_PCB_Layer.pcb)
 - [`reference/boardviews/HAC-CPU-20_YiDianTong_Diode_Value.pcb`](./reference/boardviews/HAC-CPU-20_YiDianTong_Diode_Value.pcb)
 - [`reference/boardviews/HAC-EMMC01_SUB_PCB_Layer.pcb`](./reference/boardviews/HAC-EMMC01_SUB_PCB_Layer.pcb)
+- [`reference/boardviews/HAC-JCL-MAIN-01_PCB_Layer.pcb`](./reference/boardviews/HAC-JCL-MAIN-01_PCB_Layer.pcb)
+- [`reference/boardviews/HAC-JCR-MAIN-01_PCB_Layer.pcb`](./reference/boardviews/HAC-JCR-MAIN-01_PCB_Layer.pcb)
+- [`reference/boardviews/IronMod_SWITCH_GameCard_Slot_PCB_Layer.pcb`](./reference/boardviews/IronMod_SWITCH_GameCard_Slot_PCB_Layer.pcb)
+- [`reference/boardviews/IronMod_SWITCH_GameCard_Slot_YiDianTong.pcb`](./reference/boardviews/IronMod_SWITCH_GameCard_Slot_YiDianTong.pcb)
+- [`reference/boardviews/IronMod_SWITCH_Lite_HDH-CPU-02_YiDianTong_Diode_Value.pcb`](./reference/boardviews/IronMod_SWITCH_Lite_HDH-CPU-02_YiDianTong_Diode_Value.pcb)
+- [`reference/boardviews/JCL-M-11_PCB_Layer.pcb`](./reference/boardviews/JCL-M-11_PCB_Layer.pcb)
+- [`reference/boardviews/PWB_BAT-01_PCB_Layer.pcb`](./reference/boardviews/PWB_BAT-01_PCB_Layer.pcb)
+- [`reference/boardviews/PWB_MAIN-01_PCB_Layer.pcb`](./reference/boardviews/PWB_MAIN-01_PCB_Layer.pcb)
 - [`reference/boardviews/SWITCH_Endurance-HAD-CPU-10_PCB_Layer.pcb`](./reference/boardviews/SWITCH_Endurance-HAD-CPU-10_PCB_Layer.pcb)
 - [`reference/boardviews/SWITCH_Lite-HDH-CPU-02_PCB_Layer.pcb`](./reference/boardviews/SWITCH_Lite-HDH-CPU-02_PCB_Layer.pcb)
 - [`reference/boardviews/SWITCH_OLED-HEG-CPU-01_PCB_Layer.pcb`](./reference/boardviews/SWITCH_OLED-HEG-CPU-01_PCB_Layer.pcb)
