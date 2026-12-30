@@ -5,7 +5,7 @@
 | Раздел | Файлы в разделе |
 |---|---:|
 | [`trm/`](./trm/) | 13 |
-| [`datasheets/`](./datasheets/) | 90 |
+| [`datasheets/`](./datasheets/) | 86 |
 | [`reference/`](./reference/) | 16 |
 
 ## trm
@@ -62,7 +62,6 @@
 - [`datasheets/mcu/ST_STM32F070RB_OLED_Dock_MCU_Datasheet.pdf`](./datasheets/mcu/ST_STM32F070RB_OLED_Dock_MCU_Datasheet.pdf)
 - [`datasheets/mcu/ST_STM32F048C6_MCU_Datasheet.pdf`](./datasheets/mcu/ST_STM32F048C6_MCU_Datasheet.pdf)
 - [`datasheets/mcu/ST_STM32L052C6_Pro_Controller_MCU_Datasheet.pdf`](./datasheets/mcu/ST_STM32L052C6_Pro_Controller_MCU_Datasheet.pdf)
-- [`datasheets/memory/INMYS_LPDDR4_Part_Number_Reference_2026.pdf`](./datasheets/memory/INMYS_LPDDR4_Part_Number_Reference_2026.pdf)
 - [`datasheets/memory/Micron_MT53B512M32D2NP_062_WTC_LPDDR4_Datasheet.pdf`](./datasheets/memory/Micron_MT53B512M32D2NP_062_WTC_LPDDR4_Datasheet.pdf)
 - [`datasheets/memory/Micron_MT53D1024M32D4DT_046_WT_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Micron_MT53D1024M32D4DT_046_WT_LPDDR4X_Datasheet.pdf)
 - [`datasheets/memory/Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf)
@@ -72,7 +71,6 @@
 - [`datasheets/memory/Samsung_K4U6E3S4AA_MGCL_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Samsung_K4U6E3S4AA_MGCL_LPDDR4X_Datasheet.pdf)
 - [`datasheets/memory/Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Samsung_K4U6E3S4AA_MGCR_LPDDR4X_Datasheet.pdf)
 - [`datasheets/memory/Samsung_K4U6E3S4AB_MGCL_LPDDR4X_Datasheet.pdf`](./datasheets/memory/Samsung_K4U6E3S4AB_MGCL_LPDDR4X_Datasheet.pdf)
-- [`datasheets/memory/SK_hynix_LPDDR_Products_List_2021.pdf`](./datasheets/memory/SK_hynix_LPDDR_Products_List_2021.pdf)
 - [`datasheets/memory/SK_hynix_H9HCNNNBPUMLHR_NxE_NxI_LPDDR4_Datasheet.pdf`](./datasheets/memory/SK_hynix_H9HCNNNBPUMLHR_NxE_NxI_LPDDR4_Datasheet.pdf)
 - [`datasheets/memory/SK_hynix_H54G46CYRBX267_LPDDR4_LPDDR4X_Datasheet.pdf`](./datasheets/memory/SK_hynix_H54G46CYRBX267_LPDDR4_LPDDR4X_Datasheet.pdf)
 - [`datasheets/power/ABLIC_S-1318_Pro_Controller_LDO_Datasheet.pdf`](./datasheets/power/ABLIC_S-1318_Pro_Controller_LDO_Datasheet.pdf)
@@ -108,9 +106,7 @@
 - [`datasheets/storage/Macronix_MX25U4033E_Joy-Con_SPI_Flash_Datasheet.pdf`](./datasheets/storage/Macronix_MX25U4033E_Joy-Con_SPI_Flash_Datasheet.pdf)
 - [`datasheets/storage/Samsung_JETD_B041_eMMC_Family_Datasheet.pdf`](./datasheets/storage/Samsung_JETD_B041_eMMC_Family_Datasheet.pdf)
 - [`datasheets/storage/Samsung_KLMxGxJENB_B041_eMMC_Datasheet.pdf`](./datasheets/storage/Samsung_KLMxGxJENB_B041_eMMC_Datasheet.pdf)
-- [`datasheets/storage/SK_hynix_eMMC_5.1_Product_Catalog_2020.pdf`](./datasheets/storage/SK_hynix_eMMC_5.1_Product_Catalog_2020.pdf)
 - [`datasheets/storage/SKHynix_H26M62002JPR_eMMC_Datasheet.pdf`](./datasheets/storage/SKHynix_H26M62002JPR_eMMC_Datasheet.pdf)
-- [`datasheets/storage/Toshiba_FAB_eMMC_Product_List.pdf`](./datasheets/storage/Toshiba_FAB_eMMC_Product_List.pdf)
 - [`datasheets/tegra/NVIDIA_Tegra_X1_Family_Datasheet.pdf`](./datasheets/tegra/NVIDIA_Tegra_X1_Family_Datasheet.pdf)
 - [`datasheets/tegra/NVIDIA_Tegra_X1_Whitepaper_v1.0.pdf`](./datasheets/tegra/NVIDIA_Tegra_X1_Whitepaper_v1.0.pdf)
 - [`datasheets/touch/FocalTech_FT5x06_Touch_Controller_Context_Datasheet.pdf`](./datasheets/touch/FocalTech_FT5x06_Touch_Controller_Context_Datasheet.pdf)
