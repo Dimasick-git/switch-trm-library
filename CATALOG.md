@@ -126,6 +126,11 @@
 
 ## reference
 
+- [`reference/board-diagrams/README.md`](./reference/board-diagrams/README.md)
+- [`reference/board-diagrams/schema-analyseur.svg`](./reference/board-diagrams/schema-analyseur.svg)
+- [`reference/board-diagrams/schema-cm.svg`](./reference/board-diagrams/schema-cm.svg)
+- [`reference/board-diagrams/schema-connexions.svg`](./reference/board-diagrams/schema-connexions.svg)
+- [`reference/board-diagrams/schema-led.svg`](./reference/board-diagrams/schema-led.svg)
 - [`reference/boardviews/HAC-CPU-10_PCB_Layer.pcb`](./reference/boardviews/HAC-CPU-10_PCB_Layer.pcb)
 - [`reference/boardviews/HAC-CPU-20_PCB_Layer.pcb`](./reference/boardviews/HAC-CPU-20_PCB_Layer.pcb)
 - [`reference/boardviews/HAC-CPU-20_YiDianTong_Diode_Value.pcb`](./reference/boardviews/HAC-CPU-20_YiDianTong_Diode_Value.pcb)
