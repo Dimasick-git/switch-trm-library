@@ -5,8 +5,8 @@
 | Раздел | Файлы в разделе |
 |---|---:|
 | [`trm/`](./trm/) | 13 |
-| [`datasheets/`](./datasheets/) | 86 |
-| [`reference/`](./reference/) | 27 |
+| [`datasheets/`](./datasheets/) | 90 |
+| [`reference/`](./reference/) | 16 |
 
 ## trm
 
@@ -98,6 +98,8 @@
 - [`datasheets/protection/Onsemi_NSR05F40_Schottky_Diode_Datasheet.pdf`](./datasheets/protection/Onsemi_NSR05F40_Schottky_Diode_Datasheet.pdf)
 - [`datasheets/protection/TI_TPD2E1B06_USB_ESD_Protection_Datasheet.pdf`](./datasheets/protection/TI_TPD2E1B06_USB_ESD_Protection_Datasheet.pdf)
 - [`reference/candidates/LSM6DS3H_Candidate_for_SH641.pdf`](./reference/candidates/LSM6DS3H_Candidate_for_SH641.pdf)
+- [`datasheets/sensors/ST_AN4650_LSM6DS3_Application_Note.pdf`](./datasheets/sensors/ST_AN4650_LSM6DS3_Application_Note.pdf)
+- [`datasheets/sensors/ST_LSM6DS3_IMU_Datasheet.pdf`](./datasheets/sensors/ST_LSM6DS3_IMU_Datasheet.pdf)
 - [`datasheets/sensors/onsemi_NCT72_Temperature_Sensor_Datasheet.pdf`](./datasheets/sensors/onsemi_NCT72_Temperature_Sensor_Datasheet.pdf)
 - [`datasheets/sensors/ROHM_BH1603FVC_Ambient_Light_Sensor_Datasheet.pdf`](./datasheets/sensors/ROHM_BH1603FVC_Ambient_Light_Sensor_Datasheet.pdf)
 - [`datasheets/sensors/ROHM_BH1730FVC_Ambient_Light_Sensor_Datasheet.pdf`](./datasheets/sensors/ROHM_BH1730FVC_Ambient_Light_Sensor_Datasheet.pdf)
@@ -115,6 +117,8 @@
 - [`datasheets/usb/Genesys_GL3510_OSY52_Datasheet.pdf`](./datasheets/usb/Genesys_GL3510_OSY52_Datasheet.pdf)
 - [`datasheets/wireless/Broadcom_BCM4356XKUBG_CYW4356_Datasheet.pdf`](./datasheets/wireless/Broadcom_BCM4356XKUBG_CYW4356_Datasheet.pdf)
 - [`datasheets/wireless/Infineon_AN214872_CYW20734_Failsafe_OTA.pdf`](./datasheets/wireless/Infineon_AN214872_CYW20734_Failsafe_OTA.pdf)
+- [`datasheets/wireless/Infineon_AN214896_CYW20734_OTA_Firmware_Update.pdf`](./datasheets/wireless/Infineon_AN214896_CYW20734_OTA_Firmware_Update.pdf)
+- [`datasheets/wireless/Infineon_CYW2073X_HID_Firmware_Upgrade_Reference.pdf`](./datasheets/wireless/Infineon_CYW2073X_HID_Firmware_Upgrade_Reference.pdf)
 - [`datasheets/wireless/Infineon_CYW20734_Joy-Con_Pro_Controller_Bluetooth_Datasheet.pdf`](./datasheets/wireless/Infineon_CYW20734_Joy-Con_Pro_Controller_Bluetooth_Datasheet.pdf)
 - [`datasheets/wireless/Infineon_CYW4356_CG8674_Datasheet.pdf`](./datasheets/wireless/Infineon_CYW4356_CG8674_Datasheet.pdf)
 - [`datasheets/wireless/ST_ST21NFCB_Joy-Con_NFC_Data_Brief.pdf`](./datasheets/wireless/ST_ST21NFCB_Joy-Con_NFC_Data_Brief.pdf)

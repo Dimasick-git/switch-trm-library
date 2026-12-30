@@ -16,6 +16,8 @@
 
 - **LSM6DS3H — кандидат для IMU с top-mark SH641.** [Сохранённый кандидатный PDF](reference/candidates/LSM6DS3H_Candidate_for_SH641.pdf), Rev. 4, Feb. 2016. iFixit предлагает LSM6DS3H как вероятную идентификацию узла, а TechInsights указывает top-mark SH641; сам datasheet не связывает SH641 с LSM6DS3H. Не считать подтверждённым точным совпадением. [Архивная копия datasheet](https://www.alldatasheet.com/html-pdf/796180/STMICROELECTRONICS/LSM6DS3H/1945/1/LSM6DS3H.html).
 
+- **LSM6DS3 — family/reference для IMU.** [Официальный ST datasheet](datasheets/sensors/ST_LSM6DS3_IMU_Datasheet.pdf), 100 страниц, описывает 3D accelerometer/gyroscope LSM6DS3. [AN4650](datasheets/sensors/ST_AN4650_LSM6DS3_Application_Note.pdf), 118 страниц, содержит register/interface и usage guidance. Эти документы технически полезны для сравнения с Switch IMU, но не доказывают, что top-mark `SH641` является exact `LSM6DS3` вместо `LSM6DS3H`.
+
 - **Samsung KLMxGxJENB-B041 eMMC.** [PDF в репозитории](datasheets/storage/Samsung_KLMxGxJENB_B041_eMMC_Datasheet.pdf), 28 страниц, eMMC 5.1 family document; в документе прямо указаны `KLMxGxJENB-B041` и `Samsung document`. Это не открытый vendor PDF.
 
 - **Micron MT53D512M32D2DS-053 WT:D.** [PDF в репозитории](datasheets/memory/Micron_MT53D512M32D2DS_053_WTD_LPDDR4X_Datasheet.pdf), 304 страницы, unified LPDDR4/LPDDR4X family datasheet; содержит `MT53D512M32D2` и пометку `Micron document`.
@@ -61,6 +63,8 @@
 - **RP602Z330C / EN — официальный part-marking документ.** [Сохранённая таблица маркировок Nisshinbo](datasheets/power/Nisshinbo_RP602Z_Part_Marking.pdf), Ver. A, 2 страницы; таблица прямо сопоставляет `RP602Z330C` с top-mark `EN`. Это отдельный marking reference, не дубликат основного electrical datasheet. [Официальный PDF](https://www.nisshinbo-microdevices.co.jp/en/pdf/mark/me-rp602z.pdf).
 
 - **CYW20734 / BCM20734 — Bluetooth SoC Joy-Con и Pro Controller.** [Сохранённый datasheet Infineon (Cypress)](datasheets/wireless/Infineon_CYW20734_Joy-Con_Pro_Controller_Bluetooth_Datasheet.pdf), Document Number 002-14874, Rev. *S, Oct. 2016, 51 страница. Чип BCM20734 в обоих Joy-Con указывают iFixit и TechInsights, в Pro Controller Switchbrew видит маркировку `BCM20734UA1`. [PDF Infineon](https://www.infineon.com/dgdl/Infineon-CYW20734_Single-Chip_Bluetooth_Transceiver_for_Wireless_Input_Devices_Datasheet-AdditionalTechnicalInformation-v20_00-EN.pdf?fileId=8ac78c8c7d0d8da4017d0ee2030d683e).
+
+- **CYW20734/CYW20735 OTA и HID references.** [AN214896](datasheets/wireless/Infineon_AN214896_CYW20734_OTA_Firmware_Update.pdf) — официальный 12-страничный OTA application note; [CYW2073X HID firmware upgrade reference](datasheets/wireless/Infineon_CYW2073X_HID_Firmware_Upgrade_Reference.pdf) — 27-страничный Cypress/Broadcom документ по обновлению HID firmware. Они дополняют exact CYW/BCM20734 datasheet, но не являются Switch firmware dumps и не добавляют новый exact part.
 
 - **ST21NFCB — NFC правого Joy-Con.** [Сохранённый data brief ST](datasheets/wireless/ST_ST21NFCB_Joy-Con_NFC_Data_Brief.pdf), DocID023616, Rev. 1, Feb. 2014, 8 страниц. Это краткое описание; полного datasheet в открытых источниках нет. [Страница ST](https://www.st.com/en/secure-mcus/st21nfcb.html).
 
