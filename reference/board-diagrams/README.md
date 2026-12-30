@@ -32,3 +32,13 @@ Upstream содержит также modchip installation, SWD flashing и USB w
 - [`schema-analyseur.svg`](./schema-analyseur.svg) — RP2040 logic analyzer context for eMMC.
 
 Это repair/modchip board-level material, а не Nintendo schematic и не manufacturer datasheet. PNG-рендеры из upstream не дублируются.
+
+## IronModGaming HDH/card-slot references
+
+Источник: [IronModGaming HDH-CPU-02 board-view guide](https://ironmodgaming.com/guides/switch-lite-hdh-cpu-02-board-view/) и связанные public downloads из [IronMod-Downloads](https://github.com/ironmodgaming/IronMod-Downloads). Эти документы являются repair/board-image references, не официальными Nintendo schematics или manufacturer datasheets.
+
+- [`IronMod_SWITCH_Lite_HDH-CPU-02_Board_Image.pdf`](./IronMod_SWITCH_Lite_HDH-CPU-02_Board_Image.pdf) — одноcтраничное изображение платы HDH-CPU-02;
+- [`IronMod_SWITCH_GameCard_HAC-TPGC-SUB_Image.pdf`](./IronMod_SWITCH_GameCard_HAC-TPGC-SUB_Image.pdf) — одноcтраничное изображение HAC-TPGC-SUB game-card board;
+- [`IronMod_SWITCH_Lite_USB-C_Pinout.pdf`](./IronMod_SWITCH_Lite_USB-C_Pinout.pdf) — одноcтраничный USB-C pinout для Lite; в самом PDF указано, что исходная схема сделана sthetix.
+
+HDH-CPU-02 PCB layer из IronMod сравнен с существующим `SWITCH_Lite-HDH-CPU-02_PCB_Layer.pcb` и не скопирован повторно. Уникальные HDH diode-value и game-card `.pcb` files находятся в [`reference/boardviews/`](../boardviews/).

@@ -126,6 +126,9 @@
 
 ## reference
 
+- [`reference/board-diagrams/IronMod_SWITCH_GameCard_HAC-TPGC-SUB_Image.pdf`](./reference/board-diagrams/IronMod_SWITCH_GameCard_HAC-TPGC-SUB_Image.pdf)
+- [`reference/board-diagrams/IronMod_SWITCH_Lite_HDH-CPU-02_Board_Image.pdf`](./reference/board-diagrams/IronMod_SWITCH_Lite_HDH-CPU-02_Board_Image.pdf)
+- [`reference/board-diagrams/IronMod_SWITCH_Lite_USB-C_Pinout.pdf`](./reference/board-diagrams/IronMod_SWITCH_Lite_USB-C_Pinout.pdf)
 - [`reference/board-diagrams/README.md`](./reference/board-diagrams/README.md)
 - [`reference/board-diagrams/schema-analyseur.svg`](./reference/board-diagrams/schema-analyseur.svg)
 - [`reference/board-diagrams/schema-cm.svg`](./reference/board-diagrams/schema-cm.svg)
@@ -135,6 +138,9 @@
 - [`reference/boardviews/HAC-CPU-20_PCB_Layer.pcb`](./reference/boardviews/HAC-CPU-20_PCB_Layer.pcb)
 - [`reference/boardviews/HAC-CPU-20_YiDianTong_Diode_Value.pcb`](./reference/boardviews/HAC-CPU-20_YiDianTong_Diode_Value.pcb)
 - [`reference/boardviews/HAC-EMMC01_SUB_PCB_Layer.pcb`](./reference/boardviews/HAC-EMMC01_SUB_PCB_Layer.pcb)
+- [`reference/boardviews/IronMod_SWITCH_GameCard_Slot_PCB_Layer.pcb`](./reference/boardviews/IronMod_SWITCH_GameCard_Slot_PCB_Layer.pcb)
+- [`reference/boardviews/IronMod_SWITCH_GameCard_Slot_YiDianTong.pcb`](./reference/boardviews/IronMod_SWITCH_GameCard_Slot_YiDianTong.pcb)
+- [`reference/boardviews/IronMod_SWITCH_Lite_HDH-CPU-02_YiDianTong_Diode_Value.pcb`](./reference/boardviews/IronMod_SWITCH_Lite_HDH-CPU-02_YiDianTong_Diode_Value.pcb)
 - [`reference/boardviews/SWITCH_Endurance-HAD-CPU-10_PCB_Layer.pcb`](./reference/boardviews/SWITCH_Endurance-HAD-CPU-10_PCB_Layer.pcb)
 - [`reference/boardviews/SWITCH_Lite-HDH-CPU-02_PCB_Layer.pcb`](./reference/boardviews/SWITCH_Lite-HDH-CPU-02_PCB_Layer.pcb)
 - [`reference/boardviews/SWITCH_OLED-HEG-CPU-01_PCB_Layer.pcb`](./reference/boardviews/SWITCH_OLED-HEG-CPU-01_PCB_Layer.pcb)
