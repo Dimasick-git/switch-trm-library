@@ -154,6 +154,7 @@
 - [`reference/joycon/JoyCon_PCB_Layout_and_Test_Points.pdf`](./reference/joycon/JoyCon_PCB_Layout_and_Test_Points.pdf)
 - [`reference/fcc/Nintendo_Switch_HAC-001_FCC_Internal_Photos_2016.pdf`](./reference/fcc/Nintendo_Switch_HAC-001_FCC_Internal_Photos_2016.pdf)
 - [`reference/nvidia/NVIDIA_TK1_Compact_Development_Module_Schematic_602-7R375_Rev4.04.pdf`](./reference/nvidia/NVIDIA_TK1_Compact_Development_Module_Schematic_602-7R375_Rev4.04.pdf)
+- [`reference/nvidia/NVIDIA_Tegra_X1_Hot3D2_2015_Presentation.pdf`](./reference/nvidia/NVIDIA_Tegra_X1_Hot3D2_2015_Presentation.pdf)
 - [`reference/repair/Synacktiv_Fixing_Nintendo_Switch_for_Fun_and_Profit.pdf`](./reference/repair/Synacktiv_Fixing_Nintendo_Switch_for_Fun_and_Profit.pdf)
 - [`reference/teardown/Nintendo_Switch_Lite_iFixit_Teardown.pdf`](./reference/teardown/Nintendo_Switch_Lite_iFixit_Teardown.pdf)
 - [`reference/gamecard/Lotus3_BridgeASIC_Specification_Reconstructed_Page_Captures.pdf`](./reference/gamecard/Lotus3_BridgeASIC_Specification_Reconstructed_Page_Captures.pdf)
